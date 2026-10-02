@@ -48,7 +48,7 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.15
+          "min_clearance": 0.1
         }
       },
       "diff_pair_dimensions": [
@@ -189,10 +189,10 @@
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
-          "corner_radius_percentage": 80,
-          "corner_style": 1,
-          "max_amplitude": 1.0,
-          "min_amplitude": 0.2,
+          "corner_radius_percentage": 30,
+          "corner_style": 0,
+          "max_amplitude": 0.3,
+          "min_amplitude": 0.05,
           "single_sided": false,
           "spacing": 1.0
         },
@@ -465,9 +465,9 @@
       {
         "bus_width": 12,
         "clearance": 0.1,
-        "diff_pair_gap": 0.2,
+        "diff_pair_gap": 0.1,
         "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.2,
+        "diff_pair_width": 0.1,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
@@ -488,10 +488,27 @@
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
-        "name": "DDR",
+        "name": "DDR_C",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.1,
+        "via_diameter": 0.4,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.1,
+        "diff_pair_gap": 0.1,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.1,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "DDR_D",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.12,
         "via_diameter": 0.4,
         "via_drill": 0.3,
         "wire_width": 6
@@ -521,26 +538,6 @@
     "netclass_assignments": null,
     "netclass_patterns": [
       {
-        "netclass": "Default",
-        "pattern": "/Storage/.*"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/Storage/D0"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/Storage/D1"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/Storage/D3"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/Storage/D2"
-      },
-      {
         "netclass": "POWER",
         "pattern": "*VDD*"
       },
@@ -553,8 +550,16 @@
         "pattern": "GND"
       },
       {
-        "netclass": "DDR",
-        "pattern": "*LPDDR4*"
+        "netclass": "DDR_D",
+        "pattern": "*LPDDR4*/A.DQ*"
+      },
+      {
+        "netclass": "DDR_C",
+        "pattern": "*LPDDR4*.C*"
+      },
+      {
+        "netclass": "DDR_C",
+        "pattern": "*LPDDR4*.A*"
       }
     ]
   },
@@ -565,7 +570,7 @@
       "netlist": "",
       "plot": "",
       "pos_files": "",
-      "specctra_dsn": "",
+      "specctra_dsn": "RK3576.dsn",
       "step": "",
       "svg": "",
       "vrml": ""
@@ -659,7 +664,15 @@
     "meta": {
       "version": 1
     },
-    "net_format_name": "",
+    "net_format_name": "KiCad",
+    "ngspice": {
+      "fix_include_paths": true,
+      "meta": {
+        "version": 0
+      },
+      "model_mode": 4,
+      "workbook_filename": ""
+    },
     "page_layout_descr_file": "",
     "plot_directory": "",
     "spice_current_sheet_as_root": false,
@@ -674,7 +687,7 @@
   "sheets": [
     [
       "54a96cc1-fab0-410a-bd43-a936c2d383c8",
-      "Root"
+      "ルート"
     ],
     [
       "76273250-5fcc-48e4-9c14-78933f7d3cd2",
@@ -689,6 +702,18 @@
       "RK3576_DDR"
     ],
     [
+      "cfd45b57-df8f-472f-af37-60471686bb2a",
+      "RK3576_Storage"
+    ],
+    [
+      "b5536af7-fd36-4af9-bed6-f4a2040de3fb",
+      "RK3576_USB"
+    ],
+    [
+      "ed344285-2e9c-4a20-9f59-1bc4c535bc79",
+      "RK3576_HDMI_VCCIO6"
+    ],
+    [
       "ec1b1b3c-ee83-42de-b2d5-6ee9b74bc7c4",
       "RK3576_MIPI"
     ],
@@ -697,64 +722,68 @@
       "RK3576_PCIe_SATA"
     ],
     [
-      "63484d4f-a0c0-47c4-bbb7-cd9e0a0fd277",
-      "RK3576_USB3.0 DP alt"
-    ],
-    [
-      "b5536af7-fd36-4af9-bed6-f4a2040de3fb",
-      "RK3576_USB2.0"
-    ],
-    [
-      "cfd45b57-df8f-472f-af37-60471686bb2a",
-      "RK3576_Storage"
-    ],
-    [
-      "ed344285-2e9c-4a20-9f59-1bc4c535bc79",
-      "RK3576_HDMI"
-    ],
-    [
       "7fc0233c-30ea-4718-9608-fe971c445d8c",
-      "RK3576_VCCIO2・3・6"
+      "RK3576_VCCIO2・3"
     ],
     [
       "9ed6f5ab-2dc8-4377-a0a6-aee2331ca92c",
-      "RK3576_VCCIO4・5"
+      "RK3576_VCCIO5"
     ],
     [
       "43658e15-427e-49dc-936a-f083d690a723",
-      "RK3576_SARADC"
-    ],
-    [
-      "b5a61f10-73c0-4192-b193-ce3106f8c126",
-      "PMIC"
+      "RK3576_VCCIO4・SARADC"
     ],
     [
       "f67624f4-df4f-4ae4-afd2-061a84cdf29a",
       "LPDDR4"
     ],
     [
-      "6c8a6a0e-396f-4d04-95a2-0bec69906b98",
-      "TMDS"
+      "b5a61f10-73c0-4192-b193-ce3106f8c126",
+      "RK806S"
     ],
     [
-      "6d2f9a9f-6361-473d-b3d4-6ad4de2b17f4",
-      "USB"
+      "d587aede-2810-42f0-b79c-28ca841be773",
+      "EXT_POWER"
+    ],
+    [
+      "176899ad-7f8e-466c-8e7f-508815393795",
+      "EMMC_TF"
+    ],
+    [
+      "310b4488-6e68-4d21-a4ee-d17a8c9bfbef",
+      "UFS"
+    ],
+    [
+      "0ea8cdc0-cd11-4ab0-960f-3d67cb9907c3",
+      "Ethernet"
+    ],
+    [
+      "0efef9d3-df39-48ff-ae97-f738126af6df",
+      "WiFI"
+    ],
+    [
+      "6c8a6a0e-396f-4d04-95a2-0bec69906b98",
+      "TMDS"
     ],
     [
       "f7a28056-0143-42d5-8c88-987f1e69c92e",
       "MIPI"
     ],
     [
-      "cdb4a2d2-f8f1-483d-ac8e-56070096b6ac",
-      "Ethernet"
+      "6d2f9a9f-6361-473d-b3d4-6ad4de2b17f4",
+      "USB"
     ],
     [
-      "176899ad-7f8e-466c-8e7f-508815393795",
-      "Storage"
+      "c7d99d0d-6fa1-4e10-a8cc-90e56abc6ae2",
+      "AUDIO"
     ],
     [
-      "d587aede-2810-42f0-b79c-28ca841be773",
-      "power"
+      "09ac853e-77ff-4b31-9251-fa1644de4e90",
+      "mini PCIe"
+    ],
+    [
+      "f1077466-b669-4c10-8869-d1d4d7b3e51f",
+      "PCIe"
     ]
   ],
   "text_variables": {}
