@@ -38,8 +38,8 @@
         "other_text_upright": false,
         "pads": {
           "drill": 0.0,
-          "height": 0.4,
-          "width": 0.46
+          "height": 0.250013,
+          "width": 0.250013
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -69,16 +69,19 @@
         "copper_edge_clearance": "error",
         "copper_sliver": "warning",
         "courtyards_overlap": "error",
+        "creepage": "error",
         "diff_pair_gap_out_of_range": "error",
         "diff_pair_uncoupled_length_too_long": "error",
         "drill_out_of_range": "error",
         "duplicate_footprints": "warning",
         "extra_footprint": "warning",
         "footprint": "error",
+        "footprint_filters_mismatch": "ignore",
         "footprint_symbol_mismatch": "warning",
         "footprint_type_mismatch": "ignore",
         "hole_clearance": "error",
         "hole_near_hole": "error",
+        "hole_to_hole": "error",
         "holes_co_located": "warning",
         "invalid_outline": "error",
         "isolated_copper": "warning",
@@ -89,9 +92,11 @@
         "lib_footprint_mismatch": "warning",
         "malformed_courtyard": "error",
         "microvia_drill_out_of_range": "error",
+        "mirrored_text_on_front_layer": "warning",
         "missing_courtyard": "ignore",
         "missing_footprint": "warning",
         "net_conflict": "warning",
+        "nonmirrored_text_on_back_layer": "warning",
         "npth_inside_courtyard": "ignore",
         "padstack": "warning",
         "pth_inside_courtyard": "ignore",
@@ -103,10 +108,13 @@
         "solder_mask_bridge": "error",
         "starved_thermal": "error",
         "text_height": "warning",
+        "text_on_edge_cuts": "error",
         "text_thickness": "warning",
         "through_hole_pad_without_hole": "error",
         "too_many_vias": "error",
+        "track_angle": "error",
         "track_dangling": "warning",
+        "track_segment_length": "error",
         "track_width": "error",
         "tracks_crossing": "error",
         "unconnected_items": "error",
@@ -116,9 +124,10 @@
       },
       "rules": {
         "max_error": 0.01,
-        "min_clearance": 0.1,
+        "min_clearance": 0.05,
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.5,
+        "min_groove_width": 0.0,
         "min_hole_clearance": 0.1,
         "min_hole_to_hole": 0.2,
         "min_microvia_diameter": 0.2,
@@ -136,10 +145,11 @@
       },
       "teardrop_options": [
         {
-          "td_onpadsmd": true,
+          "td_onpthpad": true,
           "td_onroundshapesonly": false,
+          "td_onsmdpad": true,
           "td_ontrackend": false,
-          "td_onviapad": true
+          "td_onvia": true
         }
       ],
       "teardrop_parameters": [
@@ -232,6 +242,7 @@
       "mfg": "",
       "mpn": ""
     },
+    "layer_pairs": [],
     "layer_presets": [],
     "viewports": []
   },
@@ -426,10 +437,15 @@
       "duplicate_sheet_names": "error",
       "endpoint_off_grid": "warning",
       "extra_units": "error",
+      "footprint_filter": "ignore",
+      "footprint_link_issues": "warning",
+      "four_way_junction": "ignore",
       "global_label_dangling": "warning",
       "hier_label_mismatch": "error",
       "label_dangling": "error",
+      "label_multiple_wires": "warning",
       "lib_symbol_issues": "warning",
+      "lib_symbol_mismatch": "warning",
       "missing_bidi_pin": "warning",
       "missing_input_pin": "warning",
       "missing_power_pin": "error",
@@ -442,9 +458,15 @@
       "pin_not_driven": "error",
       "pin_to_pin": "error",
       "power_pin_not_driven": "error",
+      "same_local_global_label": "warning",
+      "similar_label_and_power": "warning",
       "similar_labels": "warning",
+      "similar_power": "warning",
       "simulation_model_issue": "ignore",
+      "single_global_label": "ignore",
       "unannotated": "error",
+      "unconnected_wire_endpoint": "warning",
+      "undefined_netclass": "error",
       "unit_value_mismatch": "error",
       "unresolved_variable": "error",
       "wire_dangling": "error"
@@ -458,7 +480,7 @@
   },
   "meta": {
     "filename": "RK3576.kicad_pro",
-    "version": 1
+    "version": 3
   },
   "net_settings": {
     "classes": [
@@ -473,6 +495,7 @@
         "microvia_drill": 0.1,
         "name": "Default",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.15,
         "via_diameter": 0.4,
@@ -483,13 +506,13 @@
         "bus_width": 12,
         "clearance": 0.1,
         "diff_pair_gap": 0.1,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.1,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
-        "name": "DDR_C",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "name": "DDR_CannelA_C",
+        "pcb_color": "rgb(255, 174, 195)",
+        "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.1,
         "via_diameter": 0.4,
@@ -500,13 +523,13 @@
         "bus_width": 12,
         "clearance": 0.1,
         "diff_pair_gap": 0.1,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.1,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
-        "name": "DDR_D",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "name": "DDR_CannelA_D1",
+        "pcb_color": "rgba(191, 154, 255, 0.800)",
+        "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.12,
         "via_diameter": 0.4,
@@ -517,22 +540,73 @@
         "bus_width": 12,
         "clearance": 0.1,
         "diff_pair_gap": 0.2,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
-        "name": "POWER",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "name": "DDR_CannelA_D2",
+        "pcb_color": "rgb(159, 255, 249)",
+        "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.2,
+        "via_diameter": 0.4,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.1,
+        "diff_pair_gap": 0.1,
+        "diff_pair_width": 0.1,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "DDR_CannelB_C",
+        "pcb_color": "rgba(255, 125, 165, 0.902)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15,
+        "via_diameter": 0.4,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.1,
+        "diff_pair_gap": 0.1,
+        "diff_pair_width": 0.1,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "DDR_CannelB_D1",
+        "pcb_color": "rgb(255, 166, 127)",
+        "priority": 4,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15,
+        "via_diameter": 0.4,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.1,
+        "diff_pair_gap": 0.1,
+        "diff_pair_width": 0.1,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "DDR_CannelB_D2",
+        "pcb_color": "rgb(255, 222, 73)",
+        "priority": 5,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15,
         "via_diameter": 0.4,
         "via_drill": 0.3,
         "wire_width": 6
       }
     ],
     "meta": {
-      "version": 3
+      "version": 4
     },
     "net_colors": null,
     "netclass_assignments": null,
@@ -550,16 +624,76 @@
         "pattern": "GND"
       },
       {
-        "netclass": "DDR_D",
-        "pattern": "*LPDDR4*/A.DQ*"
+        "netclass": "DDR_CannelA_C",
+        "pattern": "/LPDDR4/A.A*"
       },
       {
-        "netclass": "DDR_C",
-        "pattern": "*LPDDR4*.C*"
+        "netclass": "DDR_CannelA_C",
+        "pattern": "/LPDDR4/A.C*"
       },
       {
-        "netclass": "DDR_C",
-        "pattern": "*LPDDR4*.A*"
+        "netclass": "DDR_CannelA_D1",
+        "pattern": "/LPDDR4/A.DQ[0-7]"
+      },
+      {
+        "netclass": "DDR_CannelA_D1",
+        "pattern": "/LPDDR4/A.DQS0*"
+      },
+      {
+        "netclass": "DDR_CannelA_D1",
+        "pattern": "/LPDDR4/A.DMI0"
+      },
+      {
+        "netclass": "DDR_CannelA_D2",
+        "pattern": "/LPDDR4/A.DQ[89]"
+      },
+      {
+        "netclass": "DDR_CannelA_D2",
+        "pattern": "/LPDDR4/A.DQ1[0-5]"
+      },
+      {
+        "netclass": "DDR_CannelA_D2",
+        "pattern": "/LPDDR4/A.DQS1*"
+      },
+      {
+        "netclass": "DDR_CannelA_D2",
+        "pattern": "/LPDDR4/A.DMI1"
+      },
+      {
+        "netclass": "DDR_CannelB_C",
+        "pattern": "/LPDDR4/B.A*"
+      },
+      {
+        "netclass": "DDR_CannelB_C",
+        "pattern": "/LPDDR4/B.C*"
+      },
+      {
+        "netclass": "DDR_CannelB_D1",
+        "pattern": "/LPDDR4/B.DQ[0-7]"
+      },
+      {
+        "netclass": "DDR_CannelB_D1",
+        "pattern": "/LPDDR4/B.DQS0*"
+      },
+      {
+        "netclass": "DDR_CannelB_D1",
+        "pattern": "/LPDDR4/B.DMI0"
+      },
+      {
+        "netclass": "DDR_CannelB_D2",
+        "pattern": "/LPDDR4/B.DQ[89]"
+      },
+      {
+        "netclass": "DDR_CannelB_D2",
+        "pattern": "/LPDDR4/B.DQ1[0-5]"
+      },
+      {
+        "netclass": "DDR_CannelB_D2",
+        "pattern": "/LPDDR4/B.DQS1*"
+      },
+      {
+        "netclass": "DDR_CannelB_D2",
+        "pattern": "/LPDDR4/B.DMI1"
       }
     ]
   },
@@ -579,16 +713,16 @@
   },
   "schematic": {
     "annotate_start_num": 0,
-    "bom_export_filename": "",
+    "bom_export_filename": "test",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
-      "field_delimiter": ",",
+      "field_delimiter": "\t",
       "keep_line_breaks": false,
       "keep_tabs": false,
-      "name": "CSV",
+      "name": "TSV",
       "ref_delimiter": ",",
       "ref_range_delimiter": "",
-      "string_delimiter": "\""
+      "string_delimiter": ""
     },
     "bom_presets": [],
     "bom_settings": {
@@ -629,13 +763,74 @@
           "label": "DNP",
           "name": "${DNP}",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Field5",
+          "name": "Field5",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Field6",
+          "name": "Field6",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Field7",
+          "name": "Field7",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Part Description",
+          "name": "Part Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Device",
+          "name": "Sim.Device",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Type",
+          "name": "Sim.Type",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "型番",
+          "name": "型番",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "説明",
+          "name": "Description",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
-      "name": "Grouped By Value",
+      "include_excluded_from_bom": false,
+      "name": "",
       "sort_asc": true,
-      "sort_field": "リファレンス"
+      "sort_field": "Reference"
     },
     "connection_grid_size": 50.0,
     "drawing": {
@@ -675,6 +870,7 @@
     },
     "page_layout_descr_file": "",
     "plot_directory": "",
+    "space_save_all_events": true,
     "spice_current_sheet_as_root": false,
     "spice_external_command": "spice \"%I\"",
     "spice_model_current_sheet_as_root": true,
@@ -687,7 +883,7 @@
   "sheets": [
     [
       "54a96cc1-fab0-410a-bd43-a936c2d383c8",
-      "ルート"
+      "Root"
     ],
     [
       "76273250-5fcc-48e4-9c14-78933f7d3cd2",
@@ -759,11 +955,11 @@
     ],
     [
       "0efef9d3-df39-48ff-ae97-f738126af6df",
-      "WiFI"
+      "WiFi&Bluetooth"
     ],
     [
       "6c8a6a0e-396f-4d04-95a2-0bec69906b98",
-      "TMDS"
+      "HDMI"
     ],
     [
       "f7a28056-0143-42d5-8c88-987f1e69c92e",
@@ -782,8 +978,8 @@
       "mini PCIe"
     ],
     [
-      "f1077466-b669-4c10-8869-d1d4d7b3e51f",
-      "PCIe"
+      "26738a1b-3a46-463a-986b-03924c454e77",
+      "Debug&RTC"
     ]
   ],
   "text_variables": {}
