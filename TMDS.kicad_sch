@@ -1954,322 +1954,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Simulation_SPICE:NMOS"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "Q"
-				(at 5.08 1.27 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "NMOS"
-				(at 5.08 -1.27 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 5.08 2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_MOSFETs"
-				(at 0 -12.7 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "N-MOSFET transistor, drain/source/gate"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Sim.Device" "NMOS"
-				(at 0 -17.145 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Sim.Type" "VDMOS"
-				(at 0 -19.05 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Sim.Pins" "1=D 2=G 3=S"
-				(at 0 -15.24 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "transistor NMOS N-MOS N-MOSFET simulation"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "NMOS_0_1"
-				(polyline
-					(pts
-						(xy 0.254 1.905) (xy 0.254 -1.905)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 0) (xy -2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 2.286) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 0.508) (xy 0.762 -0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.27) (xy 0.762 -2.286)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 1.651 0)
-					(radius 2.794)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 2.54 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 2.54 -1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.794 0.508) (xy 2.921 0.381) (xy 3.683 0.381) (xy 3.81 0.254)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "NMOS_1_1"
-				(pin input line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -5.08 90)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:GND"
 			(power)
 			(pin_numbers
@@ -2626,12 +2310,6 @@
 		(uuid "0e164e06-6c6b-4605-b1e5-bda8661bb251")
 	)
 	(junction
-		(at 41.91 147.32)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1ac81026-7fc5-42f9-9a9d-051ec6fd5912")
-	)
-	(junction
 		(at 101.6 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2704,16 +2382,16 @@
 		(uuid "890ef4f2-6ee2-43b4-a974-983d9dac856e")
 	)
 	(junction
+		(at 55.88 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "99ac3219-6573-48e3-80c5-bedb927ed33a")
+	)
+	(junction
 		(at 76.2 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a4bbc831-086c-4c77-8900-6acfa5d03fe7")
-	)
-	(junction
-		(at 55.88 152.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a7345979-b19d-4879-b0fb-a382c33d8bea")
 	)
 	(junction
 		(at 257.81 85.09)
@@ -2750,6 +2428,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e53ae075-5a7b-4761-bb1d-cb3910969bc9")
+	)
+	(junction
+		(at 41.91 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ea36abf4-2d9a-45bc-839f-536df5281c7a")
 	)
 	(junction
 		(at 148.59 167.64)
@@ -4911,7 +4595,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "049e7102-88b2-4923-87f0-c365b5631d85")
-		(property "Reference" "R87"
+		(property "Reference" "R165"
 			(at 53.34 142.24 0)
 			(effects
 				(font
@@ -4965,7 +4649,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "R87")
+					(reference "R165")
 					(unit 1)
 				)
 			)
@@ -5176,7 +4860,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "0e0b2c0d-ad43-41e4-a169-f2030cd38c73")
-		(property "Reference" "C124"
+		(property "Reference" "C112"
 			(at 54.864 32.258 90)
 			(effects
 				(font
@@ -5230,7 +4914,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "C124")
+					(reference "C112")
 					(unit 1)
 				)
 			)
@@ -5246,7 +4930,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "116ca5f8-713b-440a-987a-c62d707c9ba4")
-		(property "Reference" "Q4"
+		(property "Reference" "Q6"
 			(at 105.41 80.0099 0)
 			(effects
 				(font
@@ -5303,7 +4987,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "Q4")
+					(reference "Q6")
 					(unit 1)
 				)
 			)
@@ -5319,7 +5003,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "1653001b-93ea-4a92-a400-0736b3ab6a41")
-		(property "Reference" "R173"
+		(property "Reference" "R158"
 			(at 103.378 68.326 0)
 			(effects
 				(font
@@ -5373,7 +5057,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "R173")
+					(reference "R158")
 					(unit 1)
 				)
 			)
@@ -5389,7 +5073,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "198caa83-18f6-4f2e-9b0e-71ccc18daeaf")
-		(property "Reference" "R179"
+		(property "Reference" "R160"
 			(at 142.494 68.326 0)
 			(effects
 				(font
@@ -5443,7 +5127,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "R179")
+					(reference "R160")
 					(unit 1)
 				)
 			)
@@ -5598,7 +5282,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2e89946a-ca9c-4f9c-9a13-0e0613473b42")
-		(property "Reference" "D9"
+		(property "Reference" "D7"
 			(at 195.834 104.14 0)
 			(effects
 				(font
@@ -5674,7 +5358,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "D9")
+					(reference "D7")
 					(unit 1)
 				)
 			)
@@ -5690,7 +5374,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2eb3fccd-cfea-4041-bfba-e9ebad7c3ac0")
-		(property "Reference" "R188"
+		(property "Reference" "R180"
 			(at 113.538 119.888 90)
 			(effects
 				(font
@@ -5744,7 +5428,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "R188")
+					(reference "R180")
 					(unit 1)
 				)
 			)
@@ -5833,7 +5517,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "3e23200d-4c91-4a72-9117-a949f9844eed")
-		(property "Reference" "R183"
+		(property "Reference" "R179"
 			(at 113.792 162.052 0)
 			(effects
 				(font
@@ -5887,7 +5571,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "R183")
+					(reference "R179")
 					(unit 1)
 				)
 			)
@@ -5903,7 +5587,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "4171cc51-6dcd-4fa4-a537-7559aec4d833")
-		(property "Reference" "R94"
+		(property "Reference" "R170"
 			(at 75.438 161.798 90)
 			(effects
 				(font
@@ -5957,7 +5641,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "R94")
+					(reference "R170")
 					(unit 1)
 				)
 			)
@@ -6038,7 +5722,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "4a4b5175-2243-49ae-b385-fa3329209b5f")
-		(property "Reference" "R178"
+		(property "Reference" "R161"
 			(at 114.554 68.326 0)
 			(effects
 				(font
@@ -6092,7 +5776,105 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "R178")
+					(reference "R161")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Q_NMOS_GSD")
+		(at 58.42 157.48 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4b6080fe-bac2-475d-a133-946f2b894aa8")
+		(property "Reference" "Q7"
+			(at 49.53 157.48 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2SK3018"
+			(at 52.07 157.48 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 53.34 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 58.42 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "N-MOSFET transistor, gate/source/drain"
+			(at 58.42 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "NMOS"
+			(at 58.42 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=D 2=G 3=S"
+			(at 58.42 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Type" "VDMOS"
+			(at 58.42 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "0599cddb-dce9-4001-b79d-3daa627a62d2")
+		)
+		(pin "1"
+			(uuid "b4fbace8-2b28-4a7e-9adf-e1d0560869b1")
+		)
+		(pin "2"
+			(uuid "dbf1462f-247d-4164-880c-9fe4e9c02be3")
+		)
+		(instances
+			(project "RK3576"
+				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
+					(reference "Q7")
 					(unit 1)
 				)
 			)
@@ -6362,6 +6144,103 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:Q_NMOS_GSD")
+		(at 130.81 113.03 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "55de4e87-2bb1-4e84-a9f0-f33a879bb1ef")
+		(property "Reference" "Q9"
+			(at 130.81 121.92 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2SK3018"
+			(at 130.81 119.38 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 133.35 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 130.81 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "N-MOSFET transistor, gate/source/drain"
+			(at 130.81 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "NMOS"
+			(at 130.81 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=D 2=G 3=S"
+			(at 130.81 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Type" "VDMOS"
+			(at 130.81 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "3dae480b-4350-4c7d-b251-4523225827e5")
+		)
+		(pin "1"
+			(uuid "34274724-8b9c-4324-a9c3-9971e926e817")
+		)
+		(pin "2"
+			(uuid "728617a7-8ed1-49a6-8f69-b5eb8f07a587")
+		)
+		(instances
+			(project "RK3576"
+				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
+					(reference "Q9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 140.97 88.9 0)
 		(unit 1)
@@ -6493,106 +6372,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Simulation_SPICE:NMOS")
-		(at 44.45 152.4 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "57d0c753-d0fe-41eb-b2e9-b170cb96a081")
-		(property "Reference" "Q7"
-			(at 39.878 151.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2SK3018"
-			(at 39.878 153.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 39.37 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_MOSFETs"
-			(at 44.45 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "N-MOSFET transistor, drain/source/gate"
-			(at 44.45 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" "NMOS"
-			(at 44.45 169.545 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Type" "VDMOS"
-			(at 44.45 171.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" "1=D 2=G 3=S"
-			(at 44.45 167.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "24c808bc-6808-4f10-a3bd-69e7b6e5c554")
-		)
-		(pin "2"
-			(uuid "91378d48-df25-4a4d-b1d1-443687943a99")
-		)
-		(pin "3"
-			(uuid "5d0665d2-9c80-4b36-b700-c511fc3c0336")
-		)
-		(instances
-			(project "RK3576"
-				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "Q7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 87.63 68.58 0)
 		(mirror y)
@@ -6602,7 +6381,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "5a8a021a-a1e8-4507-a294-114146b9ffaa")
-		(property "Reference" "R174"
+		(property "Reference" "R157"
 			(at 85.598 68.326 0)
 			(effects
 				(font
@@ -6656,7 +6435,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "R174")
+					(reference "R157")
 					(unit 1)
 				)
 			)
@@ -6672,7 +6451,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "5ba8a469-14eb-436b-9f4c-10f1b129ed57")
-		(property "Reference" "C118"
+		(property "Reference" "C109"
 			(at 59.944 107.188 90)
 			(effects
 				(font
@@ -6726,7 +6505,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "C118")
+					(reference "C109")
 					(unit 1)
 				)
 			)
@@ -6742,7 +6521,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "5bec77ca-6d9d-4a9f-8abc-ee714958f7a9")
-		(property "Reference" "C120"
+		(property "Reference" "C116"
 			(at 54.864 52.578 90)
 			(effects
 				(font
@@ -6796,7 +6575,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "C120")
+					(reference "C116")
 					(unit 1)
 				)
 			)
@@ -6812,7 +6591,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "5d865847-b42e-4a21-b2d7-fc140fd5eafd")
-		(property "Reference" "R177"
+		(property "Reference" "R162"
 			(at 122.174 68.326 0)
 			(effects
 				(font
@@ -6866,7 +6645,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "R177")
+					(reference "R162")
 					(unit 1)
 				)
 			)
@@ -7347,7 +7126,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "8c9cd8dd-2800-43e3-984d-d5dccfaf609f")
-		(property "Reference" "C119"
+		(property "Reference" "C117"
 			(at 54.864 57.658 90)
 			(effects
 				(font
@@ -7401,7 +7180,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "C119")
+					(reference "C117")
 					(unit 1)
 				)
 			)
@@ -7482,7 +7261,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "936961cd-57f2-40c3-9974-9ebe5f4e056d")
-		(property "Reference" "D7"
+		(property "Reference" "D9"
 			(at 182.88 82.55 0)
 			(effects
 				(font
@@ -7552,7 +7331,7 @@
 		(instances
 			(project ""
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "D7")
+					(reference "D9")
 					(unit 1)
 				)
 			)
@@ -7568,7 +7347,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "936abd66-3d5e-4aaf-8f15-56f8895398e8")
-		(property "Reference" "R86"
+		(property "Reference" "R172"
 			(at 40.132 141.986 0)
 			(effects
 				(font
@@ -7622,7 +7401,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "R86")
+					(reference "R172")
 					(unit 1)
 				)
 			)
@@ -7638,7 +7417,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "94a73809-e21d-43b7-a5bd-125c9a6d0750")
-		(property "Reference" "R181"
+		(property "Reference" "R173"
 			(at 140.97 139.192 0)
 			(effects
 				(font
@@ -7692,7 +7471,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "R181")
+					(reference "R173")
 					(unit 1)
 				)
 			)
@@ -7708,7 +7487,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "9a8eb952-61dd-4a63-9060-09af742ded8d")
-		(property "Reference" "R190"
+		(property "Reference" "R181"
 			(at 107.442 109.982 0)
 			(effects
 				(font
@@ -7762,7 +7541,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "R190")
+					(reference "R181")
 					(unit 1)
 				)
 			)
@@ -7843,7 +7622,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9ebe4dc1-b895-4a88-a6e0-8f73fb133deb")
-		(property "Reference" "Q6"
+		(property "Reference" "Q4"
 			(at 144.78 80.0099 0)
 			(effects
 				(font
@@ -7900,107 +7679,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "Q6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Simulation_SPICE:NMOS")
-		(at 130.81 113.03 90)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "a594b903-af96-487b-82bb-e089169e15fc")
-		(property "Reference" "Q10"
-			(at 134.112 119.126 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2SK3018"
-			(at 135.128 121.158 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 128.27 118.11 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_MOSFETs"
-			(at 143.51 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "N-MOSFET transistor, drain/source/gate"
-			(at 130.81 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" "NMOS"
-			(at 147.955 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Type" "VDMOS"
-			(at 149.86 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" "1=D 2=G 3=S"
-			(at 146.05 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "2e3b509f-e46f-46c5-82b9-47ed74d35100")
-		)
-		(pin "2"
-			(uuid "b9cbe9bd-3494-40b4-aef1-02c59ddc8740")
-		)
-		(pin "3"
-			(uuid "853e3aae-3f81-45bd-8b6b-ad7ba3b364f3")
-		)
-		(instances
-			(project "RK3576"
-				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "Q10")
+					(reference "Q4")
 					(unit 1)
 				)
 			)
@@ -8016,7 +7695,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a6850b42-8d0b-4fbe-8d85-aef8752d6058")
-		(property "Reference" "C122"
+		(property "Reference" "C114"
 			(at 54.864 22.098 90)
 			(effects
 				(font
@@ -8070,7 +7749,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "C122")
+					(reference "C114")
 					(unit 1)
 				)
 			)
@@ -8086,7 +7765,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a86de9a8-c764-49b1-9345-1ed2dde12245")
-		(property "Reference" "C117"
+		(property "Reference" "C108"
 			(at 59.944 112.268 90)
 			(effects
 				(font
@@ -8140,7 +7819,105 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "C117")
+					(reference "C108")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Q_NMOS_GSD")
+		(at 44.45 152.4 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b7e46cf5-59d3-4457-a07b-8ebf629c2404")
+		(property "Reference" "Q10"
+			(at 35.56 152.4 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2SK3018"
+			(at 38.1 152.4 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 39.37 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 44.45 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "N-MOSFET transistor, gate/source/drain"
+			(at 44.45 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "NMOS"
+			(at 44.45 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=D 2=G 3=S"
+			(at 44.45 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Type" "VDMOS"
+			(at 44.45 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "fd952ca1-a2da-4429-88f3-8a67ab1fc395")
+		)
+		(pin "1"
+			(uuid "366b9f24-b10f-4d73-8ef5-a468f1735f2b")
+		)
+		(pin "2"
+			(uuid "9f67a148-5f19-4e64-b8ee-ba60da3115f6")
+		)
+		(instances
+			(project "RK3576"
+				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
+					(reference "Q10")
 					(unit 1)
 				)
 			)
@@ -8156,7 +7933,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "b82a868e-a900-4276-b3ab-45d0b27b251c")
-		(property "Reference" "R175"
+		(property "Reference" "R156"
 			(at 79.248 68.326 0)
 			(effects
 				(font
@@ -8210,7 +7987,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "R175")
+					(reference "R156")
 					(unit 1)
 				)
 			)
@@ -8226,7 +8003,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "b9e03332-fda7-4673-aaab-5bb9f6d38f53")
-		(property "Reference" "R180"
+		(property "Reference" "R159"
 			(at 133.604 68.326 0)
 			(effects
 				(font
@@ -8280,7 +8057,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "R180")
+					(reference "R159")
 					(unit 1)
 				)
 			)
@@ -8296,7 +8073,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "bda00741-cbb5-46f2-8bd3-14573f0a3725")
-		(property "Reference" "R184"
+		(property "Reference" "R174"
 			(at 142.24 160.782 0)
 			(effects
 				(font
@@ -8350,7 +8127,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "R184")
+					(reference "R174")
 					(unit 1)
 				)
 			)
@@ -8366,7 +8143,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "bf07de22-88cd-4886-8e2f-da002b7ab85a")
-		(property "Reference" "C125"
+		(property "Reference" "C111"
 			(at 54.864 47.498 90)
 			(effects
 				(font
@@ -8420,7 +8197,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "C125")
+					(reference "C111")
 					(unit 1)
 				)
 			)
@@ -8436,7 +8213,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c0e04eb7-733a-496f-bb3e-d7acfc8f7fc6")
-		(property "Reference" "R176"
+		(property "Reference" "R163"
 			(at 95.504 68.326 0)
 			(effects
 				(font
@@ -8490,7 +8267,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "R176")
+					(reference "R163")
 					(unit 1)
 				)
 			)
@@ -8506,7 +8283,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c39635ee-0345-4a09-82fa-ebe0dbdb690d")
-		(property "Reference" "C121"
+		(property "Reference" "C115"
 			(at 54.864 27.178 90)
 			(effects
 				(font
@@ -8560,7 +8337,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "C121")
+					(reference "C115")
 					(unit 1)
 				)
 			)
@@ -8641,7 +8418,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c4424271-0657-41e5-8a08-4342013ce2aa")
-		(property "Reference" "C123"
+		(property "Reference" "C113"
 			(at 54.864 37.338 90)
 			(effects
 				(font
@@ -8695,7 +8472,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "C123")
+					(reference "C113")
 					(unit 1)
 				)
 			)
@@ -8711,7 +8488,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "cf97a343-95a7-407c-9160-c194110327eb")
-		(property "Reference" "R189"
+		(property "Reference" "R183"
 			(at 119.888 150.368 90)
 			(effects
 				(font
@@ -8765,7 +8542,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "R189")
+					(reference "R183")
 					(unit 1)
 				)
 			)
@@ -9002,7 +8779,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "e079fbcd-3a0d-4d12-8096-7b442fe86f5d")
-		(property "Reference" "C126"
+		(property "Reference" "C110"
 			(at 54.864 42.418 90)
 			(effects
 				(font
@@ -9056,7 +8833,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "C126")
+					(reference "C110")
 					(unit 1)
 				)
 			)
@@ -9072,7 +8849,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "e355ee4f-2416-4637-81b5-af491a31ecb4")
-		(property "Reference" "R92"
+		(property "Reference" "R171"
 			(at 64.008 161.036 0)
 			(effects
 				(font
@@ -9126,7 +8903,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "R92")
+					(reference "R171")
 					(unit 1)
 				)
 			)
@@ -9134,15 +8911,14 @@
 	)
 	(symbol
 		(lib_id "Device:Q_NMOS_GSD")
-		(at 137.16 143.51 90)
-		(mirror x)
+		(at 137.16 143.51 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "e4cf3278-92a3-4ae4-bd45-562b3e8c2fb8")
-		(property "Reference" "Q9"
+		(property "Reference" "Q11"
 			(at 137.16 152.4 90)
 			(effects
 				(font
@@ -9159,7 +8935,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 134.62 148.59 0)
+			(at 139.7 148.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9197,7 +8973,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "Q9")
+					(reference "Q11")
 					(unit 1)
 				)
 			)
@@ -9263,106 +9039,6 @@
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
 					(reference "#PWR02021")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Simulation_SPICE:NMOS")
-		(at 58.42 157.48 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "e86f7d3e-490f-448e-9545-36b0d3de698e")
-		(property "Reference" "Q11"
-			(at 53.848 156.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2SK3018"
-			(at 53.848 158.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 53.34 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_MOSFETs"
-			(at 58.42 170.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "N-MOSFET transistor, drain/source/gate"
-			(at 58.42 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" "NMOS"
-			(at 58.42 174.625 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Type" "VDMOS"
-			(at 58.42 176.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" "1=D 2=G 3=S"
-			(at 58.42 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "baf87916-857e-410c-a6b9-d3b26fe2401d")
-		)
-		(pin "2"
-			(uuid "047b2183-6c10-41c1-a52a-24c3fc3b00db")
-		)
-		(pin "3"
-			(uuid "d1f7bf32-7a50-4174-a61e-9577fa7c77a4")
-		)
-		(instances
-			(project "RK3576"
-				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "Q11")
 					(unit 1)
 				)
 			)
@@ -9500,8 +9176,7 @@
 	)
 	(symbol
 		(lib_id "Device:Q_NMOS_GSD")
-		(at 137.16 165.1 90)
-		(mirror x)
+		(at 137.16 165.1 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9525,7 +9200,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 134.62 170.18 0)
+			(at 139.7 170.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9579,7 +9254,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ff3019ca-11a2-42a7-b37f-05b3f9ced099")
-		(property "Reference" "R185"
+		(property "Reference" "R176"
 			(at 119.888 171.958 90)
 			(effects
 				(font
@@ -9633,7 +9308,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/6c8a6a0e-396f-4d04-95a2-0bec69906b98"
-					(reference "R185")
+					(reference "R176")
 					(unit 1)
 				)
 			)

@@ -49110,7 +49110,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "20d196bf-3fd0-43ae-aaea-a9c5268e83ed")
-		(property "Reference" "U8"
+		(property "Reference" "U9"
 			(at 72.898 114.3 0)
 			(effects
 				(font
@@ -51250,7 +51250,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/ed344285-2e9c-4a20-9f59-1bc4c535bc79"
-					(reference "U8")
+					(reference "U9")
 					(unit 21)
 				)
 			)
@@ -51335,7 +51335,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "4e9ae803-06a8-4221-a10c-e6f25484fcad")
-		(property "Reference" "U8"
+		(property "Reference" "U9"
 			(at 90.17 16.51 0)
 			(effects
 				(font
@@ -53226,7 +53226,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/ed344285-2e9c-4a20-9f59-1bc4c535bc79"
-					(reference "U8")
+					(reference "U9")
 					(unit 14)
 				)
 			)
@@ -53307,7 +53307,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "6b4395f2-fdd5-4e6f-a165-0414edc3bb68")
-		(property "Reference" "R132"
+		(property "Reference" "R120"
 			(at 140.97 69.088 90)
 			(effects
 				(font
@@ -53359,7 +53359,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/ed344285-2e9c-4a20-9f59-1bc4c535bc79"
-					(reference "R132")
+					(reference "R120")
 					(unit 1)
 				)
 			)
@@ -53700,7 +53700,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "b97385b1-135e-4a31-bad8-354286d4b71b")
-		(property "Reference" "C260"
+		(property "Reference" "C261"
 			(at 152.146 92.71 0)
 			(effects
 				(font
@@ -53754,7 +53754,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/ed344285-2e9c-4a20-9f59-1bc4c535bc79"
-					(reference "C260")
+					(reference "C261")
 					(unit 1)
 				)
 			)
@@ -53836,7 +53836,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "cdcc6541-d77f-4ba7-96e2-4a609339af03")
-		(property "Reference" "C266"
+		(property "Reference" "C263"
 			(at 194.31 157.48 0)
 			(effects
 				(font
@@ -53890,7 +53890,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/ed344285-2e9c-4a20-9f59-1bc4c535bc79"
-					(reference "C266")
+					(reference "C263")
 					(unit 1)
 				)
 			)

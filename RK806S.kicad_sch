@@ -11032,7 +11032,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "017d02cd-47ea-44a4-bd2b-e9cea4e97ec5")
-		(property "Reference" "C70"
+		(property "Reference" "C58"
 			(at 234.95 74.9299 0)
 			(effects
 				(font
@@ -11086,7 +11086,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C70")
+					(reference "C58")
 					(unit 1)
 				)
 			)
@@ -11169,7 +11169,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "03b623f4-3400-40c0-9aea-c8db0eb29cd2")
-		(property "Reference" "C306"
+		(property "Reference" "C312"
 			(at 269.24 17.78 90)
 			(effects
 				(font
@@ -11221,7 +11221,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C306")
+					(reference "C312")
 					(unit 1)
 				)
 			)
@@ -11237,7 +11237,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "0451c912-478f-4ada-bfe2-e3887ce9ea06")
-		(property "Reference" "C58"
+		(property "Reference" "C45"
 			(at 90.17 76.1999 0)
 			(effects
 				(font
@@ -11291,7 +11291,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C58")
+					(reference "C45")
 					(unit 1)
 				)
 			)
@@ -11373,7 +11373,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "060431b3-3a91-4edb-bcd8-9494299d2f35")
-		(property "Reference" "C83"
+		(property "Reference" "C72"
 			(at 83.566 42.164 0)
 			(effects
 				(font
@@ -11427,7 +11427,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C83")
+					(reference "C72")
 					(unit 1)
 				)
 			)
@@ -11443,7 +11443,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "06400228-334f-4d9f-bb0e-41536111f5b3")
-		(property "Reference" "R146"
+		(property "Reference" "R132"
 			(at 207.01 76.1999 0)
 			(effects
 				(font
@@ -11497,7 +11497,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "R146")
+					(reference "R132")
 					(unit 1)
 				)
 			)
@@ -11513,7 +11513,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "073496ff-a7a4-4819-a873-65302e46dc4d")
-		(property "Reference" "R65"
+		(property "Reference" "R63"
 			(at 285.75 185.42 90)
 			(effects
 				(font
@@ -11565,7 +11565,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "R65")
+					(reference "R63")
 					(unit 1)
 				)
 			)
@@ -11647,7 +11647,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "09541ccd-9ba9-4637-a678-97b9f2697226")
-		(property "Reference" "C81"
+		(property "Reference" "C69"
 			(at 219.71 162.5599 0)
 			(effects
 				(font
@@ -11701,7 +11701,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C81")
+					(reference "C69")
 					(unit 1)
 				)
 			)
@@ -11850,7 +11850,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0f4e186c-6a56-46f2-87c7-d58ada0c8761")
-		(property "Reference" "C59"
+		(property "Reference" "C44"
 			(at 231.14 134.6199 0)
 			(effects
 				(font
@@ -11904,7 +11904,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C59")
+					(reference "C44")
 					(unit 1)
 				)
 			)
@@ -12075,7 +12075,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "10460677-311b-4d94-be4c-3dbf6b26f649")
-		(property "Reference" "C303"
+		(property "Reference" "C302"
 			(at 107.95 24.13 90)
 			(effects
 				(font
@@ -12127,7 +12127,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C303")
+					(reference "C302")
 					(unit 1)
 				)
 			)
@@ -12408,7 +12408,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1ecd6aa3-ed55-4b22-badd-83a4141e0f13")
-		(property "Reference" "C84"
+		(property "Reference" "C73"
 			(at 78.74 134.6199 0)
 			(effects
 				(font
@@ -12462,7 +12462,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C84")
+					(reference "C73")
 					(unit 1)
 				)
 			)
@@ -12945,7 +12945,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "291a5536-60a8-4e46-b3cf-d70637a333c6")
-		(property "Reference" "C278"
+		(property "Reference" "C279"
 			(at 285.75 137.16 90)
 			(effects
 				(font
@@ -12997,7 +12997,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C278")
+					(reference "C279")
 					(unit 1)
 				)
 			)
@@ -13012,7 +13012,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2965e4a2-e246-4812-a6a1-5f441637dac8")
-		(property "Reference" "C313"
+		(property "Reference" "C318"
 			(at 195.834 43.18 0)
 			(effects
 				(font
@@ -13066,7 +13066,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C313")
+					(reference "C318")
 					(unit 1)
 				)
 			)
@@ -13148,7 +13148,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2a4c9e73-b11a-4cb2-baa0-fcc2a7c14ac2")
-		(property "Reference" "R149"
+		(property "Reference" "R136"
 			(at 207.01 163.8299 0)
 			(effects
 				(font
@@ -13202,7 +13202,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "R149")
+					(reference "R136")
 					(unit 1)
 				)
 			)
@@ -13284,7 +13284,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2dc29774-5b9e-4e4b-be49-97ef608f2350")
-		(property "Reference" "R165"
+		(property "Reference" "R151"
 			(at 105.156 117.348 0)
 			(effects
 				(font
@@ -13338,7 +13338,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "R165")
+					(reference "R151")
 					(unit 1)
 				)
 			)
@@ -13552,7 +13552,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "314faf2b-ab8d-41b3-8e4e-58a1e598c263")
-		(property "Reference" "R150"
+		(property "Reference" "R141"
 			(at 113.538 43.434 0)
 			(effects
 				(font
@@ -13606,7 +13606,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "R150")
+					(reference "R141")
 					(unit 1)
 				)
 			)
@@ -13688,7 +13688,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "31def47f-34eb-4c1d-9489-2173b9a87bad")
-		(property "Reference" "C95"
+		(property "Reference" "C84"
 			(at 231.14 109.2199 0)
 			(effects
 				(font
@@ -13742,7 +13742,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C95")
+					(reference "C84")
 					(unit 1)
 				)
 			)
@@ -13758,7 +13758,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "347c91d1-9521-49ab-99a6-ebc17ecabb92")
-		(property "Reference" "C61"
+		(property "Reference" "C48"
 			(at 95.504 162.56 0)
 			(effects
 				(font
@@ -13812,7 +13812,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C61")
+					(reference "C48")
 					(unit 1)
 				)
 			)
@@ -14359,7 +14359,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "433c9f21-9dfd-4acf-9e2b-c0e2a25225cb")
-		(property "Reference" "C78"
+		(property "Reference" "C67"
 			(at 373.634 80.772 90)
 			(effects
 				(font
@@ -14411,7 +14411,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C78")
+					(reference "C67")
 					(unit 1)
 				)
 			)
@@ -14957,7 +14957,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "50c4c032-6a4f-4b1c-973b-6630b741872c")
-		(property "Reference" "C288"
+		(property "Reference" "C290"
 			(at 107.95 58.42 90)
 			(effects
 				(font
@@ -15009,7 +15009,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C288")
+					(reference "C290")
 					(unit 1)
 				)
 			)
@@ -15024,7 +15024,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "51a3b0d8-423a-406a-9a0c-5a17a9af7753")
-		(property "Reference" "C284"
+		(property "Reference" "C285"
 			(at 196.596 77.216 0)
 			(effects
 				(font
@@ -15078,7 +15078,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C284")
+					(reference "C285")
 					(unit 1)
 				)
 			)
@@ -15093,7 +15093,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "56849d71-819e-4fcd-a117-e9daf1ccfe75")
-		(property "Reference" "C291"
+		(property "Reference" "C294"
 			(at 197.866 163.83 0)
 			(effects
 				(font
@@ -15147,7 +15147,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C291")
+					(reference "C294")
 					(unit 1)
 				)
 			)
@@ -15163,7 +15163,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "592b4271-8928-4aa7-bd23-b4c68625c138")
-		(property "Reference" "C100"
+		(property "Reference" "C85"
 			(at 373.634 54.102 90)
 			(effects
 				(font
@@ -15215,7 +15215,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C100")
+					(reference "C85")
 					(unit 1)
 				)
 			)
@@ -15497,7 +15497,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "681a726f-dfcd-4031-a289-e535153be065")
-		(property "Reference" "C99"
+		(property "Reference" "C86"
 			(at 373.634 46.482 90)
 			(effects
 				(font
@@ -15549,7 +15549,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C99")
+					(reference "C86")
 					(unit 1)
 				)
 			)
@@ -15565,7 +15565,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "68db58a0-e529-4f54-9cbe-4b303c4a6f56")
-		(property "Reference" "C79"
+		(property "Reference" "C68"
 			(at 373.634 90.932 90)
 			(effects
 				(font
@@ -15617,7 +15617,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C79")
+					(reference "C68")
 					(unit 1)
 				)
 			)
@@ -15766,7 +15766,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "69a4baf7-00fd-42e6-8229-802c8d495d8a")
-		(property "Reference" "R64"
+		(property "Reference" "R62"
 			(at 293.37 194.3099 0)
 			(effects
 				(font
@@ -15820,7 +15820,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "R64")
+					(reference "R62")
 					(unit 1)
 				)
 			)
@@ -15836,7 +15836,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "6a734788-018c-4a09-aebd-47ea4879f0ee")
-		(property "Reference" "U12"
+		(property "Reference" "U14"
 			(at 155.0035 64.77 0)
 			(effects
 				(font
@@ -16089,7 +16089,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "U12")
+					(reference "U14")
 					(unit 1)
 				)
 			)
@@ -16106,7 +16106,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6b26ea18-5c1f-45b6-a3f1-8c4bf54f4fdd")
-		(property "Reference" "C68"
+		(property "Reference" "C56"
 			(at 275.59 175.2599 0)
 			(effects
 				(font
@@ -16160,7 +16160,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C68")
+					(reference "C56")
 					(unit 1)
 				)
 			)
@@ -16176,7 +16176,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "6b6ecf57-92fb-4319-9666-b4fcfd219d30")
-		(property "Reference" "C86"
+		(property "Reference" "C74"
 			(at 94.234 42.164 0)
 			(effects
 				(font
@@ -16230,7 +16230,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C86")
+					(reference "C74")
 					(unit 1)
 				)
 			)
@@ -16247,7 +16247,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6d612f2b-9ac5-4c67-8300-011bee0bd3a9")
-		(property "Reference" "C104"
+		(property "Reference" "C98"
 			(at 91.44 105.4099 0)
 			(effects
 				(font
@@ -16301,7 +16301,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C104")
+					(reference "C98")
 					(unit 1)
 				)
 			)
@@ -16450,7 +16450,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "700acd8b-78af-4f56-83b8-b79d6f619f82")
-		(property "Reference" "C105"
+		(property "Reference" "C97"
 			(at 78.74 105.4099 0)
 			(effects
 				(font
@@ -16504,7 +16504,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C105")
+					(reference "C97")
 					(unit 1)
 				)
 			)
@@ -16520,7 +16520,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "70c243c8-bb75-43e4-bded-4651655715da")
-		(property "Reference" "R163"
+		(property "Reference" "R149"
 			(at 207.01 110.4899 0)
 			(effects
 				(font
@@ -16574,7 +16574,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "R163")
+					(reference "R149")
 					(unit 1)
 				)
 			)
@@ -16789,7 +16789,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "751cea23-0a2c-4ea6-8bcf-37180952c930")
-		(property "Reference" "C302"
+		(property "Reference" "C300"
 			(at 111.76 115.57 90)
 			(effects
 				(font
@@ -16841,7 +16841,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C302")
+					(reference "C300")
 					(unit 1)
 				)
 			)
@@ -16857,7 +16857,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "7563e003-72c2-432f-928e-af16e1de7174")
-		(property "Reference" "R151"
+		(property "Reference" "R142"
 			(at 104.394 43.688 0)
 			(effects
 				(font
@@ -16911,7 +16911,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "R151")
+					(reference "R142")
 					(unit 1)
 				)
 			)
@@ -16926,7 +16926,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "776fb58c-7ba7-45ce-a44c-b72a82415b1a")
-		(property "Reference" "L5"
+		(property "Reference" "L7"
 			(at 120.65 68.58 90)
 			(effects
 				(font
@@ -16978,7 +16978,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "L5")
+					(reference "L7")
 					(unit 1)
 				)
 			)
@@ -16994,7 +16994,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "79c04f3a-3d39-4afa-b4c2-6fadabf69398")
-		(property "Reference" "C91"
+		(property "Reference" "C79"
 			(at 223.52 41.9099 0)
 			(effects
 				(font
@@ -17048,7 +17048,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C91")
+					(reference "C79")
 					(unit 1)
 				)
 			)
@@ -17064,7 +17064,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "7a408cd1-481e-4d56-b54c-0d982d2466c0")
-		(property "Reference" "C82"
+		(property "Reference" "C71"
 			(at 373.634 98.552 90)
 			(effects
 				(font
@@ -17116,7 +17116,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C82")
+					(reference "C71")
 					(unit 1)
 				)
 			)
@@ -17265,7 +17265,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "83cca11f-113f-4882-b6cb-48c064516fbb")
-		(property "Reference" "C60"
+		(property "Reference" "C49"
 			(at 78.74 76.1999 0)
 			(effects
 				(font
@@ -17319,7 +17319,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C60")
+					(reference "C49")
 					(unit 1)
 				)
 			)
@@ -17336,7 +17336,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "83e9ea5a-c45a-460b-8533-f1460cea4f5a")
-		(property "Reference" "C98"
+		(property "Reference" "C87"
 			(at 373.38 17.78 90)
 			(effects
 				(font
@@ -17388,7 +17388,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C98")
+					(reference "C87")
 					(unit 1)
 				)
 			)
@@ -17602,7 +17602,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "8ce68b5d-5a8c-472c-8dad-69fc11e75081")
-		(property "Reference" "R152"
+		(property "Reference" "R143"
 			(at 104.14 53.594 0)
 			(effects
 				(font
@@ -17656,7 +17656,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "R152")
+					(reference "R143")
 					(unit 1)
 				)
 			)
@@ -17937,7 +17937,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9272694c-65b1-4b28-ad49-74a9cd9eb10d")
-		(property "Reference" "C309"
+		(property "Reference" "C315"
 			(at 200.66 22.86 90)
 			(effects
 				(font
@@ -17989,7 +17989,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C309")
+					(reference "C315")
 					(unit 1)
 				)
 			)
@@ -18205,7 +18205,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "9ada023f-862c-435d-8937-ab3855bf1fce")
-		(property "Reference" "U12"
+		(property "Reference" "U14"
 			(at 295.91 15.748 0)
 			(effects
 				(font
@@ -18458,7 +18458,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "U12")
+					(reference "U14")
 					(unit 2)
 				)
 			)
@@ -18474,7 +18474,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "9b56946a-3013-4201-8eba-b9840d884bf9")
-		(property "Reference" "C62"
+		(property "Reference" "C47"
 			(at 83.566 162.56 0)
 			(effects
 				(font
@@ -18528,7 +18528,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C62")
+					(reference "C47")
 					(unit 1)
 				)
 			)
@@ -18741,7 +18741,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "9cf56bee-fc43-48ba-90a8-7ca9d53f220e")
-		(property "Reference" "C286"
+		(property "Reference" "C292"
 			(at 203.2 127.254 90)
 			(effects
 				(font
@@ -18793,7 +18793,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C286")
+					(reference "C292")
 					(unit 1)
 				)
 			)
@@ -18874,7 +18874,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a48177a4-9446-4246-9cdd-8376c00e26a0")
-		(property "Reference" "L9"
+		(property "Reference" "L10"
 			(at 186.69 154.94 90)
 			(effects
 				(font
@@ -18926,7 +18926,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "L9")
+					(reference "L10")
 					(unit 1)
 				)
 			)
@@ -19009,7 +19009,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a60ce2fe-3f13-407d-88b3-443f3da813d6")
-		(property "Reference" "C74"
+		(property "Reference" "C64"
 			(at 221.996 75.184 0)
 			(effects
 				(font
@@ -19063,7 +19063,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C74")
+					(reference "C64")
 					(unit 1)
 				)
 			)
@@ -19411,7 +19411,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b3785357-7557-4a66-9519-1fbd969dc5ab")
-		(property "Reference" "L7"
+		(property "Reference" "L5"
 			(at 187.96 127 90)
 			(effects
 				(font
@@ -19463,7 +19463,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "L7")
+					(reference "L5")
 					(unit 1)
 				)
 			)
@@ -19478,7 +19478,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "b3a9f6e9-4a44-4f03-8947-24bde891fe68")
-		(property "Reference" "U12"
+		(property "Reference" "U14"
 			(at 328.9935 134.62 0)
 			(effects
 				(font
@@ -19731,7 +19731,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "U12")
+					(reference "U14")
 					(unit 3)
 				)
 			)
@@ -19813,7 +19813,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b447f0c0-906e-4eba-8e87-c9124ecfbb3f")
-		(property "Reference" "R141"
+		(property "Reference" "R129"
 			(at 115.57 163.8299 0)
 			(effects
 				(font
@@ -19867,7 +19867,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "R141")
+					(reference "R129")
 					(unit 1)
 				)
 			)
@@ -20213,7 +20213,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "bc524cf3-392d-401a-a2c7-f23ccc0a7a2e")
-		(property "Reference" "C76"
+		(property "Reference" "C65"
 			(at 373.634 73.152 90)
 			(effects
 				(font
@@ -20265,7 +20265,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C76")
+					(reference "C65")
 					(unit 1)
 				)
 			)
@@ -20282,7 +20282,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bdca1420-c3e7-4dd4-a9b6-4f8b0f8e879f")
-		(property "Reference" "C311"
+		(property "Reference" "C316"
 			(at 269.24 44.45 90)
 			(effects
 				(font
@@ -20334,7 +20334,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C311")
+					(reference "C316")
 					(unit 1)
 				)
 			)
@@ -20350,7 +20350,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c088704d-e65e-4fd7-9b12-7d750909a31d")
-		(property "Reference" "C97"
+		(property "Reference" "C88"
 			(at 373.634 28.702 90)
 			(effects
 				(font
@@ -20402,7 +20402,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C97")
+					(reference "C88")
 					(unit 1)
 				)
 			)
@@ -20419,7 +20419,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c14be06a-80ed-4eed-bce7-b7a798d1d61a")
-		(property "Reference" "C292"
+		(property "Reference" "C295"
 			(at 269.24 88.9 90)
 			(effects
 				(font
@@ -20471,7 +20471,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C292")
+					(reference "C295")
 					(unit 1)
 				)
 			)
@@ -20487,7 +20487,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c18b272e-ac9d-4c13-8ded-994b9cf29c47")
-		(property "Reference" "R160"
+		(property "Reference" "R145"
 			(at 205.74 43.1799 0)
 			(effects
 				(font
@@ -20541,7 +20541,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "R160")
+					(reference "R145")
 					(unit 1)
 				)
 			)
@@ -20558,7 +20558,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c2905384-9cc8-4bdb-b1f4-5fae4fc85d8f")
-		(property "Reference" "C295"
+		(property "Reference" "C298"
 			(at 269.24 62.23 90)
 			(effects
 				(font
@@ -20610,7 +20610,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C295")
+					(reference "C298")
 					(unit 1)
 				)
 			)
@@ -20891,7 +20891,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c6df79e9-8420-4d5a-8385-e0e5435706d3")
-		(property "Reference" "C96"
+		(property "Reference" "C89"
 			(at 373.634 36.322 90)
 			(effects
 				(font
@@ -20943,7 +20943,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C96")
+					(reference "C89")
 					(unit 1)
 				)
 			)
@@ -21026,7 +21026,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c85763d5-4157-41e1-a35e-adb839eae4a8")
-		(property "Reference" "C63"
+		(property "Reference" "C46"
 			(at 219.71 134.6199 0)
 			(effects
 				(font
@@ -21080,7 +21080,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C63")
+					(reference "C46")
 					(unit 1)
 				)
 			)
@@ -21229,7 +21229,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d57b2168-e59d-4cfc-b06b-93ecfa141868")
-		(property "Reference" "C296"
+		(property "Reference" "C299"
 			(at 124.46 43.18 0)
 			(effects
 				(font
@@ -21283,7 +21283,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C296")
+					(reference "C299")
 					(unit 1)
 				)
 			)
@@ -21299,7 +21299,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "da598ddb-e9c9-4fb5-8198-5b6a4c1a3e10")
-		(property "Reference" "C305"
+		(property "Reference" "C309"
 			(at 110.49 90.424 90)
 			(effects
 				(font
@@ -21351,7 +21351,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C305")
+					(reference "C309")
 					(unit 1)
 				)
 			)
@@ -21499,7 +21499,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ddf63d2f-4ca7-4c1a-ad3e-9b9635835b52")
-		(property "Reference" "C287"
+		(property "Reference" "C291"
 			(at 111.506 154.432 90)
 			(effects
 				(font
@@ -21551,7 +21551,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C287")
+					(reference "C291")
 					(unit 1)
 				)
 			)
@@ -21567,7 +21567,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dff76da2-ec14-40e5-951b-346ae67ef639")
-		(property "Reference" "C89"
+		(property "Reference" "C77"
 			(at 234.95 41.9099 0)
 			(effects
 				(font
@@ -21621,7 +21621,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C89")
+					(reference "C77")
 					(unit 1)
 				)
 			)
@@ -21638,7 +21638,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e1b4f28d-5e90-41df-a9f2-51d6e1714249")
-		(property "Reference" "C87"
+		(property "Reference" "C75"
 			(at 91.44 134.6199 0)
 			(effects
 				(font
@@ -21692,7 +21692,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C87")
+					(reference "C75")
 					(unit 1)
 				)
 			)
@@ -21773,7 +21773,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e6742e80-3b93-4f36-ad44-d7329b218c9c")
-		(property "Reference" "C102"
+		(property "Reference" "C94"
 			(at 219.71 109.2199 0)
 			(effects
 				(font
@@ -21827,7 +21827,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C102")
+					(reference "C94")
 					(unit 1)
 				)
 			)
@@ -22044,7 +22044,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "e9aaa773-2749-426a-8199-e5144a3a2279")
-		(property "Reference" "R142"
+		(property "Reference" "R130"
 			(at 104.14 77.978 0)
 			(effects
 				(font
@@ -22098,7 +22098,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "R142")
+					(reference "R130")
 					(unit 1)
 				)
 			)
@@ -22181,7 +22181,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "eaa2c25d-b960-49ce-9cd3-eef30e4cfa72")
-		(property "Reference" "C73"
+		(property "Reference" "C62"
 			(at 373.634 64.262 90)
 			(effects
 				(font
@@ -22233,7 +22233,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C73")
+					(reference "C62")
 					(unit 1)
 				)
 			)
@@ -22316,7 +22316,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "edd3423e-bd5f-415f-9823-904e97f28954")
-		(property "Reference" "C279"
+		(property "Reference" "C278"
 			(at 110.49 77.4699 0)
 			(effects
 				(font
@@ -22370,7 +22370,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C279")
+					(reference "C278")
 					(unit 1)
 				)
 			)
@@ -22386,7 +22386,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ede125f4-da77-4917-a4d5-386984b4b12c")
-		(property "Reference" "C310"
+		(property "Reference" "C314"
 			(at 203.2 90.17 90)
 			(effects
 				(font
@@ -22438,7 +22438,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C310")
+					(reference "C314")
 					(unit 1)
 				)
 			)
@@ -22722,7 +22722,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f7c3d6f9-dc3c-4301-921d-740df080024a")
-		(property "Reference" "C329"
+		(property "Reference" "C333"
 			(at 109.474 106.68 0)
 			(effects
 				(font
@@ -22776,7 +22776,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C329")
+					(reference "C333")
 					(unit 1)
 				)
 			)
@@ -22863,7 +22863,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "fc4e852e-637e-4272-8f88-3fef14bf4eae")
-		(property "Reference" "C294"
+		(property "Reference" "C297"
 			(at 196.596 154.432 90)
 			(effects
 				(font
@@ -22915,7 +22915,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C294")
+					(reference "C297")
 					(unit 1)
 				)
 			)
@@ -22998,7 +22998,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "fd0c7f16-b2e4-4019-a1f6-706bba6733b8")
-		(property "Reference" "R164"
+		(property "Reference" "R150"
 			(at 104.14 107.188 0)
 			(effects
 				(font
@@ -23052,7 +23052,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "R164")
+					(reference "R150")
 					(unit 1)
 				)
 			)
@@ -23068,7 +23068,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fdaabb6f-0e0a-499c-866a-035823fd8c5a")
-		(property "Reference" "C326"
+		(property "Reference" "C330"
 			(at 198.12 110.4899 0)
 			(effects
 				(font
@@ -23122,7 +23122,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C326")
+					(reference "C330")
 					(unit 1)
 				)
 			)
@@ -23138,7 +23138,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "fec74fd8-c933-4089-ac55-2a4f13cb7275")
-		(property "Reference" "R143"
+		(property "Reference" "R131"
 			(at 104.648 88.138 0)
 			(effects
 				(font
@@ -23192,7 +23192,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "R143")
+					(reference "R131")
 					(unit 1)
 				)
 			)
@@ -23208,7 +23208,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fed90f1d-21d7-40a2-b2fc-07983ca4525c")
-		(property "Reference" "C77"
+		(property "Reference" "C66"
 			(at 231.14 162.5599 0)
 			(effects
 				(font
@@ -23262,7 +23262,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/b5a61f10-73c0-4192-b193-ce3106f8c126"
-					(reference "C77")
+					(reference "C66")
 					(unit 1)
 				)
 			)
