@@ -4568,7 +4568,7 @@
 			(uuid "2ee0a5b0-d425-4e73-bd71-5abc59a9dc34")
 		)
 		(instances
-			(project ""
+			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/09ac853e-77ff-4b31-9251-fa1644de4e90"
 					(reference "#PWR02402")
 					(unit 1)
@@ -5479,7 +5479,7 @@
 			(uuid "e45e9f9e-f08f-4465-a600-061a4ae06ba3")
 		)
 		(instances
-			(project ""
+			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/09ac853e-77ff-4b31-9251-fa1644de4e90"
 					(reference "J12")
 					(unit 1)

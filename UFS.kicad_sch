@@ -11148,7 +11148,7 @@
 			(uuid "32e694a8-ba9a-454c-976b-cfecceede989")
 		)
 		(instances
-			(project ""
+			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/310b4488-6e68-4d21-a4ee-d17a8c9bfbef"
 					(reference "U15")
 					(unit 1)

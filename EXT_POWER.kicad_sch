@@ -6261,7 +6261,7 @@
 			(uuid "19cfbaf2-ce61-447f-bc23-1336844d711c")
 		)
 		(instances
-			(project ""
+			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/d587aede-2810-42f0-b79c-28ca841be773"
 					(reference "U18")
 					(unit 1)
@@ -9352,7 +9352,7 @@
 			(uuid "6dabf056-e58a-4fd6-9295-76030a0cc0b0")
 		)
 		(instances
-			(project ""
+			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/d587aede-2810-42f0-b79c-28ca841be773"
 					(reference "Q2")
 					(unit 1)

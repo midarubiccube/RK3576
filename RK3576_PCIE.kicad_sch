@@ -877,7 +877,7 @@
 					)
 				)
 			)
-			(symbol "RK3576_2_1"
+(symbol "RK3576_2_1"
 				(unit_name "VSS1")
 				(rectangle
 					(start -12.7 52.07)
@@ -2367,7 +2367,7 @@
 					)
 				)
 			)
-			(symbol "RK3576_3_1"
+(symbol "RK3576_3_1"
 				(unit_name "VSS2")
 				(rectangle
 					(start -12.7 50.8)
@@ -2707,7 +2707,7 @@
 				(pin power_in line
 					(at -15.24 2.54 0)
 					(length 2.54)
-					(name "VSS_99"
+					(name "VSS_100"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3839,7 +3839,7 @@
 					)
 				)
 			)
-			(symbol "RK3576_4_1"
+(symbol "RK3576_4_1"
 				(unit_name "AVSS")
 				(rectangle
 					(start -12.7 67.31)
@@ -5689,7 +5689,7 @@
 					)
 				)
 			)
-			(symbol "RK3576_5_0"
+(symbol "RK3576_5_0"
 				(unit_name "PMUIO")
 				(polyline
 					(pts
@@ -6336,7 +6336,7 @@
 					)
 				)
 			)
-			(symbol "RK3576_5_1"
+(symbol "RK3576_5_1"
 				(unit_name "PMUIO")
 				(rectangle
 					(start -80.01 54.61)
@@ -7514,7 +7514,7 @@
 				(pin output line
 					(at 72.39 8.89 180)
 					(length 2.54)
-					(name "GPIO0_A3_d"
+					(name "GPIO0_B3_z"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -7926,7 +7926,7 @@
 					)
 				)
 			)
-			(symbol "RK3576_6_1"
+(symbol "RK3576_6_1"
 				(unit_name "DDR")
 				(rectangle
 					(start -38.1 78.74)
@@ -10028,7 +10028,7 @@
 				(pin input line
 					(at -40.64 38.1 0)
 					(length 2.54)
-					(name ""
+					(name "LP5_WCK0P_A"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -10046,7 +10046,7 @@
 				(pin input line
 					(at -40.64 35.56 0)
 					(length 2.54)
-					(name ""
+					(name "LP5_WCK0N_A"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -10262,7 +10262,7 @@
 				(pin input line
 					(at -40.64 -2.54 0)
 					(length 2.54)
-					(name ""
+					(name "LP5_WCK1P_A"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -10280,7 +10280,7 @@
 				(pin input line
 					(at -40.64 -5.08 0)
 					(length 2.54)
-					(name ""
+					(name "LP5_WCK1N_A"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -10406,7 +10406,7 @@
 				(pin input line
 					(at -40.64 -24.13 0)
 					(length 2.54)
-					(name ""
+					(name "LP5_A6_A"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -11324,7 +11324,7 @@
 				(pin input line
 					(at 43.18 -35.56 180)
 					(length 2.54)
-					(name ""
+					(name "LP4_CSN0_B/LP4X_CSN0_B"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -11342,7 +11342,7 @@
 				(pin input line
 					(at 43.18 -38.1 180)
 					(length 2.54)
-					(name ""
+					(name "LP4_CSN1_B/LP4X_CSN1_B"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -11574,7 +11574,7 @@
 					)
 				)
 			)
-			(symbol "RK3576_7_0"
+(symbol "RK3576_7_0"
 				(unit_name "MIPI RX")
 				(polyline
 					(pts
@@ -11617,7 +11617,7 @@
 					)
 				)
 			)
-			(symbol "RK3576_7_1"
+(symbol "RK3576_7_1"
 				(unit_name "MIPI RX")
 				(rectangle
 					(start -27.94 67.31)
@@ -12187,7 +12187,7 @@
 					)
 				)
 			)
-			(symbol "RK3576_8_0"
+(symbol "RK3576_8_0"
 				(unit_name "MIPI TX")
 				(polyline
 					(pts
@@ -12218,7 +12218,7 @@
 					)
 				)
 			)
-			(symbol "RK3576_8_1"
+(symbol "RK3576_8_1"
 				(unit_name "MIPI TX")
 				(rectangle
 					(start -27.94 54.61)
@@ -12364,7 +12364,7 @@
 				(pin input line
 					(at 29.21 30.48 180)
 					(length 2.54)
-					(name "MIPI_CPHY_DSI_TX_TRIO1_B"
+					(name "MIPI_CPHY_DSI_TX_TRIO1_C"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -12436,7 +12436,7 @@
 				(pin input line
 					(at 29.21 16.51 180)
 					(length 2.54)
-					(name ""
+					(name "MIPI_DPHY_DSI_TX_D3P/NO_USE"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -12454,7 +12454,7 @@
 				(pin input line
 					(at 29.21 10.16 180)
 					(length 2.54)
-					(name "MIPI_CPHY_DSI_TX_TRIO0_A"
+					(name "MIPI_CPHY_CSI_RX_TRIO0_A"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -12472,7 +12472,7 @@
 				(pin input line
 					(at 29.21 7.62 180)
 					(length 2.54)
-					(name "MIPI_CPHY_DSI_TX_TRIO0_B"
+					(name "MIPI_CPHY_CSI_RX_TRIO0_B"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -12490,7 +12490,7 @@
 				(pin input line
 					(at 29.21 2.54 180)
 					(length 2.54)
-					(name "MIPI_CPHY_DSI_TX_TRIO0_C"
+					(name "MIPI_CPHY_CSI_RX_TRIO0_C"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -12508,7 +12508,7 @@
 				(pin input line
 					(at 29.21 0 180)
 					(length 2.54)
-					(name "MIPI_CPHY_DSI_TX_TRIO1_A"
+					(name "MIPI_CPHY_CSI_RX_TRIO1_A"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -12526,7 +12526,7 @@
 				(pin input line
 					(at 29.21 -3.81 180)
 					(length 2.54)
-					(name "MIPI_CPHY_DSI_TX_TRIO1_B"
+					(name "MIPI_CPHY_CSI_RX_TRIO1_B"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -12544,7 +12544,7 @@
 				(pin input line
 					(at 29.21 -6.35 180)
 					(length 2.54)
-					(name "MIPI_CPHY_DSI_TX_TRIO1_B"
+					(name "MIPI_CPHY_CSI_RX_TRIO1_C"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -12562,7 +12562,7 @@
 				(pin input line
 					(at 29.21 -10.16 180)
 					(length 2.54)
-					(name "MIPI_CPHY_DSI_TX_TRIO2_A"
+					(name "MIPI_CPHY_CSI_RX_TRIO2_A"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -12580,7 +12580,7 @@
 				(pin input line
 					(at 29.21 -12.7 180)
 					(length 2.54)
-					(name "MIPI_CPHY_DSI_TX_TRIO2_B"
+					(name "MIPI_CPHY_CSI_RX_TRIO2_B"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -12598,7 +12598,7 @@
 				(pin input line
 					(at 29.21 -17.78 180)
 					(length 2.54)
-					(name "MIPI_CPHY_DSI_TX_TRIO2_C"
+					(name "MIPI_CPHY_CSI_RX_TRIO2_C"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -12616,7 +12616,7 @@
 				(pin input line
 					(at 29.21 -20.32 180)
 					(length 2.54)
-					(name ""
+					(name "MIPI_DPHY_CSI0_RX_D3P/NO_USE"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -12704,7 +12704,7 @@
 					)
 				)
 			)
-			(symbol "RK3576_9_1"
+(symbol "RK3576_9_1"
 				(unit_name "PCIE/SATA")
 				(rectangle
 					(start -40.64 38.1)
@@ -13626,7 +13626,7 @@
 				(pin input line
 					(at 44.45 -16.51 180)
 					(length 2.54)
-					(name "PCIE0_RXN"
+					(name "PCIE1_RXN"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -13678,7 +13678,7 @@
 					)
 				)
 			)
-			(symbol "RK3576_10_1"
+(symbol "RK3576_10_1"
 				(unit_name "USB3 OTG0/DP1.4 Alt")
 				(rectangle
 					(start -21.59 34.29)
@@ -14170,7 +14170,7 @@
 				(pin input line
 					(at 24.13 -6.35 180)
 					(length 2.54)
-					(name "DP_TX_D3N"
+					(name "DP_TX_D3P"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -14276,7 +14276,7 @@
 					)
 				)
 			)
-			(symbol "RK3576_11_1"
+(symbol "RK3576_11_1"
 				(unit_name "USB2.0")
 				(rectangle
 					(start -21.59 34.29)
@@ -14580,7 +14580,7 @@
 					)
 				)
 			)
-			(symbol "RK3576_12_1"
+(symbol "RK3576_12_1"
 				(unit_name "UFS2.0")
 				(rectangle
 					(start -16.51 24.13)
@@ -14820,7 +14820,7 @@
 					)
 				)
 			)
-			(symbol "RK3576_13_1"
+(symbol "RK3576_13_1"
 				(unit_name "SARADC")
 				(rectangle
 					(start -11.43 27.94)
@@ -15060,7 +15060,7 @@
 					)
 				)
 			)
-			(symbol "RK3576_14_1"
+(symbol "RK3576_14_1"
 				(unit_name "HDMI TX/eDP TX Combo Phy")
 				(rectangle
 					(start -17.78 36.83)
@@ -15680,7 +15680,7 @@
 					)
 				)
 			)
-			(symbol "RK3576_15_0"
+(symbol "RK3576_15_0"
 				(unit_name "VCCIO0 Domain")
 				(polyline
 					(pts
@@ -16159,7 +16159,7 @@
 					)
 				)
 			)
-			(symbol "RK3576_15_1"
+(symbol "RK3576_15_1"
 				(unit_name "VCCIO0 Domain")
 				(rectangle
 					(start -62.23 26.67)
@@ -16727,7 +16727,7 @@
 				(pin output line
 					(at 64.77 0 180)
 					(length 2.54)
-					(name "GPIO1_A5_u"
+					(name "GPIO1_A6_u"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -16817,7 +16817,7 @@
 				(pin output line
 					(at 64.77 -16.51 180)
 					(length 2.54)
-					(name "GPIO1_B2_d"
+					(name "GPIO1_B3_u"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -16851,7 +16851,7 @@
 					)
 				)
 			)
-			(symbol "RK3576_16_0"
+(symbol "RK3576_16_0"
 				(unit_name "VCCIO1 Domain")
 				(polyline
 					(pts
@@ -17234,7 +17234,7 @@
 					)
 				)
 			)
-			(symbol "RK3576_16_1"
+(symbol "RK3576_16_1"
 				(unit_name "VCCIO1 Domain")
 				(rectangle
 					(start -77.47 16.51)
@@ -17634,7 +17634,7 @@
 					)
 				)
 			)
-			(symbol "RK3576_17_0"
+(symbol "RK3576_17_0"
 				(unit_name "VCCIO2 Domain")
 				(polyline
 					(pts
@@ -18133,7 +18133,7 @@
 					)
 				)
 			)
-			(symbol "RK3576_17_1"
+(symbol "RK3576_17_1"
 				(unit_name "VCCIO2 Domain")
 				(rectangle
 					(start -68.58 26.67)
@@ -18853,7 +18853,7 @@
 				(pin output line
 					(at 73.66 -22.86 180)
 					(length 2.54)
-					(name "VCCIO3_VCC"
+					(name "VCCIO2_VCC"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -18869,7 +18869,7 @@
 					)
 				)
 			)
-			(symbol "RK3576_18_0"
+(symbol "RK3576_18_0"
 				(unit_name "VCCIO3 Domain")
 				(polyline
 					(pts
@@ -19808,7 +19808,7 @@
 					)
 				)
 			)
-			(symbol "RK3576_18_1"
+(symbol "RK3576_18_1"
 				(unit_name "VCCIO3 Domain")
 				(rectangle
 					(start -82.55 35.56)
@@ -20269,7 +20269,7 @@
 						)
 					)
 				)
-				(text "ETH1_TXD_M1"
+				(text "ETH1_RXCLK_M1"
 					(at 62.738 17.78 0)
 					(effects
 						(font
@@ -20428,7 +20428,7 @@
 				(pin output line
 					(at 85.09 20.32 180)
 					(length 2.54)
-					(name "GPIO1_B5_d"
+					(name "GPIO1_B6_d"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -20446,7 +20446,7 @@
 				(pin output line
 					(at 85.09 17.78 180)
 					(length 2.54)
-					(name "GPIO1_B5_d"
+					(name "GPIO1_B7_d"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -20732,7 +20732,7 @@
 					)
 				)
 			)
-			(symbol "RK3576_19_0"
+(symbol "RK3576_19_0"
 				(unit_name "VCCIO4 Domain")
 				(polyline
 					(pts
@@ -22495,7 +22495,7 @@
 					)
 				)
 			)
-			(symbol "RK3576_19_1"
+(symbol "RK3576_19_1"
 				(unit_name "VCCIO4 Domain")
 				(rectangle
 					(start -82.55 57.15)
@@ -23783,7 +23783,7 @@
 				(pin output line
 					(at 85.09 -24.13 180)
 					(length 2.54)
-					(name "GPIO3_D4_d"
+					(name "GPIO2_D4_d"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -23801,7 +23801,7 @@
 				(pin output line
 					(at 85.09 -26.67 180)
 					(length 2.54)
-					(name "GPIO3_D5_d"
+					(name "GPIO2_D5_d"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -23819,7 +23819,7 @@
 				(pin output line
 					(at 85.09 -29.21 180)
 					(length 2.54)
-					(name "GPIO3_D6_d"
+					(name "GPIO2_D6_d"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -23837,7 +23837,7 @@
 				(pin output line
 					(at 85.09 -31.75 180)
 					(length 2.54)
-					(name "GPIO3_D7_d"
+					(name "GPIO2_D7_d"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -23943,7 +23943,7 @@
 					)
 				)
 			)
-			(symbol "RK3576_20_0"
+(symbol "RK3576_20_0"
 				(unit_name "VCCIO5 Domain")
 				(polyline
 					(pts
@@ -26106,7 +26106,7 @@
 					)
 				)
 			)
-			(symbol "RK3576_20_1"
+(symbol "RK3576_20_1"
 				(unit_name "VCCIO5 Domain")
 				(rectangle
 					(start -90.17 57.15)
@@ -27608,7 +27608,7 @@
 				(pin output line
 					(at 95.25 -7.62 180)
 					(length 2.54)
-					(name "GPIO4_C5_d"
+					(name "GPIO3_C5_d"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -27626,7 +27626,7 @@
 				(pin output line
 					(at 95.25 -10.16 180)
 					(length 2.54)
-					(name "GPIO4_C6_d"
+					(name "GPIO3_C6_d"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -27644,7 +27644,7 @@
 				(pin output line
 					(at 95.25 -12.7 180)
 					(length 2.54)
-					(name "GPIO4_C7_d"
+					(name "GPIO3_C7_d"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -27876,7 +27876,7 @@
 					)
 				)
 			)
-			(symbol "RK3576_21_0"
+(symbol "RK3576_21_0"
 				(unit_name "VCCIO6 Domain")
 				(polyline
 					(pts
@@ -28171,7 +28171,7 @@
 					)
 				)
 			)
-			(symbol "RK3576_21_1"
+(symbol "RK3576_21_1"
 				(unit_name "VCCIO6 Domain")
 				(rectangle
 					(start -54.61 22.86)
@@ -28605,7 +28605,7 @@
 				(pin output line
 					(at 57.15 -7.62 180)
 					(length 2.54)
-					(name "GPIO4_C6_d"
+					(name "GPIO4_C7_d"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -28639,7 +28639,7 @@
 					)
 				)
 			)
-			(symbol "RK3576_22_1"
+(symbol "RK3576_22_1"
 				(unit_name "VCCIO7 Domain")
 				(rectangle
 					(start -13.97 24.13)
@@ -28781,7 +28781,7 @@
 				(pin output line
 					(at 16.51 7.62 180)
 					(length 2.54)
-					(name "GPIO4_D0_d"
+					(name "GPIO4_D1_d"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -28869,8 +28869,7 @@
 					)
 				)
 			)
-			(embedded_fonts no)
-		)
+)
 		(symbol "power:GND"
 			(power)
 			(pin_numbers
@@ -32634,7 +32633,7 @@
 			(uuid "5f2f61cb-7b18-4df9-a623-c0475ab011d9")
 		)
 		(instances
-			(project ""
+			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/d593ca34-8ccc-46e0-97ea-e71a1e590add"
 					(reference "U9")
 					(unit 9)

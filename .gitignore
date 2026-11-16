@@ -11,3 +11,4 @@ _autosave*
 *.zip
 footprint/
 *.pdf
+tmp/

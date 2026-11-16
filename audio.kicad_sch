@@ -3290,7 +3290,7 @@
 			(uuid "88a8d5e7-d412-488c-ba18-a259b7c671c9")
 		)
 		(instances
-			(project ""
+			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/c7d99d0d-6fa1-4e10-a8cc-90e56abc6ae2"
 					(reference "J8")
 					(unit 1)
@@ -4664,7 +4664,7 @@
 			(uuid "9544318e-2e10-4beb-9445-90f7a1963ec1")
 		)
 		(instances
-			(project ""
+			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/c7d99d0d-6fa1-4e10-a8cc-90e56abc6ae2"
 					(reference "U20")
 					(unit 1)
@@ -4934,7 +4934,7 @@
 			(uuid "ff07c319-d8c7-4be1-92f3-1b7b01411712")
 		)
 		(instances
-			(project ""
+			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/c7d99d0d-6fa1-4e10-a8cc-90e56abc6ae2"
 					(reference "#PWR02301")
 					(unit 1)
