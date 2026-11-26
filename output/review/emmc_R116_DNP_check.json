@@ -1,0 +1,11 @@
+{
+  "result": "PASS",
+  "R114": "0 ohm, fitted",
+  "R116": "DNP, value retained at 2K2",
+  "eMMC": "U6",
+  "VCC": "3.3V through R45=0 ohm",
+  "VCCQ": "1.8V through R114=0 ohm",
+  "CMD_DAT0_pullups": "10K to 1.8V",
+  "schematic_connections": "unchanged from previous eMMC power fix",
+  "PCB": "not modified"
+}

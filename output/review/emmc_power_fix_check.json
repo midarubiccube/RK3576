@@ -1,0 +1,12 @@
+{
+  "result": "PASS",
+  "emmc_reference": "U6",
+  "VCC": "3.3V via R45=0 ohm",
+  "VCCQ": "1.8V via existing R114=0 ohm",
+  "CMD_pullup": "R117=10K to VCCIO_FLASH",
+  "DAT0_pullup": "R109=10K to VCCIO_FLASH",
+  "SoC_VCCIO0": "U8.1J20 to VCCIO_FLASH",
+  "VDDI": "unchanged, capacitor only",
+  "modified_file": "Storage.kicad_sch",
+  "note": "R34 in earlier review is now R45 after reannotation. PCB not updated."
+}

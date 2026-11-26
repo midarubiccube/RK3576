@@ -1,0 +1,1726 @@
+ERC レポート (2026-11-19T18:38:54+0900, エンコーディング UTF8)
+レポート に含まれるもの: エラー, 警告
+
+***** シート /
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(133.35 mm, 50.80 mm): 階層シートピン I2C8{I2C}
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(158.75 mm, 50.80 mm): 階層シートピン I2C4{I2C}
+[hier_label_mismatch]: シートピン CSI3{MIPI} に対応する階層ラベルがシート内にありません
+    ; error
+    @(132.08 mm, 152.40 mm): 階層シートピン CSI3{MIPI}
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(132.08 mm, 152.40 mm): 階層シートピン CSI3{MIPI}
+[hier_label_mismatch]: シートピン CSI4{MIPI} に対応する階層ラベルがシート内にありません
+    ; error
+    @(137.16 mm, 152.40 mm): 階層シートピン CSI4{MIPI}
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(137.16 mm, 152.40 mm): 階層シートピン CSI4{MIPI}
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(190.50 mm, 97.79 mm): 階層シートピン SAI0{SAI}
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(133.35 mm, 59.69 mm): ラベル 'MIC2P'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(133.35 mm, 63.50 mm): ラベル 'MIC2N'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(195.58 mm, 102.87 mm): ラベル 'BT.RXD'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(195.58 mm, 105.41 mm): ラベル 'BT.TXD'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(196.85 mm, 118.11 mm): ラベル 'BT.TX'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(196.85 mm, 120.65 mm): ラベル 'BT.RX'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(36.83 mm, 110.49 mm): ラベル 'ETH0.CLKOUT'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(232.41 mm, 110.49 mm): ラベル 'ETH1.CLKOUT'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(106.68 mm, 31.75 mm): ラベル 'CSI1.D0N'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(106.68 mm, 34.29 mm): ラベル 'CSI1.D0P'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(106.68 mm, 39.37 mm): ラベル 'CSI1.D1N'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(106.68 mm, 41.91 mm): ラベル 'CSI1.D1P'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(107.95 mm, 45.72 mm): ラベル 'CSI1.CLKN'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(107.95 mm, 48.26 mm): ラベル 'CSI1.CLKP'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(106.68 mm, 52.07 mm): ラベル 'CSI2.D0N'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(106.68 mm, 54.61 mm): ラベル 'CSI2.D0P'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(106.68 mm, 58.42 mm): ラベル 'CSI2.D1N'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(106.68 mm, 60.96 mm): ラベル 'CSI2.D1P'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(107.95 mm, 66.04 mm): ラベル 'CSI2.CLKN'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(107.95 mm, 68.58 mm): ラベル 'CSI2.CLKP'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(234.95 mm, 49.53 mm): ラベル 'CSI1.D0N'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(234.95 mm, 52.07 mm): ラベル 'CSI1.D0P'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(234.95 mm, 57.15 mm): ラベル 'CSI1.D1N'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(234.95 mm, 59.69 mm): ラベル 'CSI1.D1P'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(233.68 mm, 64.77 mm): ラベル 'CSI1.CLKN'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(233.68 mm, 67.31 mm): ラベル 'CSI1.CLKP'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(234.95 mm, 72.39 mm): ラベル 'CSI2.D0N'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(234.95 mm, 74.93 mm): ラベル 'CSI2.D0P'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(234.95 mm, 80.01 mm): ラベル 'CSI2.D1N'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(234.95 mm, 82.55 mm): ラベル 'CSI2.D1P'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(233.68 mm, 87.63 mm): ラベル 'CSI2.CLKN'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(233.68 mm, 90.17 mm): ラベル 'CSI2.CLKP'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(237.49 mm, 109.22 mm): ラベル 'SAI0.MCLK'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(237.49 mm, 111.76 mm): ラベル 'SAI0.SDO0'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(237.49 mm, 114.30 mm): ラベル 'SAI0.SCLK'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(237.49 mm, 116.84 mm): ラベル 'SAI0.LRCK'
+[label_dangling]: ラベルがどこにも接続されていない
+    ; error
+    @(237.49 mm, 123.19 mm): ラベル 'SAI0.SDI0'
+[lib_symbol_mismatch]: シンボル '+5V' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(212.09 mm, 80.01 mm): シンボル #PWR023003 [+5V]
+[footprint_link_issues]: フットプリント 'BGA-200_10.0x14.5mm_Layout12x22_P0.80x0.65mm' がライブラリ'Package_BGA'にありません。
+    ; warning
+    @(90.17 mm, 68.58 mm): シンボル U8 [LPDDR4]
+[footprint_link_issues]: フットプリント 'BGA-200_10.0x14.5mm_Layout12x22_P0.80x0.65mm' がライブラリ'Package_BGA'にありません。
+    ; warning
+    @(181.61 mm, 71.12 mm): シンボル U8 [LPDDR4]
+[net_not_bus_member]: 表示上はネット /LPDDR4/B.DQS1P はバス /LPDDR4/A{LPDDR4} に接続されていますが、バスのメンバーではありません
+    ; warning
+    @(213.36 mm, 76.20 mm): バス-配線 エントリー
+    @(213.36 mm, 74.93 mm): 垂直バス, 長さ 1.27 mm
+[net_not_bus_member]: 表示上はネット /LPDDR4/B.DQS1N はバス /LPDDR4/A{LPDDR4} に接続されていますが、バスのメンバーではありません
+    ; warning
+    @(213.36 mm, 78.74 mm): バス-配線 エントリー
+    @(213.36 mm, 76.20 mm): 垂直バス, 長さ 2.54 mm
+[net_not_bus_member]: 表示上はネット /LPDDR4/B.DQ8 はバス /LPDDR4/A{LPDDR4} に接続されていますが、バスのメンバーではありません
+    ; warning
+    @(213.36 mm, 81.28 mm): バス-配線 エントリー
+    @(213.36 mm, 81.28 mm): 垂直バス, 長さ 2.54 mm
+[net_not_bus_member]: 表示上はネット /LPDDR4/B.DQ9 はバス /LPDDR4/A{LPDDR4} に接続されていますが、バスのメンバーではありません
+    ; warning
+    @(213.36 mm, 83.82 mm): バス-配線 エントリー
+    @(213.36 mm, 81.28 mm): 垂直バス, 長さ 2.54 mm
+[net_not_bus_member]: 表示上はネット /LPDDR4/B.DQ10 はバス /LPDDR4/A{LPDDR4} に接続されていますが、バスのメンバーではありません
+    ; warning
+    @(213.36 mm, 86.36 mm): バス-配線 エントリー
+    @(213.36 mm, 86.36 mm): 垂直バス, 長さ 2.54 mm
+[net_not_bus_member]: 表示上はネット /LPDDR4/B.DQ11 はバス /LPDDR4/A{LPDDR4} に接続されていますが、バスのメンバーではありません
+    ; warning
+    @(213.36 mm, 88.90 mm): バス-配線 エントリー
+    @(213.36 mm, 86.36 mm): 垂直バス, 長さ 2.54 mm
+[net_not_bus_member]: 表示上はネット /LPDDR4/B.DQ12 はバス /LPDDR4/A{LPDDR4} に接続されていますが、バスのメンバーではありません
+    ; warning
+    @(213.36 mm, 91.44 mm): バス-配線 エントリー
+    @(213.36 mm, 91.44 mm): 垂直バス, 長さ 2.54 mm
+[net_not_bus_member]: 表示上はネット /LPDDR4/B.DQ13 はバス /LPDDR4/A{LPDDR4} に接続されていますが、バスのメンバーではありません
+    ; warning
+    @(213.36 mm, 93.98 mm): バス-配線 エントリー
+    @(213.36 mm, 91.44 mm): 垂直バス, 長さ 2.54 mm
+[net_not_bus_member]: 表示上はネット /LPDDR4/B.DQ14 はバス /LPDDR4/A{LPDDR4} に接続されていますが、バスのメンバーではありません
+    ; warning
+    @(213.36 mm, 96.52 mm): バス-配線 エントリー
+    @(213.36 mm, 96.52 mm): 垂直バス, 長さ 2.54 mm
+[net_not_bus_member]: 表示上はネット /LPDDR4/B.DQ15 はバス /LPDDR4/A{LPDDR4} に接続されていますが、バスのメンバーではありません
+    ; warning
+    @(213.36 mm, 99.06 mm): バス-配線 エントリー
+    @(213.36 mm, 99.06 mm): 垂直バス, 長さ 2.54 mm
+[net_not_bus_member]: 表示上はネット /LPDDR4/B.DMI1 はバス /LPDDR4/A{LPDDR4} に接続されていますが、バスのメンバーではありません
+    ; warning
+    @(213.36 mm, 101.60 mm): バス-配線 エントリー
+    @(213.36 mm, 99.06 mm): 垂直バス, 長さ 2.54 mm
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(36.83 mm, 121.92 mm): 水平ワイヤー, 長さ 8.89 mm
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(36.83 mm, 124.46 mm): 水平ワイヤー, 長さ 8.89 mm
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(36.83 mm, 127.00 mm): 水平ワイヤー, 長さ 8.89 mm
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(36.83 mm, 129.54 mm): 水平ワイヤー, 長さ 8.89 mm
+[lib_symbol_mismatch]: シンボル 'Crystal_GND24' が、ライブラリ 'Device' のコピーと一致しません
+    ; warning
+    @(262.89 mm, 147.32 mm): シンボル Y5 [Crystal_GND24]
+[global_label_dangling]: グローバル ラベルは回路図中のどこにも接続されていない
+    ; warning
+    @(162.56 mm, 45.72 mm): グローバル ラベル 'HP_DET_L'
+[global_label_dangling]: グローバル ラベルは回路図中のどこにも接続されていない
+    ; warning
+    @(162.56 mm, 48.26 mm): グローバル ラベル 'LED_RED_EN'
+[global_label_dangling]: グローバル ラベルは回路図中のどこにも接続されていない
+    ; warning
+    @(162.56 mm, 50.80 mm): グローバル ラベル 'LED_GREEN_EN'
+[net_not_bus_member]: 表示上はネット /RK3576_VCCIO2・3/BT.TX はバス /RK3576_VCCIO2・3/BT{UART} に接続されていますが、バスのメンバーではありません
+    ; warning
+    @(196.85 mm, 118.11 mm): バス-配線 エントリー
+    @(199.39 mm, 113.03 mm): 垂直バス, 長さ 2.54 mm
+[net_not_bus_member]: 表示上はネット /RK3576_VCCIO2・3/BT.RX はバス /RK3576_VCCIO2・3/BT{UART} に接続されていますが、バスのメンバーではありません
+    ; warning
+    @(196.85 mm, 120.65 mm): バス-配線 エントリー
+    @(199.39 mm, 115.57 mm): 垂直バス, 長さ 2.54 mm
+[global_label_dangling]: グローバル ラベルは回路図中のどこにも接続されていない
+    ; warning
+    @(67.31 mm, 104.14 mm): グローバル ラベル 'PCIE_RST'
+[lib_symbol_mismatch]: シンボル 'Crystal_GND24' が、ライブラリ 'Device' のコピーと一致しません
+    ; warning
+    @(49.53 mm, 129.54 mm): シンボル Y2 [Crystal_GND24]
+[footprint_link_issues]: フットプリント 'Diodes_UDFN-10_1.0x2.5mm_P0.5mm' がライブラリ'Package_DFN_QFN'にありません。
+    ; warning
+    @(44.45 mm, 260.35 mm): シンボル D3 [D3V3XA4B10LP]
+[lib_symbol_mismatch]: シンボル 'D3V3XA4B10LP' が、ライブラリ 'Power_Protection' のコピーと一致しません
+    ; warning
+    @(44.45 mm, 260.35 mm): シンボル D3 [D3V3XA4B10LP]
+[lib_symbol_mismatch]: シンボル 'Crystal_GND24' が、ライブラリ 'Device' のコピーと一致しません
+    ; warning
+    @(245.11 mm, 129.54 mm): シンボル Y1 [Crystal_GND24]
+[footprint_link_issues]: フットプリント 'Diodes_UDFN-10_1.0x2.5mm_P0.5mm' がライブラリ'Package_DFN_QFN'にありません。
+    ; warning
+    @(99.06 mm, 260.35 mm): シンボル D4 [D3V3XA4B10LP]
+[lib_symbol_mismatch]: シンボル 'D3V3XA4B10LP' が、ライブラリ 'Power_Protection' のコピーと一致しません
+    ; warning
+    @(99.06 mm, 260.35 mm): シンボル D4 [D3V3XA4B10LP]
+[footprint_link_issues]: フットプリント 'Diodes_UDFN-10_1.0x2.5mm_P0.5mm' がライブラリ'Package_DFN_QFN'にありません。
+    ; warning
+    @(156.21 mm, 260.35 mm): シンボル D1 [D3V3XA4B10LP]
+[lib_symbol_mismatch]: シンボル 'D3V3XA4B10LP' が、ライブラリ 'Power_Protection' のコピーと一致しません
+    ; warning
+    @(156.21 mm, 260.35 mm): シンボル D1 [D3V3XA4B10LP]
+[footprint_link_issues]: フットプリント 'Diodes_UDFN-10_1.0x2.5mm_P0.5mm' がライブラリ'Package_DFN_QFN'にありません。
+    ; warning
+    @(210.82 mm, 260.35 mm): シンボル D2 [D3V3XA4B10LP]
+[lib_symbol_mismatch]: シンボル 'D3V3XA4B10LP' が、ライブラリ 'Power_Protection' のコピーと一致しません
+    ; warning
+    @(210.82 mm, 260.35 mm): シンボル D2 [D3V3XA4B10LP]
+[global_label_dangling]: グローバル ラベルは回路図中のどこにも接続されていない
+    ; warning
+    @(190.50 mm, 39.37 mm): グローバル ラベル 'LCD_BL_EN'
+[global_label_dangling]: グローバル ラベルは回路図中のどこにも接続されていない
+    ; warning
+    @(190.50 mm, 46.99 mm): グローバル ラベル 'PCIE_RST'
+[global_label_dangling]: グローバル ラベルは回路図中のどこにも接続されていない
+    ; warning
+    @(181.61 mm, 101.60 mm): グローバル ラベル 'PWM2_CH6_M2'
+[global_label_dangling]: グローバル ラベルは回路図中のどこにも接続されていない
+    ; warning
+    @(181.61 mm, 104.14 mm): グローバル ラベル 'PWM2_CH7_M2'
+[global_label_dangling]: グローバル ラベルは回路図中のどこにも接続されていない
+    ; warning
+    @(181.61 mm, 110.49 mm): グローバル ラベル 'GPIO3_A0_D'
+[global_label_dangling]: グローバル ラベルは回路図中のどこにも接続されていない
+    ; warning
+    @(181.61 mm, 115.57 mm): グローバル ラベル 'MIPI_DPHY_CSI4_CAM_CLKOUT'
+[lib_symbol_mismatch]: シンボル '+5V' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(203.20 mm, 124.46 mm): シンボル #PWR01209 [+5V]
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(256.54 mm, 46.99 mm): 水平ワイヤー, 長さ 3.81 mm
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(233.68 mm, 49.53 mm): 水平ワイヤー, 長さ 22.86 mm
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(233.68 mm, 52.07 mm): 水平ワイヤー, 長さ 22.86 mm
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(252.73 mm, 54.61 mm): 水平ワイヤー, 長さ 3.81 mm
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(233.68 mm, 57.15 mm): 水平ワイヤー, 長さ 22.86 mm
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(233.68 mm, 59.69 mm): 水平ワイヤー, 長さ 22.86 mm
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(252.73 mm, 62.23 mm): 水平ワイヤー, 長さ 3.81 mm
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(233.68 mm, 64.77 mm): 水平ワイヤー, 長さ 22.86 mm
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(233.68 mm, 67.31 mm): 水平ワイヤー, 長さ 22.86 mm
+[global_label_dangling]: グローバル ラベルは回路図中のどこにも接続されていない
+    ; warning
+    @(247.65 mm, 95.25 mm): グローバル ラベル 'MIPI_DPHY_CSI1_CAM_CLKOUT'
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(252.73 mm, 69.85 mm): 水平ワイヤー, 長さ 3.81 mm
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(233.68 mm, 72.39 mm): 水平ワイヤー, 長さ 22.86 mm
+[global_label_dangling]: グローバル ラベルは回路図中のどこにも接続されていない
+    ; warning
+    @(247.65 mm, 100.33 mm): グローバル ラベル 'MIPI_DPHY_CSI2_CAM_CLKOUT'
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(233.68 mm, 74.93 mm): 水平ワイヤー, 長さ 22.86 mm
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(252.73 mm, 77.47 mm): 水平ワイヤー, 長さ 3.81 mm
+[global_label_dangling]: グローバル ラベルは回路図中のどこにも接続されていない
+    ; warning
+    @(247.65 mm, 102.87 mm): グローバル ラベル 'MIPI_DPHY_CSI1_PDN_H'
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(233.68 mm, 80.01 mm): 水平ワイヤー, 長さ 22.86 mm
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(233.68 mm, 82.55 mm): 水平ワイヤー, 長さ 22.86 mm
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(252.73 mm, 85.09 mm): 水平ワイヤー, 長さ 3.81 mm
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(233.68 mm, 87.63 mm): 水平ワイヤー, 長さ 22.86 mm
+[global_label_dangling]: グローバル ラベルは回路図中のどこにも接続されていない
+    ; warning
+    @(247.65 mm, 110.49 mm): グローバル ラベル 'MIPI_DPHY_CSI2_PDN_H'
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(233.68 mm, 90.17 mm): 水平ワイヤー, 長さ 22.86 mm
+[global_label_dangling]: グローバル ラベルは回路図中のどこにも接続されていない
+    ; warning
+    @(247.65 mm, 113.03 mm): グローバル ラベル 'MIPI_DPHY_CSI1/2_RST'
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(252.73 mm, 92.71 mm): 水平ワイヤー, 長さ 3.81 mm
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(247.65 mm, 95.25 mm): 水平ワイヤー, 長さ 8.89 mm
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(252.73 mm, 97.79 mm): 水平ワイヤー, 長さ 3.81 mm
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(247.65 mm, 100.33 mm): 水平ワイヤー, 長さ 8.89 mm
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(247.65 mm, 102.87 mm): 水平ワイヤー, 長さ 8.89 mm
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(208.28 mm, 105.41 mm): 水平ワイヤー, 長さ 48.26 mm
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(208.28 mm, 107.95 mm): 水平ワイヤー, 長さ 48.26 mm
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(247.65 mm, 110.49 mm): 水平ワイヤー, 長さ 8.89 mm
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(247.65 mm, 113.03 mm): 水平ワイヤー, 長さ 8.89 mm
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(256.54 mm, 115.57 mm): 垂直ワイヤー, 長さ 2.54 mm
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(256.54 mm, 120.65 mm): 垂直ワイヤー, 長さ 2.54 mm
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(252.73 mm, 128.27 mm): 水平ワイヤー, 長さ 3.81 mm
+[unconnected_wire_endpoint]: 未接続の配線終端
+    ; warning
+    @(252.73 mm, 130.81 mm): 水平ワイヤー, 長さ 3.81 mm
+[global_label_dangling]: グローバル ラベルは回路図中のどこにも接続されていない
+    ; warning
+    @(198.12 mm, 91.44 mm): グローバル ラベル 'MIPI_DPHY_CSI3/4_RST'
+[global_label_dangling]: グローバル ラベルは回路図中のどこにも接続されていない
+    ; warning
+    @(198.12 mm, 93.98 mm): グローバル ラベル 'MIPI_DPHY_CSI1/2_RST'
+[global_label_dangling]: グローバル ラベルは回路図中のどこにも接続されていない
+    ; warning
+    @(198.12 mm, 96.52 mm): グローバル ラベル 'MIPI_DPHY_CSI2_PDN_H'
+[global_label_dangling]: グローバル ラベルは回路図中のどこにも接続されていない
+    ; warning
+    @(199.39 mm, 102.87 mm): グローバル ラベル 'MIPI_DPHY_CSI1_PDN_H'
+[global_label_dangling]: グローバル ラベルは回路図中のどこにも接続されていない
+    ; warning
+    @(198.12 mm, 114.30 mm): グローバル ラベル 'MIPI_DPHY_CSI4_PDN_H'
+[global_label_dangling]: グローバル ラベルは回路図中のどこにも接続されていない
+    ; warning
+    @(198.12 mm, 116.84 mm): グローバル ラベル 'MIPI_DPHY_CSI3_PDN_H'
+[global_label_dangling]: グローバル ラベルは回路図中のどこにも接続されていない
+    ; warning
+    @(198.12 mm, 121.92 mm): グローバル ラベル 'FAN_PWM2_CH7_M3'
+[global_label_dangling]: グローバル ラベルは回路図中のどこにも接続されていない
+    ; warning
+    @(198.12 mm, 127.00 mm): グローバル ラベル 'MIPI_DPHY_CSI1_CAM_CLKOUT'
+[global_label_dangling]: グローバル ラベルは回路図中のどこにも接続されていない
+    ; warning
+    @(198.12 mm, 129.54 mm): グローバル ラベル 'MIPI_DPHY_CSI2_CAM_CLKOUT'
+[lib_symbol_issues]: シンボル 'Q_NMOS_GSD' がシンボル ライブラリ 'Device' 内に見つかりません
+    ; warning
+    @(81.28 mm, 81.28 mm): シンボル Q3 [Q_NMOS_GSD]
+[lib_symbol_issues]: シンボル 'Q_NMOS_GSD' がシンボル ライブラリ 'Device' 内に見つかりません
+    ; warning
+    @(99.06 mm, 81.28 mm): シンボル Q6 [Q_NMOS_GSD]
+[lib_symbol_issues]: シンボル 'Q_NMOS_GSD' がシンボル ライブラリ 'Device' 内に見つかりません
+    ; warning
+    @(118.11 mm, 81.28 mm): シンボル Q5 [Q_NMOS_GSD]
+[lib_symbol_issues]: シンボル 'Q_NMOS_GSD' がシンボル ライブラリ 'Device' 内に見つかりません
+    ; warning
+    @(138.43 mm, 81.28 mm): シンボル Q4 [Q_NMOS_GSD]
+[lib_symbol_issues]: シンボル 'Q_NMOS_GSD' がシンボル ライブラリ 'Device' 内に見つかりません
+    ; warning
+    @(137.16 mm, 143.51 mm): シンボル Q11 [Q_NMOS_GSD]
+[lib_symbol_issues]: シンボル 'Q_NMOS_GSD' がシンボル ライブラリ 'Device' 内に見つかりません
+    ; warning
+    @(137.16 mm, 165.10 mm): シンボル Q8 [Q_NMOS_GSD]
+[footprint_link_issues]: フットプリント 'Diodes_UDFN-10_1.0x2.5mm_P0.5mm' がライブラリ'Package_DFN_QFN'にありません。
+    ; warning
+    @(195.58 mm, 115.57 mm): シンボル D7 [D3V3XA4B10LP]
+[lib_symbol_mismatch]: シンボル 'D3V3XA4B10LP' が、ライブラリ 'Power_Protection' のコピーと一致しません
+    ; warning
+    @(195.58 mm, 115.57 mm): シンボル D7 [D3V3XA4B10LP]
+[footprint_link_issues]: フットプリント 'Diodes_UDFN-10_1.0x2.5mm_P0.5mm' がライブラリ'Package_DFN_QFN'にありません。
+    ; warning
+    @(250.19 mm, 115.57 mm): シンボル D8 [D3V3XA4B10LP]
+[lib_symbol_mismatch]: シンボル 'D3V3XA4B10LP' が、ライブラリ 'Power_Protection' のコピーと一致しません
+    ; warning
+    @(250.19 mm, 115.57 mm): シンボル D8 [D3V3XA4B10LP]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(83.82 mm, 72.39 mm): シンボル #PWR01739 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(95.25 mm, 72.39 mm): シンボル #PWR01740 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(21.59 mm, 119.38 mm): シンボル #PWR01746 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(83.82 mm, 90.17 mm): シンボル #PWR01733 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(31.75 mm, 119.38 mm): シンボル #PWR01745 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(40.64 mm, 119.38 mm): シンボル #PWR01735 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(107.95 mm, 72.39 mm): シンボル #PWR01741 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(95.25 mm, 90.17 mm): シンボル #PWR01734 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(83.82 mm, 106.68 mm): シンボル #PWR01728 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(119.38 mm, 72.39 mm): シンボル #PWR01742 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(107.95 mm, 90.17 mm): シンボル #PWR01736 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(95.25 mm, 106.68 mm): シンボル #PWR01729 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(78.74 mm, 121.92 mm): シンボル #PWR017001 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(130.81 mm, 72.39 mm): シンボル #PWR01744 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(120.65 mm, 90.17 mm): シンボル #PWR01738 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(107.95 mm, 106.68 mm): シンボル #PWR01730 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(119.38 mm, 106.68 mm): シンボル #PWR01731 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(157.48 mm, 40.64 mm): シンボル #PWR01702 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(132.08 mm, 106.68 mm): シンボル #PWR01732 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(157.48 mm, 90.17 mm): シンボル #PWR01711 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(189.23 mm, 49.53 mm): シンボル #PWR01703 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(201.93 mm, 49.53 mm): シンボル #PWR01704 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(160.02 mm, 140.97 mm): シンボル #PWR01722 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(189.23 mm, 99.06 mm): シンボル #PWR01712 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(201.93 mm, 99.06 mm): シンボル #PWR01713 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(229.87 mm, 49.53 mm): シンボル #PWR01705 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(241.30 mm, 40.64 mm): シンボル #PWR01706 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(228.60 mm, 99.06 mm): シンボル #PWR01714 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(209.55 mm, 135.89 mm): シンボル #PWR01725 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(205.74 mm, 146.05 mm): シンボル #PWR01724 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(238.76 mm, 90.17 mm): シンボル #PWR01715 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(254.00 mm, 40.64 mm): シンボル #PWR01707 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(218.44 mm, 140.97 mm): シンボル #PWR01727 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(251.46 mm, 90.17 mm): シンボル #PWR01716 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(265.43 mm, 40.64 mm): シンボル #PWR01709 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(262.89 mm, 90.17 mm): シンボル #PWR01718 [GND]
+[lib_symbol_mismatch]: シンボル 'Crystal_GND24' が、ライブラリ 'Device' のコピーと一致しません
+    ; warning
+    @(99.06 mm, 172.72 mm): シンボル Y6 [Crystal_GND24]
+[lib_symbol_mismatch]: シンボル 'Crystal_GND24' が、ライブラリ 'Device' のコピーと一致しません
+    ; warning
+    @(29.21 mm, 48.26 mm): シンボル Y4 [Crystal_GND24]
+[global_label_dangling]: グローバル ラベルは回路図中のどこにも接続されていない
+    ; warning
+    @(209.55 mm, 106.68 mm): グローバル ラベル 'USBCC2_INT_L'
+[endpoint_off_grid]: シンボルのピンまたは配線の端が接続グリッドから外れている
+    ; warning
+    @(240.009 mm, 130.81 mm): 水平バス, 長さ 0.021 mm
+[lib_symbol_issues]: シンボル 'emmc' がシンボル ライブラリ 'SBC_symbol' 内に見つかりません
+    ; warning
+    @(74.93 mm, 59.69 mm): シンボル U7 [emmc]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(24.13 mm, 41.91 mm): シンボル #PWR020006 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(34.29 mm, 41.91 mm): シンボル #PWR01521 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(45.72 mm, 41.91 mm): シンボル #PWR01554 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(55.88 mm, 41.91 mm): シンボル #PWR01555 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(45.72 mm, 58.42 mm): シンボル #PWR01553 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(71.12 mm, 50.80 mm): シンボル #PWR020007 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(25.40 mm, 95.25 mm): シンボル #PWR020014 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(90.17 mm, 50.80 mm): シンボル #PWR020008 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(96.52 mm, 41.91 mm): シンボル #PWR020009 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(106.68 mm, 41.91 mm): シンボル #PWR020010 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(57.15 mm, 104.14 mm): シンボル #PWR020015 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(118.11 mm, 41.91 mm): シンボル #PWR020012 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(69.85 mm, 104.14 mm): シンボル #PWR020028 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(128.27 mm, 41.91 mm): シンボル #PWR01556 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(97.79 mm, 104.14 mm): シンボル #PWR020016 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(109.22 mm, 95.25 mm): シンボル #PWR020017 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(143.51 mm, 41.91 mm): シンボル #PWR01544 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(119.38 mm, 95.25 mm): シンボル #PWR020019 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(63.50 mm, 147.32 mm): シンボル #PWR01414 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(129.54 mm, 95.25 mm): シンボル #PWR020029 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(36.83 mm, 179.07 mm): シンボル #PWR020003 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(161.29 mm, 95.25 mm): シンボル #PWR020021 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(86.36 mm, 167.64 mm): シンボル #PWR01401 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(189.23 mm, 46.99 mm): シンボル #PWR01546 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(193.04 mm, 36.83 mm): シンボル #PWR01547 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(102.87 mm, 168.91 mm): シンボル #PWR01402 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(113.03 mm, 168.91 mm): シンボル #PWR01403 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(201.93 mm, 41.91 mm): シンボル #PWR01549 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(193.04 mm, 104.14 mm): シンボル #PWR020022 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(218.44 mm, 44.45 mm): シンボル #PWR01523 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(205.74 mm, 104.14 mm): シンボル #PWR020027 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(231.14 mm, 104.14 mm): シンボル #PWR020023 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(242.57 mm, 95.25 mm): シンボル #PWR020024 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(265.43 mm, 49.53 mm): シンボル #PWR01528 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(267.97 mm, 39.37 mm): シンボル #PWR01542 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(255.27 mm, 95.25 mm): シンボル #PWR020026 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(276.86 mm, 44.45 mm): シンボル #PWR01551 [GND]
+[lib_symbol_mismatch]: シンボル 'GND' が、ライブラリ 'power' のコピーと一致しません
+    ; warning
+    @(267.97 mm, 95.25 mm): シンボル #PWR020030 [GND]
+[lib_symbol_mismatch]: シンボル 'RK806S' が、ライブラリ 'SBC_symbol' のコピーと一致しません
+    ; warning
+    @(154.94 mm, 102.87 mm): シンボル U14 [RK806S]
+[lib_symbol_mismatch]: シンボル 'RK806S' が、ライブラリ 'SBC_symbol' のコピーと一致しません
+    ; warning
+    @(316.23 mm, 64.77 mm): シンボル U14 [RK806S]
+
+***** シート /RK3576_POWER/
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(140.97 mm, 43.18 mm): Symbol #PWR077 ピン 1 [Power input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(140.97 mm, 68.58 mm): Symbol #PWR074 ピン 1 [Power input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(207.01 mm, 143.51 mm): Symbol #PWR01 ピン 1 [Power input, Line]
+
+***** シート /RK3576_PMUIO/
+[pin_to_pin]: ピンのタイプ Output と Output が接続されています
+    ; error
+    @(54.61 mm, 119.38 mm): Symbol U9 ピン 2G12 [PLL_AVSS, Output, Line]
+    @(209.55 mm, 35.56 mm): Symbol U9 ピン 2H10 [TVSS, Output, Line]
+[pin_to_pin]: ピンのタイプ Output と Output が接続されています
+    ; error
+    @(209.55 mm, 44.45 mm): Symbol U9 ピン 1R24 [GPIO0_A1_z, Output, Line]
+    @(209.55 mm, 30.48 mm): Symbol U9 ピン W28 [NPOR, Output, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(269.24 mm, 19.05 mm): Symbol #PWR055 ピン 1 [Power input, Line]
+
+***** シート /RK3576_DDR/
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(66.04 mm, 166.37 mm): Symbol U9 ピン 2C2 [DDRPHY_PLL_AVSS, Power input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(54.61 mm, 175.26 mm): Symbol #PWR0126 ピン 1 [Power input, Line]
+
+***** シート /RK3576_Storage/
+[pin_to_pin]: ピンのタイプ Output と Power output が接続されています
+    ; error
+    @(52.07 mm, 160.02 mm): Symbol U9 ピン 2M3 [VCCIO7_VCC, Output, Line]
+    @(341.63 mm, 41.91 mm): Symbol U14 ピン 57 [PLDO3, Power output, Line]
+[pin_to_pin]: ピンのタイプ Output と Power output が接続されています
+    ; error
+    @(52.07 mm, 186.69 mm): Symbol U9 ピン 2M2 [OSC_UFS_AVDD, Output, Line]
+    @(341.63 mm, 25.40 mm): Symbol U14 ピン 60 [PLDO1, Power output, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(191.77 mm, 48.26 mm): Symbol #PWR0159 ピン 1 [Power input, Line]
+
+***** シート /RK3576_USB/
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(88.90 mm, 86.36 mm): Symbol U9 ピン 2T4 [USB2_OTG1_DP, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(88.90 mm, 88.90 mm): Symbol U9 ピン 2T5 [USB2_OTG1_DM, Input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(100.33 mm, 129.54 mm): Symbol #PWR0237 ピン 1 [Power input, Line]
+
+***** シート /RK3576_HDMI_VCCIO6/
+
+***** シート /RK3576_MIPI/
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(97.79 mm, 31.75 mm): Symbol U9 ピン AE28 [MIPI_DPHY_CSI1_RX_D0N　　　　　　　　　　　　　　　　　　　　　, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(97.79 mm, 34.29 mm): Symbol U9 ピン AE29 [MIPI_DPHY_CSI1_RX_D0P　　　　　　　　　　　　　　　　　　　　　, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(97.79 mm, 39.37 mm): Symbol U9 ピン AF28 [MIPI_DPHY_CSI1_RX_D1N　　　　　　　　　　　　　　　　　　　　　, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(97.79 mm, 41.91 mm): Symbol U9 ピン AF29 [MIPI_DPHY_CSI1_RX_D1P　　　　　　　　　　　　　　　　　　　　　, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(97.79 mm, 45.72 mm): Symbol U9 ピン 1AC23 [MIPI_DPHY_CSI1_RX_CLKN　　　　　　　　　　　　　　　　　　　　　, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(97.79 mm, 48.26 mm): Symbol U9 ピン 1AC22 [MIPI_DPHY_CSI1_RX_CLKP　　　　　　　　　　　　　　　　　　　　　, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(97.79 mm, 52.07 mm): Symbol U9 ピン AG28 [MIPI_DPHY_CSI1_RX_D2N　　　　MIPI_DPHY_CSI2_RX_D0N, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(97.79 mm, 54.61 mm): Symbol U9 ピン AG29 [MIPI_DPHY_CSI1_RX_D2P　　　　MIPI_DPHY_CSI2_RX_D0P, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(97.79 mm, 58.42 mm): Symbol U9 ピン AH28 [MIPI_DPHY_CSI1_RX_D3N　　　　MIPI_DPHY_CSI2_RX_D1N, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(97.79 mm, 60.96 mm): Symbol U9 ピン AH29 [MIPI_DPHY_CSI1_RX_D3P　　　　MIPI_DPHY_CSI2_RX_D1P, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(97.79 mm, 66.04 mm): Symbol U9 ピン 1AD22 [MIPI_DPHY_CSI2_RX_CLKN, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(97.79 mm, 68.58 mm): Symbol U9 ピン 1AD21 [MIPI_DPHY_CSI2_RX_CLKP, Input, Line]
+
+***** シート /RK3576_PCIe_SATA/
+
+***** シート /RK3576_VCCIO2・3/
+[pin_to_pin]: ピンのタイプ Output と Output が接続されています
+    ; error
+    @(162.56 mm, 25.40 mm): Symbol U9 ピン 1D6 [GPIO4_A2_d, Output, Line]
+    @(66.04 mm, 52.07 mm): Symbol U20 ピン 1 [MCLK, Output, Line]
+[pin_to_pin]: ピンのタイプ Output と Output が接続されています
+    ; error
+    @(162.56 mm, 63.50 mm): Symbol U9 ピン 2A2 [VCCIO2_VCC, Output, Line]
+    @(187.96 mm, 151.13 mm): Symbol U9 ピン 2B10 [VCCIO3_VCC, Output, Line]
+
+***** シート /RK3576_VCCIO5/
+[pin_to_pin]: ピンのタイプ Output と Output が接続されています
+    ; error
+    @(198.12 mm, 134.62 mm): Symbol U9 ピン 2A4 [VCCIO5_VCC_0, Output, Line]
+    @(198.12 mm, 138.43 mm): Symbol U9 ピン 2A5 [VCCIO5_VCC_1, Output, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(238.76 mm, 134.62 mm): Symbol #PWR01101 ピン 1 [Power input, Line]
+
+***** シート /RK3576_VCCIO4・SARADC/
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(181.61 mm, 49.53 mm): Symbol U9 ピン 1C18 [GPIO2_B5_d, Output, Line]
+[pin_to_pin]: ピンのタイプ Output と Output が接続されています
+    ; error
+    @(181.61 mm, 124.46 mm): Symbol U9 ピン 2A7 [VCCIO4_VCC, Output, Line]
+    @(182.88 mm, 154.94 mm): Symbol U9 ピン 2N3 [VCCIO6_VCC, Output, Line]
+[multiple_net_names]: BOOT_SARADC_IN0 と SARADC_VIN0 は、ともに同じ配線に接続されています; BOOT_SARADC_IN0 をネットリスト用ラベルとして選択しました
+    ; warning
+    @(76.20 mm, 177.80 mm): グローバル ラベル 'BOOT_SARADC_IN0'
+    @(62.23 mm, 177.80 mm): ラベル 'SARADC_VIN0'
+[multiple_net_names]: RECOVERY_KEY と SARADC_VIN1 は、ともに同じ配線に接続されています; RECOVERY_KEY をネットリスト用ラベルとして選択しました
+    ; warning
+    @(76.20 mm, 180.34 mm): グローバル ラベル 'RECOVERY_KEY'
+    @(62.23 mm, 180.34 mm): ラベル 'SARADC_VIN1'
+[same_local_global_label]: ローカルラベルとグローバルラベルが同じ名前です
+    ; warning
+    @(76.20 mm, 182.88 mm): グローバル ラベル 'HP_BUTTON_DET'
+    @(60.96 mm, 182.88 mm): ラベル 'HP_BUTTON_DET'
+
+***** シート /LPDDR4/
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(69.85 mm, 38.10 mm): Symbol U8 ピン J8 [CK_T_A, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(69.85 mm, 40.64 mm): Symbol U8 ピン J9 [CK_C_A, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(69.85 mm, 43.18 mm): Symbol U8 ピン H4 [CS0_A, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(69.85 mm, 45.72 mm): Symbol U8 ピン H3 [CS1_A, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(69.85 mm, 50.80 mm): Symbol U8 ピン H2 [CA0_A, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(69.85 mm, 53.34 mm): Symbol U8 ピン J2 [CA1_A, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(69.85 mm, 55.88 mm): Symbol U8 ピン H9 [CA2_A, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(69.85 mm, 58.42 mm): Symbol U8 ピン H10 [CA3_A, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(69.85 mm, 60.96 mm): Symbol U8 ピン H11 [CA4_A, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(69.85 mm, 63.50 mm): Symbol U8 ピン J11 [CA5_A, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(69.85 mm, 66.04 mm): Symbol U8 ピン J4 [CKE0_A, Input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(92.71 mm, 30.48 mm): Symbol #PWR0130 ピン 1 [Power input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(161.29 mm, 40.64 mm): Symbol U8 ピン P8 [CK_T_B, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(161.29 mm, 43.18 mm): Symbol U8 ピン P9 [CK_C_B, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(161.29 mm, 45.72 mm): Symbol U8 ピン R4 [CS0_B, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(161.29 mm, 48.26 mm): Symbol U8 ピン R3 [CS1_B, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(161.29 mm, 54.61 mm): Symbol U8 ピン R2 [CA0_B, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(161.29 mm, 57.15 mm): Symbol U8 ピン P2 [CA1_B, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(161.29 mm, 59.69 mm): Symbol U8 ピン R9 [CA2_B, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(161.29 mm, 62.23 mm): Symbol U8 ピン R10 [CA3_B, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(161.29 mm, 64.77 mm): Symbol U8 ピン R11 [CA4_B, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(161.29 mm, 67.31 mm): Symbol U8 ピン P11 [CA5_B, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(161.29 mm, 69.85 mm): Symbol U8 ピン P4 [CKE0_B, Input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(31.75 mm, 179.07 mm): Symbol #PWR0244 ピン 1 [Power input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(201.93 mm, 43.18 mm): Symbol U8 ピン T11 [RESET_N, Input, Line]
+
+***** シート /RK806S/
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(74.93 mm, 39.37 mm): Symbol #PWR083 ピン 1 [Power input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(74.93 mm, 73.66 mm): Symbol #PWR084 ピン 1 [Power input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(74.93 mm, 102.87 mm): Symbol #PWR0125 ピン 1 [Power input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(129.54 mm, 39.37 mm): Symbol U14 ピン 45 [SW5, Power input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(129.54 mm, 57.15 mm): Symbol U14 ピン 47 [FB5, Power input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(129.54 mm, 73.66 mm): Symbol U14 ピン 29 [SW6, Power input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(129.54 mm, 88.90 mm): Symbol U14 ピン 31 [FB6, Power input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(129.54 mm, 102.87 mm): Symbol U14 ピン 68 [SW9, Power input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(129.54 mm, 116.84 mm): Symbol U14 ピン 66 [FB9, Power input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(180.34 mm, 39.37 mm): Symbol U14 ピン 50 [SW1_1, Power input, Line]
+[pin_to_pin]: ピンのタイプ Power output と Power output が接続されています
+    ; error
+    @(180.34 mm, 72.39 mm): Symbol U14 ピン 35 [SW2_1, Power output, Line]
+    @(180.34 mm, 74.93 mm): Symbol U14 ピン 36 [SW2_2, Power output, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(231.14 mm, 72.39 mm): Symbol #PWR079 ピン 1 [Power input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(227.33 mm, 160.02 mm): Symbol #PWR081 ピン 1 [Power input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(283.21 mm, 25.40 mm): Symbol #PWR0166 ピン 1 [Power input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(283.21 mm, 52.07 mm): Symbol #PWR023 ピン 1 [Power input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(283.21 mm, 69.85 mm): Symbol #PWR0167 ピン 1 [Power input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(298.45 mm, 144.78 mm): Symbol #PWR0242 ピン 1 [Power input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(307.34 mm, 191.77 mm): Symbol U14 ピン 32 [VDC, Power input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(307.34 mm, 198.12 mm): Symbol U14 ピン 4 [PWRON, Power input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(351.79 mm, 181.61 mm): Symbol U14 ピン 39 [(M/S)EXT_EN, Power input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(351.79 mm, 186.69 mm): Symbol U14 ピン 19 [INT, Power input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(351.79 mm, 193.04 mm): Symbol U14 ピン 40 [RESETB, Power input, Line]
+
+***** シート /EXT_POWER/
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(76.20 mm, 146.05 mm): Symbol U18 ピン 1 [VIN, Power input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(129.54 mm, 138.43 mm): Symbol #PWR01404 ピン 1 [Power input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(276.86 mm, 36.83 mm): Symbol #PWR01545 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(165.10 mm, 34.29 mm): Symbol U10 ピン 5 [IN, Unspecified, Line]
+    @(143.51 mm, 34.29 mm): Symbol C55 ピン 1 [Passive, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(165.10 mm, 39.37 mm): Symbol U10 ピン 4 [EN, Unspecified, Line]
+    @(163.83 mm, 39.37 mm): Symbol R57 ピン 1 [Passive, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(185.42 mm, 34.29 mm): Symbol U10 ピン 1 [OUT, Unspecified, Line]
+    @(201.93 mm, 34.29 mm): Symbol #PWR01548 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(185.42 mm, 36.83 mm): Symbol U10 ピン 2 [GND, Unspecified, Line]
+    @(193.04 mm, 36.83 mm): Symbol #PWR01547 非表示ピン 1 [GND, Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(185.42 mm, 39.37 mm): Symbol U10 ピン 3 [ISET, Unspecified, Line]
+    @(189.23 mm, 39.37 mm): Symbol R56 ピン 1 [Passive, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(240.03 mm, 36.83 mm): Symbol U19 ピン 5 [IN, Unspecified, Line]
+    @(218.44 mm, 36.83 mm): Symbol C106 ピン 1 [Passive, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(240.03 mm, 41.91 mm): Symbol U19 ピン 4 [EN, Unspecified, Line]
+    @(238.76 mm, 41.91 mm): Symbol R82 ピン 1 [Passive, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(260.35 mm, 36.83 mm): Symbol U19 ピン 1 [OUT, Unspecified, Line]
+    @(276.86 mm, 36.83 mm): Symbol #PWR01545 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(260.35 mm, 39.37 mm): Symbol U19 ピン 2 [GND, Unspecified, Line]
+    @(267.97 mm, 39.37 mm): Symbol #PWR01542 非表示ピン 1 [GND, Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(260.35 mm, 41.91 mm): Symbol U19 ピン 3 [ISET, Unspecified, Line]
+    @(265.43 mm, 41.91 mm): Symbol R79 ピン 1 [Passive, Line]
+
+***** シート /EMMC_TF/
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(66.04 mm, 52.07 mm): Symbol #PWR01602 ピン 1 [Power input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(133.35 mm, 80.01 mm): Symbol #PWR01605 ピン 1 [Power input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(242.57 mm, 63.50 mm): Symbol #PWR01623 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(207.01 mm, 63.50 mm): Symbol U1 ピン 5 [IN, Unspecified, Line]
+    @(175.26 mm, 63.50 mm): Symbol #PWR01618 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(207.01 mm, 68.58 mm): Symbol U1 ピン 4 [EN, Unspecified, Line]
+    @(205.74 mm, 68.58 mm): Symbol R4 ピン 1 [Passive, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(227.33 mm, 63.50 mm): Symbol U1 ピン 1 [OUT, Unspecified, Line]
+    @(242.57 mm, 63.50 mm): Symbol #PWR01623 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(227.33 mm, 66.04 mm): Symbol U1 ピン 2 [GND, Unspecified, Line]
+    @(231.14 mm, 66.04 mm): Symbol #PWR01622 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(227.33 mm, 68.58 mm): Symbol U1 ピン 3 [ISET, Unspecified, Line]
+    @(227.33 mm, 73.66 mm): Symbol R2 ピン 1 [Passive, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(254.00 mm, 129.54 mm): Symbol J1 非表示ピン 4 [GND, Unspecified, Line]
+    @(254.00 mm, 129.54 mm): Symbol #PWR01615 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(254.00 mm, 129.54 mm): Symbol J1 非表示ピン 14 [GND, Unspecified, Line]
+    @(254.00 mm, 129.54 mm): Symbol #PWR01615 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(254.00 mm, 129.54 mm): Symbol J1 非表示ピン 23 [GND, Unspecified, Line]
+    @(254.00 mm, 129.54 mm): Symbol #PWR01615 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(254.00 mm, 129.54 mm): Symbol J1 非表示ピン 5 [GND, Unspecified, Line]
+    @(254.00 mm, 129.54 mm): Symbol #PWR01615 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(254.00 mm, 129.54 mm): Symbol J1 非表示ピン 13 [GND, Unspecified, Line]
+    @(254.00 mm, 129.54 mm): Symbol #PWR01615 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(254.00 mm, 129.54 mm): Symbol J1 非表示ピン 22 [GND, Unspecified, Line]
+    @(254.00 mm, 129.54 mm): Symbol #PWR01615 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(254.00 mm, 129.54 mm): Symbol J1 非表示ピン 1 [GND, Unspecified, Line]
+    @(254.00 mm, 129.54 mm): Symbol #PWR01615 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(254.00 mm, 129.54 mm): Symbol J1 非表示ピン 25 [GND, Unspecified, Line]
+    @(254.00 mm, 129.54 mm): Symbol #PWR01615 ピン 1 [Power input, Line]
+
+***** シート /UFS/
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(218.44 mm, 133.35 mm): Symbol #PWR01726 ピン 1 [Power input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(265.43 mm, 33.02 mm): Symbol #PWR01708 ピン 1 [Power input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(262.89 mm, 82.55 mm): Symbol #PWR01717 ピン 1 [Power input, Line]
+[multiple_net_names]: VCC_UFS_S0 と VCC は、ともに同じ配線に接続されています; VCC_UFS_S0 をネットリスト用ラベルとして選択しました
+    ; warning
+    @(130.81 mm, 64.77 mm): Symbol #PWR01743 ピン 1 [Power input, Line]
+    @(78.74 mm, 64.77 mm): Symbol U15 非表示ピン E8 [VCC, Power input, Line]
+[multiple_net_names]: VCC_UFS_VCCQ_S0 と VCCQ1 は、ともに同じ配線に接続されています; VCC_UFS_VCCQ_S0 をネットリスト用ラベルとして選択しました
+    ; warning
+    @(120.65 mm, 82.55 mm): Symbol #PWR01737 ピン 1 [Power input, Line]
+    @(78.74 mm, 82.55 mm): Symbol U15 非表示ピン C4 [VCCQ1, Power input, Line]
+[multiple_net_names]: VCC_UFS_VCCQ2_S0 と VCCQ2 は、ともに同じ配線に接続されています; VCC_UFS_VCCQ2_S0 をネットリスト用ラベルとして選択しました
+    ; warning
+    @(218.44 mm, 133.35 mm): Symbol #PWR01726 ピン 1 [Power input, Line]
+    @(78.74 mm, 99.06 mm): Symbol U15 非表示ピン C6 [VCCQ2, Power input, Line]
+[multiple_net_names]: GND と VSS は、ともに同じ配線に接続されています; GND をネットリスト用ラベルとして選択しました
+    ; warning
+    @(157.48 mm, 90.17 mm): Symbol #PWR01711 非表示ピン 1 [GND, Power input, Line]
+    @(78.74 mm, 121.92 mm): Symbol U15 非表示ピン J5 [VSS, Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(181.61 mm, 133.35 mm): Symbol U24 ピン 5 [IN, Unspecified, Line]
+    @(160.02 mm, 133.35 mm): Symbol C283 ピン 1 [Passive, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(181.61 mm, 138.43 mm): Symbol U24 ピン 4 [EN, Unspecified, Line]
+    @(181.61 mm, 138.43 mm): Symbol R137 ピン 1 [Passive, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(201.93 mm, 133.35 mm): Symbol U24 ピン 1 [OUT, Unspecified, Line]
+    @(218.44 mm, 133.35 mm): Symbol #PWR01726 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(201.93 mm, 135.89 mm): Symbol U24 ピン 2 [GND, Unspecified, Line]
+    @(209.55 mm, 135.89 mm): Symbol #PWR01725 非表示ピン 1 [GND, Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(201.93 mm, 138.43 mm): Symbol U24 ピン 3 [ISET, Unspecified, Line]
+    @(205.74 mm, 138.43 mm): Symbol R138 ピン 1 [Passive, Line]
+
+***** シート /Ethernet/
+[pin_to_pin]: ピンのタイプ Output と Output が接続されています
+    ; error
+    @(78.74 mm, 66.04 mm): Symbol U5 ピン 20 [TXC, Output, Line]
+    @(198.12 mm, 69.85 mm): Symbol U9 ピン B11 [GPIO3_B6_d, Output, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(91.44 mm, 59.69 mm): Symbol #PWR01541 ピン 1 [Power input, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(99.06 mm, 59.69 mm): Symbol U5 ピン 28 [VDD_REG, Power output, Line]
+[pin_to_pin]: ピンのタイプ Open collector と Output が接続されています
+    ; error
+    @(78.74 mm, 107.95 mm): Symbol U5 ピン 31 [~{INT}/~{PME}, Open collector, Line]
+    @(181.61 mm, 113.03 mm): Symbol U9 ピン 1B18 [GPIO3_A1_d, Output, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(55.88 mm, 157.48 mm): Symbol #PWR01525 ピン 1 [Power input, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(132.08 mm, 109.22 mm): Symbol U5 ピン 32 [LED0/CFG_EXT, Bidirectional, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(132.08 mm, 113.03 mm): Symbol U5 ピン 33 [LED1/CFG_LDO0, Bidirectional, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(132.08 mm, 116.84 mm): Symbol U5 ピン 34 [LED2/CFG_LDO1, Bidirectional, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(177.80 mm, 102.87 mm): Symbol J2 ピン 11 [Unspecified, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(177.80 mm, 110.49 mm): Symbol J2 ピン 13 [Unspecified, Line]
+[pin_to_pin]: ピンのタイプ Output と Output が接続されています
+    ; error
+    @(274.32 mm, 66.04 mm): Symbol U3 ピン 20 [TXC, Output, Line]
+    @(181.61 mm, 73.66 mm): Symbol U9 ピン 1C15 [GPIO2_C5_d, Output, Line]
+[pin_to_pin]: ピンのタイプ Open collector と Output が接続されています
+    ; error
+    @(274.32 mm, 107.95 mm): Symbol U3 ピン 31 [~{INT}/~{PME}, Open collector, Line]
+    @(209.55 mm, 86.36 mm): Symbol U9 ピン AD28 [GPIO0_B4_d, Output, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(294.64 mm, 59.69 mm): Symbol U3 ピン 28 [VDD_REG, Power output, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(327.66 mm, 109.22 mm): Symbol U3 ピン 32 [LED0/CFG_EXT, Bidirectional, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(327.66 mm, 113.03 mm): Symbol U3 ピン 33 [LED1/CFG_LDO0, Bidirectional, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(327.66 mm, 116.84 mm): Symbol U3 ピン 34 [LED2/CFG_LDO1, Bidirectional, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(372.11 mm, 102.87 mm): Symbol J2 ピン 2(11) [Unspecified, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(372.11 mm, 110.49 mm): Symbol J2 ピン 2(14) [Unspecified, Line]
+[multiple_net_names]: 3V3_DVDD_PHY_M0 と AVDD33 は、ともに同じ配線に接続されています; 3V3_DVDD_PHY_M0 をネットリスト用ラベルとして選択しました
+    ; warning
+    @(166.37 mm, 157.48 mm): Symbol #PWR01836 ピン 1 [Power input, Line]
+    @(91.44 mm, 59.69 mm): Symbol U5 非表示ピン 40 [AVDD33, Power input, Line]
+[multiple_net_names]: VDD10_PHY0 と DVDD10 は、ともに同じ配線に接続されています; VDD10_PHY0 をネットリスト用ラベルとして選択しました
+    ; warning
+    @(55.88 mm, 157.48 mm): Symbol #PWR01525 ピン 1 [Power input, Line]
+    @(124.46 mm, 59.69 mm): Symbol U5 非表示ピン 21 [DVDD10, Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(177.80 mm, 68.58 mm): Symbol J2 ピン 1 [CT, Unspecified, Line]
+    @(160.02 mm, 68.58 mm): Symbol C142 ピン 1 [Passive, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Bidirectional が接続されています
+    ; warning
+    @(177.80 mm, 72.39 mm): Symbol J2 ピン 2 [MDI0+, Unspecified, Line]
+    @(132.08 mm, 72.39 mm): Symbol U5 ピン 1 [MDI0+, Bidirectional, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Bidirectional が接続されています
+    ; warning
+    @(177.80 mm, 74.93 mm): Symbol J2 ピン 3 [MDI0-, Unspecified, Line]
+    @(132.08 mm, 74.93 mm): Symbol U5 ピン 2 [MDI0-, Bidirectional, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Bidirectional が接続されています
+    ; warning
+    @(177.80 mm, 80.01 mm): Symbol J2 ピン 4 [MDI1+, Unspecified, Line]
+    @(132.08 mm, 80.01 mm): Symbol U5 ピン 4 [MDI1+, Bidirectional, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Bidirectional が接続されています
+    ; warning
+    @(177.80 mm, 82.55 mm): Symbol J2 ピン 7 [MDI1-, Unspecified, Line]
+    @(132.08 mm, 82.55 mm): Symbol U5 ピン 5 [MDI1-, Bidirectional, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Bidirectional が接続されています
+    ; warning
+    @(177.80 mm, 87.63 mm): Symbol J2 ピン 5 [MDI2+, Unspecified, Line]
+    @(132.08 mm, 87.63 mm): Symbol U5 ピン 6 [MDI2+, Bidirectional, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Bidirectional が接続されています
+    ; warning
+    @(177.80 mm, 90.17 mm): Symbol J2 ピン 6 [MDI2-, Unspecified, Line]
+    @(132.08 mm, 90.17 mm): Symbol U5 ピン 7 [MDI2-, Bidirectional, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Bidirectional が接続されています
+    ; warning
+    @(177.80 mm, 95.25 mm): Symbol J2 ピン 8 [MDI3+, Unspecified, Line]
+    @(132.08 mm, 95.25 mm): Symbol U5 ピン 9 [MDI3+, Bidirectional, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Bidirectional が接続されています
+    ; warning
+    @(177.80 mm, 97.79 mm): Symbol J2 ピン 9 [MDI3-, Unspecified, Line]
+    @(132.08 mm, 97.79 mm): Symbol U5 ピン 10 [MDI3-, Bidirectional, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Unspecified が接続されています
+    ; warning
+    @(177.80 mm, 105.41 mm): Symbol J2 ピン 12 [Unspecified, Line]
+    @(177.80 mm, 113.03 mm): Symbol J2 ピン 14 [Unspecified, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(177.80 mm, 113.03 mm): Symbol J2 ピン 14 [Unspecified, Line]
+    @(177.80 mm, 118.11 mm): Symbol #PWR01839 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(177.80 mm, 118.11 mm): Symbol J2 ピン 10 [P10, Unspecified, Line]
+    @(177.80 mm, 118.11 mm): Symbol #PWR01839 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(194.31 mm, 127.00 mm): Symbol J2 ピン 30 [SHIELD, Unspecified, Line]
+    @(194.31 mm, 127.00 mm): Symbol #PWR01838 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(372.11 mm, 68.58 mm): Symbol J2 ピン 2(1) [CT, Unspecified, Line]
+    @(354.33 mm, 68.58 mm): Symbol C134 ピン 1 [Passive, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Bidirectional が接続されています
+    ; warning
+    @(372.11 mm, 72.39 mm): Symbol J2 ピン 2(2) [MDI0+, Unspecified, Line]
+    @(327.66 mm, 72.39 mm): Symbol U3 ピン 1 [MDI0+, Bidirectional, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Bidirectional が接続されています
+    ; warning
+    @(372.11 mm, 74.93 mm): Symbol J2 ピン 2(3) [MDI0-, Unspecified, Line]
+    @(327.66 mm, 74.93 mm): Symbol U3 ピン 2 [MDI0-, Bidirectional, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Bidirectional が接続されています
+    ; warning
+    @(372.11 mm, 80.01 mm): Symbol J2 ピン 2(4) [MDI1+, Unspecified, Line]
+    @(327.66 mm, 80.01 mm): Symbol U3 ピン 4 [MDI1+, Bidirectional, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Bidirectional が接続されています
+    ; warning
+    @(372.11 mm, 82.55 mm): Symbol J2 ピン 2(7) [MDI1-, Unspecified, Line]
+    @(327.66 mm, 82.55 mm): Symbol U3 ピン 5 [MDI1-, Bidirectional, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Bidirectional が接続されています
+    ; warning
+    @(372.11 mm, 87.63 mm): Symbol J2 ピン 2(5) [MDI2+, Unspecified, Line]
+    @(327.66 mm, 87.63 mm): Symbol U3 ピン 6 [MDI2+, Bidirectional, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Bidirectional が接続されています
+    ; warning
+    @(372.11 mm, 90.17 mm): Symbol J2 ピン 2(6) [MDI2-, Unspecified, Line]
+    @(327.66 mm, 90.17 mm): Symbol U3 ピン 7 [MDI2-, Bidirectional, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Bidirectional が接続されています
+    ; warning
+    @(372.11 mm, 95.25 mm): Symbol J2 ピン 2(8) [MDI3+, Unspecified, Line]
+    @(327.66 mm, 95.25 mm): Symbol U3 ピン 9 [MDI3+, Bidirectional, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Bidirectional が接続されています
+    ; warning
+    @(372.11 mm, 97.79 mm): Symbol J2 ピン 2(9) [MDI3-, Unspecified, Line]
+    @(327.66 mm, 97.79 mm): Symbol U3 ピン 10 [MDI3-, Bidirectional, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Unspecified が接続されています
+    ; warning
+    @(372.11 mm, 105.41 mm): Symbol J2 ピン 2(12) [Unspecified, Line]
+    @(372.11 mm, 113.03 mm): Symbol J2 ピン 2(13) [Unspecified, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(372.11 mm, 113.03 mm): Symbol J2 ピン 2(13) [Unspecified, Line]
+    @(372.11 mm, 118.11 mm): Symbol #PWR01840 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(372.11 mm, 118.11 mm): Symbol J2 ピン 2(10) [P10, Unspecified, Line]
+    @(372.11 mm, 118.11 mm): Symbol #PWR01840 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(388.62 mm, 127.00 mm): Symbol J2 ピン 29 [SHIELD_1, Unspecified, Line]
+    @(388.62 mm, 127.00 mm): Symbol #PWR01841 ピン 1 [Power input, Line]
+
+***** シート /WiFi&Bluetooth/
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(83.82 mm, 111.76 mm): Symbol #PWR01913 ピン 1 [Power input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(135.89 mm, 80.01 mm): Symbol U2 ピン 21 [VIN_LDO_OUT, Power input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(135.89 mm, 128.27 mm): Symbol U2 ピン 24 [WLAN_SLP_CLK, Power input, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(186.69 mm, 74.93 mm): Symbol U2 非表示ピン 8 [RESERVED, Bidirectional, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(186.69 mm, 77.47 mm): Symbol U2 非表示ピン 5 [RESERVED, Bidirectional, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(186.69 mm, 80.01 mm): Symbol U2 非表示ピン 32 [RESERVED, Bidirectional, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(186.69 mm, 82.55 mm): Symbol U2 非表示ピン 4 [RESERVED, Bidirectional, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(186.69 mm, 85.09 mm): Symbol U2 非表示ピン 11 [RESERVED, Bidirectional, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(186.69 mm, 87.63 mm): Symbol U2 非表示ピン 10 [RESERVED, Bidirectional, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(186.69 mm, 90.17 mm): Symbol U2 非表示ピン 30 [RESERVED, Bidirectional, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(186.69 mm, 92.71 mm): Symbol U2 非表示ピン 35 [RESERVED, Bidirectional, Line]
+[pin_to_pin]: ピンのタイプ Output と Output が接続されています
+    ; error
+    @(186.69 mm, 97.79 mm): Symbol U2 ピン 41 [BT_UART_RTS, Output, Line]
+    @(187.96 mm, 113.03 mm): Symbol U9 ピン B29 [GPIO1_C2_u, Output, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(186.69 mm, 105.41 mm): Symbol U2 ピン 43 [BT_UART_RXD, Input, Line]
+[pin_to_pin]: ピンのタイプ Output と Output が接続されています
+    ; error
+    @(186.69 mm, 118.11 mm): Symbol U2 ピン 25 [PCM_OUT, Output, Line]
+    @(187.96 mm, 139.70 mm): Symbol U9 ピン C28 [GPIO1_D3_d, Output, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Bidirectional が接続されています
+    ; warning
+    @(224.79 mm, 83.82 mm): Symbol ANT1 ピン 1 [SIG, Unspecified, Line]
+    @(186.69 mm, 83.82 mm): Symbol U2 ピン 2 [RF_ANT, Bidirectional, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(224.79 mm, 86.36 mm): Symbol ANT1 ピン 2 [GND, Unspecified, Line]
+    @(224.79 mm, 86.36 mm): Symbol #PWR01905 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(242.57 mm, 85.09 mm): Symbol ANT1 ピン 3 [GND, Unspecified, Line]
+    @(242.57 mm, 85.09 mm): Symbol #PWR01906 ピン 1 [Power input, Line]
+
+***** シート /HDMI/
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(147.32 mm, 137.16 mm): Symbol #PWR02014 ピン 1 [Power input, Line]
+
+***** シート /MIPI/
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(102.87 mm, 90.17 mm): Symbol #PWR02102 ピン 1 [Power input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(102.87 mm, 115.57 mm): Symbol #PWR02103 ピン 1 [Power input, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(187.96 mm, 120.65 mm): Symbol #PWR02121 ピン 1 [Power input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(187.96 mm, 120.65 mm): Symbol #PWR02121 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(53.34 mm, 59.69 mm): Symbol U22 ピン 5 [IN, Unspecified, Line]
+    @(24.13 mm, 59.69 mm): Symbol #PWR02105 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(53.34 mm, 64.77 mm): Symbol U22 ピン 4 [EN, Unspecified, Line]
+    @(52.07 mm, 64.77 mm): Symbol R80 ピン 1 [Passive, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(73.66 mm, 59.69 mm): Symbol U22 ピン 1 [OUT, Unspecified, Line]
+    @(87.63 mm, 59.69 mm): Symbol #PWR02110 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(73.66 mm, 62.23 mm): Symbol U22 ピン 2 [GND, Unspecified, Line]
+    @(77.47 mm, 62.23 mm): Symbol #PWR02108 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(73.66 mm, 64.77 mm): Symbol U22 ピン 3 [ISET, Unspecified, Line]
+    @(73.66 mm, 69.85 mm): Symbol R85 ピン 1 [Passive, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(54.61 mm, 93.98 mm): Symbol U21 ピン 5 [IN, Unspecified, Line]
+    @(25.40 mm, 93.98 mm): Symbol #PWR02112 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(54.61 mm, 99.06 mm): Symbol U21 ピン 4 [EN, Unspecified, Line]
+    @(53.34 mm, 99.06 mm): Symbol R81 ピン 1 [Passive, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(74.93 mm, 93.98 mm): Symbol U21 ピン 1 [OUT, Unspecified, Line]
+    @(88.90 mm, 93.98 mm): Symbol #PWR02117 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(74.93 mm, 96.52 mm): Symbol U21 ピン 2 [GND, Unspecified, Line]
+    @(78.74 mm, 96.52 mm): Symbol #PWR02116 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(74.93 mm, 99.06 mm): Symbol U21 ピン 3 [ISET, Unspecified, Line]
+    @(74.93 mm, 100.33 mm): Symbol R86 ピン 1 [Passive, Line]
+
+***** シート /USB/
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(48.26 mm, 26.67 mm): Symbol #PWR02207 ピン 1 [Power input, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(41.91 mm, 157.48 mm): Symbol #PWR02224 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Open collector と Output が接続されています
+    ; error
+    @(248.92 mm, 44.45 mm): Symbol U26 ピン 5 [INT_N, Open collector, Line]
+    @(209.55 mm, 54.61 mm): Symbol U9 ピン Y29 [GPIO0_A5_d, Output, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(245.11 mm, 127.00 mm): Symbol U13 ピン 14 [PGANG, Power output, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(133.35 mm, 86.36 mm): Symbol U16 ピン 5 [IN, Unspecified, Line]
+    @(101.60 mm, 86.36 mm): Symbol #PWR02217 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(133.35 mm, 91.44 mm): Symbol U16 ピン 4 [EN, Unspecified, Line]
+    @(132.08 mm, 91.44 mm): Symbol R71 ピン 1 [Passive, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(153.67 mm, 86.36 mm): Symbol U16 ピン 1 [OUT, Unspecified, Line]
+    @(168.91 mm, 86.36 mm): Symbol #PWR02222 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(153.67 mm, 88.90 mm): Symbol U16 ピン 2 [GND, Unspecified, Line]
+    @(157.48 mm, 88.90 mm): Symbol #PWR02221 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(153.67 mm, 91.44 mm): Symbol U16 ピン 3 [ISET, Unspecified, Line]
+    @(153.67 mm, 96.52 mm): Symbol R73 ピン 1 [Passive, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(133.35 mm, 132.08 mm): Symbol U11 ピン 5 [IN, Unspecified, Line]
+    @(101.60 mm, 132.08 mm): Symbol #PWR02226 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(133.35 mm, 137.16 mm): Symbol U11 ピン 4 [EN, Unspecified, Line]
+    @(132.08 mm, 137.16 mm): Symbol R60 ピン 1 [Passive, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(153.67 mm, 132.08 mm): Symbol U11 ピン 1 [OUT, Unspecified, Line]
+    @(168.91 mm, 132.08 mm): Symbol #PWR02231 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(153.67 mm, 134.62 mm): Symbol U11 ピン 2 [GND, Unspecified, Line]
+    @(157.48 mm, 134.62 mm): Symbol #PWR02230 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(153.67 mm, 137.16 mm): Symbol U11 ピン 3 [ISET, Unspecified, Line]
+    @(153.67 mm, 142.24 mm): Symbol R59 ピン 1 [Passive, Line]
+
+***** シート /AUDIO/
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(49.53 mm, 115.57 mm): Symbol #PWR02307 ピン 1 [Power input, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(104.14 mm, 81.28 mm): Symbol U20 ピン 14 [ROUT2, Bidirectional, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(104.14 mm, 85.09 mm): Symbol U20 ピン 15 [LOUT2, Bidirectional, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(104.14 mm, 92.71 mm): Symbol U20 非表示ピン 9 [NC, Passive, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(104.14 mm, 95.25 mm): Symbol U20 非表示ピン 25 [NC, Passive, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(189.23 mm, 74.93 mm): Symbol J8 ピン 3 [Unspecified, Line]
+[multiple_net_names]: GND と MIC1N は、ともに同じ配線に接続されています; GND をネットリスト用ラベルとして選択しました
+    ; warning
+    @(193.04 mm, 82.55 mm): Symbol #PWR023001 ピン 1 [Power input, Line]
+    @(133.35 mm, 53.34 mm): ラベル 'MIC1N'
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(189.23 mm, 67.31 mm): Symbol J8 ピン 1 [Unspecified, Line]
+    @(196.85 mm, 52.07 mm): Symbol R175 ピン 2 [Passive, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(189.23 mm, 69.85 mm): Symbol J8 ピン 4 [Unspecified, Line]
+    @(121.92 mm, 74.93 mm): Symbol C346 ピン 2 [Passive, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(189.23 mm, 72.39 mm): Symbol J8 ピン 8 [Unspecified, Line]
+    @(121.92 mm, 71.12 mm): Symbol C341 ピン 2 [Passive, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(189.23 mm, 80.01 mm): Symbol J8 ピン 6 [Unspecified, Line]
+    @(212.09 mm, 87.63 mm): Symbol C344 ピン 1 [Passive, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(189.23 mm, 82.55 mm): Symbol J8 ピン 2 [Unspecified, Line]
+    @(193.04 mm, 82.55 mm): Symbol #PWR023001 ピン 1 [Power input, Line]
+
+***** シート /mini PCIe/
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(86.36 mm, 45.72 mm): Symbol #PWR02403 ピン 1 [Power input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(78.74 mm, 68.58 mm): Symbol J12 ピン 33 [PETp0, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(78.74 mm, 71.12 mm): Symbol J12 ピン 31 [PETn0, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(78.74 mm, 81.28 mm): Symbol J12 ピン 13 [REFCLK+, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(78.74 mm, 83.82 mm): Symbol J12 ピン 11 [REFCLK-, Input, Line]
+[pin_to_pin]: ピンのタイプ Open collector と Output が接続されています
+    ; error
+    @(78.74 mm, 96.52 mm): Symbol J12 ピン 1 [~{WAKE}, Open collector, Line]
+    @(209.55 mm, 128.27 mm): Symbol U9 ピン 1Y22 [GPIO0_D2_d, Output, Line]
+[pin_to_pin]: ピンのタイプ Open collector と Output が接続されています
+    ; error
+    @(78.74 mm, 99.06 mm): Symbol J12 ピン 7 [~{CLKREQ}, Open collector, Line]
+    @(181.61 mm, 41.91 mm): Symbol U9 ピン 1A17 [GPIO2_B2_d, Output, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(114.30 mm, 58.42 mm): Symbol J12 ピン 46 [~{LED_WPAN}, Open collector, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(78.74 mm, 101.60 mm): Symbol J12 ピン 20 [~{W_DISABLE}, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(78.74 mm, 101.60 mm): Symbol J12 ピン 20 [~{W_DISABLE}, Input, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(114.30 mm, 60.96 mm): Symbol J12 ピン 44 [~{LED_WLAN}, Open collector, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(78.74 mm, 104.14 mm): Symbol J12 ピン 22 [~{PERST}, Input, Line]
+[pin_not_driven]: 入力ピンが出力ピンによって駆動されていない
+    ; error
+    @(78.74 mm, 104.14 mm): Symbol J12 ピン 22 [~{PERST}, Input, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(114.30 mm, 63.50 mm): Symbol J12 ピン 42 [~{LED_WWAN}, Open collector, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(114.30 mm, 101.60 mm): Symbol J12 ピン 19 [UIM_C4, Passive, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(114.30 mm, 104.14 mm): Symbol J12 ピン 17 [UIM_C8, Passive, Line]
+[different_unit_net]: ピン 11 が /mini PCIe/SIM_CLK と GND の両方に接続されています
+    ; error
+    @(196.85 mm, 49.53 mm): Symbol J1 ピン 11 [CLK, Input, Line]
+    @(196.85 mm, 49.53 mm): Symbol J1 ピン 11 [CLK, Input, Line]
+[different_unit_net]: ピン 13 が Net-(J1B-GND-Pad1) と GND の両方に接続されています
+    ; error
+    @(233.68 mm, 66.04 mm): Symbol J1 非表示ピン 13 [GND, Unspecified, Line]
+    @(254.00 mm, 129.54 mm): Symbol J1 非表示ピン 13 [GND, Unspecified, Line]
+[different_unit_net]: ピン 22 が Net-(J1B-GND-Pad1) と GND の両方に接続されています
+    ; error
+    @(233.68 mm, 66.04 mm): Symbol J1 非表示ピン 22 [GND, Unspecified, Line]
+    @(254.00 mm, 129.54 mm): Symbol J1 非表示ピン 22 [GND, Unspecified, Line]
+[different_unit_net]: ピン 23 が Net-(J1B-GND-Pad1) と GND の両方に接続されています
+    ; error
+    @(233.68 mm, 66.04 mm): Symbol J1 非表示ピン 23 [GND, Unspecified, Line]
+    @(254.00 mm, 129.54 mm): Symbol J1 非表示ピン 23 [GND, Unspecified, Line]
+[different_unit_net]: ピン 25 が Net-(J1B-GND-Pad1) と GND の両方に接続されています
+    ; error
+    @(233.68 mm, 66.04 mm): Symbol J1 非表示ピン 25 [GND, Unspecified, Line]
+    @(254.00 mm, 129.54 mm): Symbol J1 非表示ピン 25 [GND, Unspecified, Line]
+[different_unit_net]: ピン 4 が Net-(J1B-GND-Pad1) と GND の両方に接続されています
+    ; error
+    @(233.68 mm, 66.04 mm): Symbol J1 非表示ピン 4 [GND, Unspecified, Line]
+    @(254.00 mm, 129.54 mm): Symbol J1 非表示ピン 4 [GND, Unspecified, Line]
+[different_unit_net]: ピン 5 が Net-(J1B-GND-Pad1) と GND の両方に接続されています
+    ; error
+    @(233.68 mm, 66.04 mm): Symbol J1 非表示ピン 5 [GND, Unspecified, Line]
+    @(254.00 mm, 129.54 mm): Symbol J1 非表示ピン 5 [GND, Unspecified, Line]
+[different_unit_net]: ピン 1 が Net-(J1B-GND-Pad1) と GND の両方に接続されています
+    ; error
+    @(233.68 mm, 66.04 mm): Symbol J1 非表示ピン 1 [GND, Unspecified, Line]
+    @(254.00 mm, 129.54 mm): Symbol J1 非表示ピン 1 [GND, Unspecified, Line]
+[different_unit_net]: ピン 14 が Net-(J1B-GND-Pad1) と GND の両方に接続されています
+    ; error
+    @(233.68 mm, 66.04 mm): Symbol J1 非表示ピン 14 [GND, Unspecified, Line]
+    @(254.00 mm, 129.54 mm): Symbol J1 非表示ピン 14 [GND, Unspecified, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(233.68 mm, 66.04 mm): Symbol J1 非表示ピン 13 [GND, Unspecified, Line]
+
+***** シート /Debug&RTC/
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(57.15 mm, 33.02 mm): Symbol #PWR02603 ピン 1 [Power input, Line]
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(93.98 mm, 40.64 mm): Symbol U28 ピン 1 [VIO, Unspecified, Line]
+[power_pin_not_driven]: 電源入力ピンが電源出力ピンによって駆動されていない
+    ; error
+    @(80.01 mm, 153.67 mm): Symbol #PWR02617 ピン 1 [Power input, Line]
+[hier_label_mismatch]: 階層ラベル {PMIC_SIGNAL} と対応するシートピンが親シートにありません
+    ; error
+    @(140.97 mm, 104.14 mm): 階層ラベル '{PMIC_SIGNAL}'
+[pin_not_connected]: ピンが接続されていない
+    ; error
+    @(99.06 mm, 153.67 mm): Symbol D5 ピン 2 [Passive, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(93.98 mm, 43.18 mm): Symbol U28 ピン 2 [GND, Unspecified, Line]
+    @(85.09 mm, 60.96 mm): Symbol #PWR02608 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(93.98 mm, 45.72 mm): Symbol U28 ピン 3 [VDD5, Unspecified, Line]
+    @(87.63 mm, 39.37 mm): Symbol #PWR02604 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(93.98 mm, 48.26 mm): Symbol U28 ピン 4 [TXD, Unspecified, Line]
+    @(156.21 mm, 62.23 mm): Symbol R88 ピン 1 [Passive, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(93.98 mm, 50.80 mm): Symbol U28 ピン 5 [RXD, Unspecified, Line]
+    @(161.29 mm, 40.64 mm): Symbol R87 ピン 2 [Passive, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(93.98 mm, 53.34 mm): Symbol U28 ピン 6 [V3, Unspecified, Line]
+    @(85.09 mm, 53.34 mm): Symbol C348 ピン 2 [Passive, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Bidirectional が接続されています
+    ; warning
+    @(93.98 mm, 55.88 mm): Symbol U28 ピン 7 [UD+, Unspecified, Line]
+    @(46.99 mm, 53.34 mm): Symbol J11 ピン B6 [D+, Bidirectional, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Bidirectional が接続されています
+    ; warning
+    @(93.98 mm, 58.42 mm): Symbol U28 ピン 8 [UD-, Unspecified, Line]
+    @(46.99 mm, 48.26 mm): Symbol J11 ピン B7 [D-, Bidirectional, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(36.83 mm, 105.41 mm): Symbol SW4 ピン 1 [Unspecified, Line]
+    @(25.40 mm, 105.41 mm): Symbol #PWR02615 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(52.07 mm, 105.41 mm): Symbol SW4 ピン 2 [Unspecified, Line]
+    @(63.50 mm, 105.41 mm): Symbol C96 ピン 2 [Passive, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(107.95 mm, 63.50 mm): Symbol U28 ピン 17 [EP, Unspecified, Line]
+    @(107.95 mm, 63.50 mm): Symbol #PWR02605 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(121.92 mm, 58.42 mm): Symbol U28 ピン 9 [VBUS, Unspecified, Line]
+    @(130.81 mm, 58.42 mm): Symbol #PWR02607 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(100.33 mm, 106.68 mm): Symbol SW1 ピン 1 [Unspecified, Line]
+    @(88.90 mm, 106.68 mm): Symbol #PWR02613 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(115.57 mm, 106.68 mm): Symbol SW1 ピン 2 [Unspecified, Line]
+    @(127.00 mm, 106.68 mm): Symbol C93 ピン 2 [Passive, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(57.15 mm, 165.10 mm): Symbol U6 ピン 1 [OSCI, Unspecified, Line]
+    @(34.29 mm, 173.99 mm): Symbol C37 ピン 1 [Passive, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(57.15 mm, 167.64 mm): Symbol U6 ピン 2 [OSCO, Unspecified, Line]
+    @(41.91 mm, 173.99 mm): Symbol C35 ピン 1 [Passive, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(57.15 mm, 170.18 mm): Symbol U6 ピン 3 [INT#, Unspecified, Line]
+    @(50.80 mm, 158.75 mm): Symbol R1 ピン 2 [Passive, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(57.15 mm, 172.72 mm): Symbol U6 ピン 4 [VSS, Unspecified, Line]
+    @(57.15 mm, 172.72 mm): Symbol #PWR02618 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(82.55 mm, 165.10 mm): Symbol U6 ピン 8 [VDD, Unspecified, Line]
+    @(91.44 mm, 158.75 mm): Symbol D5 ピン 3 [Passive, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(82.55 mm, 167.64 mm): Symbol U6 ピン 7 [CLKOUT, Unspecified, Line]
+    @(104.14 mm, 162.56 mm): Symbol R45 ピン 1 [Passive, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Bidirectional が接続されています
+    ; warning
+    @(82.55 mm, 170.18 mm): Symbol U6 ピン 6 [SCL, Unspecified, Line]
+    @(248.92 mm, 39.37 mm): Symbol U26 ピン 7 [SDA, Bidirectional, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Input が接続されています
+    ; warning
+    @(82.55 mm, 172.72 mm): Symbol U6 ピン 5 [SDA, Unspecified, Line]
+    @(248.92 mm, 41.91 mm): Symbol U26 ピン 6 [SCL, Input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(171.45 mm, 105.41 mm): Symbol SW3 ピン 1 [Unspecified, Line]
+    @(160.02 mm, 105.41 mm): Symbol #PWR02611 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(186.69 mm, 105.41 mm): Symbol SW3 ピン 2 [Unspecified, Line]
+    @(198.12 mm, 105.41 mm): Symbol C80 ピン 2 [Passive, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Power input が接続されています
+    ; warning
+    @(238.76 mm, 106.68 mm): Symbol SW2 ピン 1 [Unspecified, Line]
+    @(227.33 mm, 106.68 mm): Symbol #PWR02609 ピン 1 [Power input, Line]
+[pin_to_pin]: ピンのタイプ Unspecified と Passive が接続されています
+    ; warning
+    @(254.00 mm, 106.68 mm): Symbol SW2 ピン 2 [Unspecified, Line]
+    @(265.43 mm, 106.68 mm): Symbol C76 ピン 2 [Passive, Line]
+
+ ** ERC メッセージ: 505  エラー 210  警告 295

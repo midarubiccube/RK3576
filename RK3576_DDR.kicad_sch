@@ -1001,7 +1001,7 @@
 					)
 				)
 			)
-(symbol "RK3576_2_1"
+			(symbol "RK3576_2_1"
 				(unit_name "VSS1")
 				(rectangle
 					(start -12.7 52.07)
@@ -2491,7 +2491,7 @@
 					)
 				)
 			)
-(symbol "RK3576_3_1"
+			(symbol "RK3576_3_1"
 				(unit_name "VSS2")
 				(rectangle
 					(start -12.7 50.8)
@@ -3963,7 +3963,7 @@
 					)
 				)
 			)
-(symbol "RK3576_4_1"
+			(symbol "RK3576_4_1"
 				(unit_name "AVSS")
 				(rectangle
 					(start -12.7 67.31)
@@ -5813,7 +5813,7 @@
 					)
 				)
 			)
-(symbol "RK3576_5_0"
+			(symbol "RK3576_5_0"
 				(unit_name "PMUIO")
 				(polyline
 					(pts
@@ -6460,7 +6460,7 @@
 					)
 				)
 			)
-(symbol "RK3576_5_1"
+			(symbol "RK3576_5_1"
 				(unit_name "PMUIO")
 				(rectangle
 					(start -80.01 54.61)
@@ -8050,7 +8050,7 @@
 					)
 				)
 			)
-(symbol "RK3576_6_1"
+			(symbol "RK3576_6_1"
 				(unit_name "DDR")
 				(rectangle
 					(start -38.1 78.74)
@@ -11698,7 +11698,7 @@
 					)
 				)
 			)
-(symbol "RK3576_7_0"
+			(symbol "RK3576_7_0"
 				(unit_name "MIPI RX")
 				(polyline
 					(pts
@@ -11741,7 +11741,7 @@
 					)
 				)
 			)
-(symbol "RK3576_7_1"
+			(symbol "RK3576_7_1"
 				(unit_name "MIPI RX")
 				(rectangle
 					(start -27.94 67.31)
@@ -12311,7 +12311,7 @@
 					)
 				)
 			)
-(symbol "RK3576_8_0"
+			(symbol "RK3576_8_0"
 				(unit_name "MIPI TX")
 				(polyline
 					(pts
@@ -12342,7 +12342,7 @@
 					)
 				)
 			)
-(symbol "RK3576_8_1"
+			(symbol "RK3576_8_1"
 				(unit_name "MIPI TX")
 				(rectangle
 					(start -27.94 54.61)
@@ -12828,7 +12828,7 @@
 					)
 				)
 			)
-(symbol "RK3576_9_1"
+			(symbol "RK3576_9_1"
 				(unit_name "PCIE/SATA")
 				(rectangle
 					(start -40.64 38.1)
@@ -13802,7 +13802,7 @@
 					)
 				)
 			)
-(symbol "RK3576_10_1"
+			(symbol "RK3576_10_1"
 				(unit_name "USB3 OTG0/DP1.4 Alt")
 				(rectangle
 					(start -21.59 34.29)
@@ -14400,7 +14400,7 @@
 					)
 				)
 			)
-(symbol "RK3576_11_1"
+			(symbol "RK3576_11_1"
 				(unit_name "USB2.0")
 				(rectangle
 					(start -21.59 34.29)
@@ -14704,7 +14704,7 @@
 					)
 				)
 			)
-(symbol "RK3576_12_1"
+			(symbol "RK3576_12_1"
 				(unit_name "UFS2.0")
 				(rectangle
 					(start -16.51 24.13)
@@ -14944,7 +14944,7 @@
 					)
 				)
 			)
-(symbol "RK3576_13_1"
+			(symbol "RK3576_13_1"
 				(unit_name "SARADC")
 				(rectangle
 					(start -11.43 27.94)
@@ -15184,7 +15184,7 @@
 					)
 				)
 			)
-(symbol "RK3576_14_1"
+			(symbol "RK3576_14_1"
 				(unit_name "HDMI TX/eDP TX Combo Phy")
 				(rectangle
 					(start -17.78 36.83)
@@ -15804,7 +15804,7 @@
 					)
 				)
 			)
-(symbol "RK3576_15_0"
+			(symbol "RK3576_15_0"
 				(unit_name "VCCIO0 Domain")
 				(polyline
 					(pts
@@ -16283,7 +16283,7 @@
 					)
 				)
 			)
-(symbol "RK3576_15_1"
+			(symbol "RK3576_15_1"
 				(unit_name "VCCIO0 Domain")
 				(rectangle
 					(start -62.23 26.67)
@@ -16975,7 +16975,7 @@
 					)
 				)
 			)
-(symbol "RK3576_16_0"
+			(symbol "RK3576_16_0"
 				(unit_name "VCCIO1 Domain")
 				(polyline
 					(pts
@@ -17358,7 +17358,7 @@
 					)
 				)
 			)
-(symbol "RK3576_16_1"
+			(symbol "RK3576_16_1"
 				(unit_name "VCCIO1 Domain")
 				(rectangle
 					(start -77.47 16.51)
@@ -17758,7 +17758,7 @@
 					)
 				)
 			)
-(symbol "RK3576_17_0"
+			(symbol "RK3576_17_0"
 				(unit_name "VCCIO2 Domain")
 				(polyline
 					(pts
@@ -18257,7 +18257,7 @@
 					)
 				)
 			)
-(symbol "RK3576_17_1"
+			(symbol "RK3576_17_1"
 				(unit_name "VCCIO2 Domain")
 				(rectangle
 					(start -68.58 26.67)
@@ -18993,7 +18993,7 @@
 					)
 				)
 			)
-(symbol "RK3576_18_0"
+			(symbol "RK3576_18_0"
 				(unit_name "VCCIO3 Domain")
 				(polyline
 					(pts
@@ -19932,7 +19932,7 @@
 					)
 				)
 			)
-(symbol "RK3576_18_1"
+			(symbol "RK3576_18_1"
 				(unit_name "VCCIO3 Domain")
 				(rectangle
 					(start -82.55 35.56)
@@ -20856,7 +20856,7 @@
 					)
 				)
 			)
-(symbol "RK3576_19_0"
+			(symbol "RK3576_19_0"
 				(unit_name "VCCIO4 Domain")
 				(polyline
 					(pts
@@ -22619,7 +22619,7 @@
 					)
 				)
 			)
-(symbol "RK3576_19_1"
+			(symbol "RK3576_19_1"
 				(unit_name "VCCIO4 Domain")
 				(rectangle
 					(start -82.55 57.15)
@@ -24067,7 +24067,7 @@
 					)
 				)
 			)
-(symbol "RK3576_20_0"
+			(symbol "RK3576_20_0"
 				(unit_name "VCCIO5 Domain")
 				(polyline
 					(pts
@@ -26230,7 +26230,7 @@
 					)
 				)
 			)
-(symbol "RK3576_20_1"
+			(symbol "RK3576_20_1"
 				(unit_name "VCCIO5 Domain")
 				(rectangle
 					(start -90.17 57.15)
@@ -28000,7 +28000,7 @@
 					)
 				)
 			)
-(symbol "RK3576_21_0"
+			(symbol "RK3576_21_0"
 				(unit_name "VCCIO6 Domain")
 				(polyline
 					(pts
@@ -28295,7 +28295,7 @@
 					)
 				)
 			)
-(symbol "RK3576_21_1"
+			(symbol "RK3576_21_1"
 				(unit_name "VCCIO6 Domain")
 				(rectangle
 					(start -54.61 22.86)
@@ -28763,7 +28763,7 @@
 					)
 				)
 			)
-(symbol "RK3576_22_1"
+			(symbol "RK3576_22_1"
 				(unit_name "VCCIO7 Domain")
 				(rectangle
 					(start -13.97 24.13)
@@ -28993,7 +28993,8 @@
 					)
 				)
 			)
-)
+			(embedded_fonts no)
+		)
 		(symbol "power:GND"
 			(power)
 			(pin_numbers
@@ -32484,7 +32485,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "05fd8427-35d6-4f7d-beb4-160d73d3a941")
-		(property "Reference" "R115"
+		(property "Reference" "R113"
 			(at 19.304 171.45 0)
 			(effects
 				(font
@@ -32536,7 +32537,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/ca1fb81a-1a2f-4363-8374-e3c110060a6b"
-					(reference "R115")
+					(reference "R113")
 					(unit 1)
 				)
 			)
@@ -32552,7 +32553,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "1062cbce-c926-49be-9570-c6fe138aff3c")
-		(property "Reference" "C195"
+		(property "Reference" "C198"
 			(at 240.03 99.06 0)
 			(effects
 				(font
@@ -32606,7 +32607,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/ca1fb81a-1a2f-4363-8374-e3c110060a6b"
-					(reference "C195")
+					(reference "C198")
 					(unit 1)
 				)
 			)
@@ -32883,7 +32884,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "4ebaba36-924d-45bd-98d4-00907be9bed4")
-		(property "Reference" "R117"
+		(property "Reference" "R118"
 			(at 60.96 149.352 90)
 			(effects
 				(font
@@ -32935,7 +32936,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/ca1fb81a-1a2f-4363-8374-e3c110060a6b"
-					(reference "R117")
+					(reference "R118")
 					(unit 1)
 				)
 			)
@@ -32951,7 +32952,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "544372ec-b70f-4013-8d1b-92d75508ffb1")
-		(property "Reference" "C185"
+		(property "Reference" "C188"
 			(at 30.734 163.576 0)
 			(effects
 				(font
@@ -33005,7 +33006,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/ca1fb81a-1a2f-4363-8374-e3c110060a6b"
-					(reference "C185")
+					(reference "C188")
 					(unit 1)
 				)
 			)
@@ -33151,7 +33152,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "635ef04f-ee7b-4c26-a177-e5f69fb76021")
-		(property "Reference" "U9"
+		(property "Reference" "U8"
 			(at 70.612 17.526 0)
 			(effects
 				(font
@@ -35291,7 +35292,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/ca1fb81a-1a2f-4363-8374-e3c110060a6b"
-					(reference "U9")
+					(reference "U8")
 					(unit 6)
 				)
 			)
@@ -35307,7 +35308,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "69ac922b-23b4-4280-b60c-41154d2019d1")
-		(property "Reference" "C221"
+		(property "Reference" "C224"
 			(at 228.6 99.06 0)
 			(effects
 				(font
@@ -35361,7 +35362,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/ca1fb81a-1a2f-4363-8374-e3c110060a6b"
-					(reference "C221")
+					(reference "C224")
 					(unit 1)
 				)
 			)
@@ -35509,7 +35510,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "88f95849-cfa7-4a96-afa7-d6ea7a5ffec4")
-		(property "Reference" "C220"
+		(property "Reference" "C223"
 			(at 215.9 73.66 0)
 			(effects
 				(font
@@ -35563,7 +35564,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/ca1fb81a-1a2f-4363-8374-e3c110060a6b"
-					(reference "C220")
+					(reference "C223")
 					(unit 1)
 				)
 			)
@@ -35711,7 +35712,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a4e7d8ea-cba9-4563-8c71-4e11ca103d92")
-		(property "Reference" "C214"
+		(property "Reference" "C217"
 			(at 217.17 99.06 0)
 			(effects
 				(font
@@ -35765,7 +35766,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/ca1fb81a-1a2f-4363-8374-e3c110060a6b"
-					(reference "C214")
+					(reference "C217")
 					(unit 1)
 				)
 			)
@@ -35978,7 +35979,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "b8f4c92c-2125-4d29-9e61-711336851abe")
-		(property "Reference" "C193"
+		(property "Reference" "C196"
 			(at 48.006 163.83 0)
 			(effects
 				(font
@@ -36032,7 +36033,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/ca1fb81a-1a2f-4363-8374-e3c110060a6b"
-					(reference "C193")
+					(reference "C196")
 					(unit 1)
 				)
 			)
@@ -36445,7 +36446,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "e38f79b8-0795-4862-90c1-42bebcc0c2c0")
-		(property "Reference" "C184"
+		(property "Reference" "C187"
 			(at 179.324 162.814 0)
 			(effects
 				(font
@@ -36499,7 +36500,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/ca1fb81a-1a2f-4363-8374-e3c110060a6b"
-					(reference "C184")
+					(reference "C187")
 					(unit 1)
 				)
 			)
@@ -36515,7 +36516,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ed48e8e5-9c8b-4e4b-8a2e-f1c79e21795f")
-		(property "Reference" "C207"
+		(property "Reference" "C209"
 			(at 227.33 73.66 0)
 			(effects
 				(font
@@ -36569,7 +36570,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/ca1fb81a-1a2f-4363-8374-e3c110060a6b"
-					(reference "C207")
+					(reference "C209")
 					(unit 1)
 				)
 			)
@@ -36585,7 +36586,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f62c3dbc-6ab2-4022-b76a-dcb926e7e1d5")
-		(property "Reference" "C200"
+		(property "Reference" "C203"
 			(at 238.76 73.66 0)
 			(effects
 				(font
@@ -36639,7 +36640,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/ca1fb81a-1a2f-4363-8374-e3c110060a6b"
-					(reference "C200")
+					(reference "C203")
 					(unit 1)
 				)
 			)
@@ -36655,7 +36656,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f7c6a47c-6cf2-4247-881c-29e2a612a950")
-		(property "Reference" "C208"
+		(property "Reference" "C210"
 			(at 205.74 99.06 0)
 			(effects
 				(font
@@ -36709,7 +36710,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/ca1fb81a-1a2f-4363-8374-e3c110060a6b"
-					(reference "C208")
+					(reference "C210")
 					(unit 1)
 				)
 			)
@@ -36725,7 +36726,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "fa1754a6-82fc-4cd2-988d-07083fb1af2d")
-		(property "Reference" "C213"
+		(property "Reference" "C216"
 			(at 204.47 73.66 0)
 			(effects
 				(font
@@ -36779,7 +36780,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/ca1fb81a-1a2f-4363-8374-e3c110060a6b"
-					(reference "C213")
+					(reference "C216")
 					(unit 1)
 				)
 			)
