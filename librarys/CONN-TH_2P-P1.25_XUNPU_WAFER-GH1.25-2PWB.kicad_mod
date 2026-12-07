@@ -1,0 +1,216 @@
+(footprint "CONN-TH_2P-P1.25_XUNPU_WAFER-GH1.25-2PWB"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "CONN-TH_2P-P1.25_XUNPU_WAFER-GH1.25-2PWB footprint")
+	(tags "CONN-TH_2P-P1.25_XUNPU_WAFER-GH1.25-2PWB footprint C3029377")
+	(property "Reference" "REF**"
+		(at 0.018529 -3.450089 0)
+		(layer "F.SilkS")
+		(uuid "48c02856-b329-48b0-b1b0-c87e469faf1f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CONN-TH_2P-P1.25_XUNPU_WAFER-GH1.25-2PWB"
+		(at 0.018529 5.194996 0)
+		(layer "F.Fab")
+		(uuid "33f18905-1ada-4336-a9aa-50001ed1a3bd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9852b207-7048-4af2-a60d-4e5b3e56e7a5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "10e05b6c-c70f-48d3-aed0-ea7d7e25a43a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -2.837948 -0.853061)
+		(end -2.837948 -0.181229)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ca5bee2b-09c9-48fc-b822-2a890757848e")
+	)
+	(fp_line
+		(start -2.837948 -0.853061)
+		(end -1.156033 -0.853061)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "47b76128-e092-43f9-b24f-239b96c9df80")
+	)
+	(fp_line
+		(start -2.837948 3.194996)
+		(end -2.837948 3.081052)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8af9b9ba-da4d-4b55-97d5-ba5a1ff6a75b")
+	)
+	(fp_line
+		(start 1.156185 -0.853061)
+		(end 2.875006 -0.853061)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "dd48bf45-8541-41e7-9ede-f083558ce85b")
+	)
+	(fp_line
+		(start 2.875006 -0.853061)
+		(end 2.875006 -0.181229)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d522b89a-a8a2-4129-a708-39f3a3f26791")
+	)
+	(fp_line
+		(start 2.875006 3.081052)
+		(end 2.875006 3.194996)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "18fe32ce-72ff-4812-b688-be0e6cdac121")
+	)
+	(fp_line
+		(start 2.875006 3.194996)
+		(end -2.837948 3.194996)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ae40831d-b8b4-4790-88b7-e82bcd7e6ad6")
+	)
+	(fp_circle
+		(center -1.535052 -1.459995)
+		(end -1.408052 -1.459995)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "5d91f292-9413-4cbe-9f5b-26a5f3604bf4")
+	)
+	(fp_circle
+		(center -2.874905 -1.802896)
+		(end -2.844933 -1.802896)
+		(stroke
+			(width 0.059995)
+			(type solid)
+		)
+		(fill no)
+		(layer "Cmts.User")
+		(uuid "e8481f22-3ffe-43bc-b3c7-9bc4fa6a80ab")
+	)
+	(fp_rect
+		(start -4.21 -2.6)
+		(end 4.21 3.19)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "18b88139-3863-4d80-a9b9-534168ba8b35")
+	)
+	(fp_circle
+		(center -1.535052 -1.459995)
+		(end -1.408052 -1.459995)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "8687e632-8cef-4c99-ac38-be6705033d5e")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.018529 0.872454 0)
+		(layer "F.Fab")
+		(uuid "e13a1480-6f46-47a5-8e22-54d9db1d05b4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.624968 -1.450089)
+		(size 0.6 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5d925b97-49c0-4b97-8c27-bd9098d77993")
+	)
+	(pad "2" smd rect
+		(at -2.474854 1.449835)
+		(size 1 2.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "00180437-a84e-43ce-b262-7a4602d9f2c8")
+	)
+	(pad "2" smd rect
+		(at 0.624968 -1.450089)
+		(size 0.6 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "23640082-3150-4c4a-b17d-a31440b4324f")
+	)
+	(pad "2" smd rect
+		(at 2.475108 1.449835)
+		(size 1 2.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d75f1aea-4cf6-42c1-b934-efdfc2ffb9b2")
+	)
+	(embedded_fonts no)
+	(model "3dmodels/CONN-TH_2P-P1.25_XUNPU_WAFER-GH1.25-2PWB.step"
+		(offset
+			(xyz 0 -0.027047 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

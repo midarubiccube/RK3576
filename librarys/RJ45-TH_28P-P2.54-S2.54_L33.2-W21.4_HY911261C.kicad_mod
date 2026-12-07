@@ -1,7 +1,7 @@
 (footprint "RJ45-TH_28P-P2.54-S2.54_L33.2-W21.4_HY911261C"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(descr "RJ45-TH_28P-P2.54-S2.54_L33.2-W21.4_HY911261C footprint")
 	(tags "RJ45-TH_28P-P2.54-S2.54_L33.2-W21.4_HY911261C footprint C55686")
@@ -23,18 +23,6 @@
 		(effects
 			(font
 				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "4e29acf1-8817-4f01-9b25-3fe338b9e494")
-		(effects
-			(font
-				(size 1.27 1.27)
 				(thickness 0.15)
 			)
 		)
@@ -86,13 +74,23 @@
 	)
 	(fp_line
 		(start 0.002286 13.024409)
-		(end 0.002286 -8.475464)
+		(end 0 8)
 		(stroke
 			(width 0.254)
 			(type solid)
 		)
 		(layer "F.SilkS")
 		(uuid "bb8fa1ed-b399-4644-8c40-f49ab612967a")
+	)
+	(fp_line
+		(start 0.004573 3)
+		(end 0.002287 -8.49553)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4290089a-93f8-4f9e-ac6a-e0127828eae7")
 	)
 	(fp_line
 		(start 15.75235 -8.49553)
@@ -141,7 +139,7 @@
 			(width 0.05)
 			(type solid)
 		)
-		(fill none)
+		(fill no)
 		(layer "F.CrtYd")
 		(uuid "e2353b50-a944-413c-8621-c04a8a3e9df2")
 	)
@@ -410,6 +408,7 @@
 		(remove_unused_layers no)
 		(uuid "ee84f148-1874-49d0-9d5b-9202ad32ce79")
 	)
+	(embedded_fonts no)
 	(model "${KIPRJMOD}/3D/RJ45-TH_28P-P2.54-S2.54_L33.2-W21.4_HY911261C.step"
 		(offset
 			(xyz 0 -2.25 0)

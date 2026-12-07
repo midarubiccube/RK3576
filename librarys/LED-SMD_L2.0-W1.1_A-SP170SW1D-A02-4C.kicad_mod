@@ -1,0 +1,210 @@
+(footprint "LED-SMD_L2.0-W1.1_A-SP170SW1D-A02-4C"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "LED-SMD_L2.0-W1.1_A-SP170SW1D-A02-4C footprint")
+	(tags "LED-SMD_L2.0-W1.1_A-SP170SW1D-A02-4C footprint C5179628")
+	(property "Reference" "REF**"
+		(at 0 -2.850013 0)
+		(layer "F.SilkS")
+		(uuid "31b032ef-d792-48c5-a6b9-edf2425e3c90")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "LED-SMD_L2.0-W1.1_A-SP170SW1D-A02-4C"
+		(at 0 2.249962 0)
+		(layer "F.Fab")
+		(uuid "471df01f-7a4e-48aa-9cf3-9100da5502ab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "aabadcca-69a8-4c7f-b60b-3af51b8ed8c4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a3da4508-15bf-4ec7-ad03-db9ee4e1e0a2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -0.799975 -0.850013)
+		(end -0.799975 -0.581153)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f64ef763-5cf8-48af-a548-55394bee92a1")
+	)
+	(fp_line
+		(start -0.799975 -0.850013)
+		(end 0.800076 -0.850013)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a06744e4-7a05-4d10-93ed-6808ebaf45b7")
+	)
+	(fp_line
+		(start -0.418796 -0.250013)
+		(end 0.418923 -0.250013)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "49e2467a-294f-4dae-9079-43a5ac14a192")
+	)
+	(fp_line
+		(start -0.418796 0.249962)
+		(end 0.418923 0.249962)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "15e2e601-00f8-46d0-9de3-3d71273c5df2")
+	)
+	(fp_line
+		(start 0.254051 0.126924)
+		(end 0.254051 -0.127076)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bcde8722-131e-4d0a-a6c0-b6a7667ca4b8")
+	)
+	(fp_line
+		(start 0.800076 -0.850013)
+		(end 0.800076 -0.581128)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bc7dc0b1-b9ce-4ae6-8df0-4e8f0d280cdf")
+	)
+	(fp_rect
+		(start -1.82 -1.08)
+		(end 1.82 0.82)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "15755105-bb24-4b0d-b74e-67f2fb2f348c")
+	)
+	(fp_poly
+		(pts
+			(xy -1.396952 -0.0635) (xy -0.63495 -0.0635) (xy -0.63495 0.0635) (xy -1.396952 0.0635)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "01a6849b-fbb6-49ee-91cc-73f639a9fcb9")
+	)
+	(fp_poly
+		(pts
+			(xy -1.048285 0.381001) (xy -1.048285 -0.381001) (xy -0.921285 -0.381001) (xy -0.921285 0.381001)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "3a2d4946-62b3-4636-92a8-4ccbefc0e0ba")
+	)
+	(fp_poly
+		(pts
+			(xy 0.62413 -0.098273) (xy 1.386132 -0.098273) (xy 1.386132 0.028727) (xy 0.62413 0.028727)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "c8513b8e-ccd7-4a0e-bce4-6fbf58bfd04c")
+	)
+	(fp_poly
+		(pts
+			(xy -0.63495 -0.825502) (xy 0.635052 -0.825502) (xy 0.635052 -0.444501) (xy 0.508052 -0.444501) (xy 0.508052 -0.698501)
+			(xy -0.50795 -0.698501) (xy -0.50795 -0.444501) (xy -0.63495 -0.444501)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "53ce985b-6ebc-40ce-bc68-93edac17fd28")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -0.300025 0)
+		(layer "F.Fab")
+		(uuid "4fa0a65e-6fe9-496b-84ab-bdb4e5513acc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.999873 0.000127)
+		(size 0.9 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "cc8380b4-bb2e-4163-b376-c778676a6718")
+	)
+	(pad "2" smd rect
+		(at 0.999873 -0.000127)
+		(size 0.9 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "8f8a62bb-99d9-453f-a4e7-abf3d5854616")
+	)
+	(embedded_fonts no)
+	(model "3dmodels/LED-SMD_L2.0-W1.1_A-SP170SW1D-A02-4C.step"
+		(offset
+			(xyz 0.000002 0.012326 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -487,22 +487,9 @@
 				)
 			)
 			(symbol "MCS-204_0_1"
-				(polyline
-					(pts
-						(xy 16.51 -8.89) (xy 16.51 -8.89)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
 				(pin unspecified line
-					(at 22.86 -13.97 180)
+					(at 21.59 -13.97 180)
 					(length 2.54)
-					(hide yes)
 					(name "GND"
 						(effects
 							(font
@@ -519,7 +506,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 22.86 -13.97 180)
+					(at 21.59 -13.97 180)
 					(length 2.54)
 					(hide yes)
 					(name "GND"
@@ -538,7 +525,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 22.86 -13.97 180)
+					(at 21.59 -13.97 180)
 					(length 2.54)
 					(hide yes)
 					(name "GND"
@@ -557,7 +544,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 22.86 -13.97 180)
+					(at 21.59 -13.97 180)
 					(length 2.54)
 					(hide yes)
 					(name "GND"
@@ -576,7 +563,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 22.86 -13.97 180)
+					(at 21.59 -13.97 180)
 					(length 2.54)
 					(hide yes)
 					(name "GND"
@@ -595,7 +582,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 22.86 -13.97 180)
+					(at 21.59 -13.97 180)
 					(length 2.54)
 					(hide yes)
 					(name "GND"
@@ -614,7 +601,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 22.86 -13.97 180)
+					(at 21.59 -13.97 180)
 					(length 2.54)
 					(hide yes)
 					(name "GND"
@@ -633,7 +620,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 22.86 -13.97 180)
+					(at 21.59 -13.97 180)
 					(length 2.54)
 					(hide yes)
 					(name "GND"
@@ -921,24 +908,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 22.86 -13.97 180)
-					(length 3.81)
-					(name "SHIELD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4123,7 +4092,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "12b7f6bb-0392-49cc-92f8-ef69ba40ba5f")
-		(property "Reference" "R109"
+		(property "Reference" "R120"
 			(at 58.928 50.038 90)
 			(effects
 				(font
@@ -4177,7 +4146,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/176899ad-7f8e-466c-8e7f-508815393795"
-					(reference "R109")
+					(reference "R120")
 					(unit 1)
 				)
 			)
@@ -4193,7 +4162,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "19cdca70-e207-4779-bb75-9034d22207bb")
-		(property "Reference" "C181"
+		(property "Reference" "C183"
 			(at 106.68 82.55 0)
 			(effects
 				(font
@@ -4247,7 +4216,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/176899ad-7f8e-466c-8e7f-508815393795"
-					(reference "C181")
+					(reference "C183")
 					(unit 1)
 				)
 			)
@@ -4263,7 +4232,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "1a8d263c-6b68-4875-a5e6-d7a90711a32d")
-		(property "Reference" "C14"
+		(property "Reference" "C10"
 			(at 172.466 66.04 0)
 			(effects
 				(font
@@ -4317,7 +4286,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/176899ad-7f8e-466c-8e7f-508815393795"
-					(reference "C14")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -4390,72 +4359,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 254 129.54 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2701f792-da01-4d2f-9892-db3dd49bd476")
-		(property "Reference" "#PWR01615"
-			(at 254 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 254 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 254 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 254 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 254 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "ecbe84b0-841f-428e-bb86-e121301666d0")
-		)
-		(instances
-			(project "RK3576"
-				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/176899ad-7f8e-466c-8e7f-508815393795"
-					(reference "#PWR01615")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 101.6 71.12 0)
 		(mirror y)
@@ -4465,7 +4368,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "39684de0-46f3-434e-9c5b-a406cc21c77a")
-		(property "Reference" "C150"
+		(property "Reference" "C157"
 			(at 100.33 69.85 0)
 			(effects
 				(font
@@ -4519,7 +4422,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/176899ad-7f8e-466c-8e7f-508815393795"
-					(reference "C150")
+					(reference "C157")
 					(unit 1)
 				)
 			)
@@ -4601,7 +4504,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "42e7ee17-8fda-4d87-97f4-8916aea11b05")
-		(property "Reference" "R112"
+		(property "Reference" "R119"
 			(at 103.378 50.038 90)
 			(effects
 				(font
@@ -4655,7 +4558,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/176899ad-7f8e-466c-8e7f-508815393795"
-					(reference "R112")
+					(reference "R119")
 					(unit 1)
 				)
 			)
@@ -4865,7 +4768,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "67fcb8ba-e350-4403-b72f-89410e957fab")
-		(property "Reference" "R111"
+		(property "Reference" "R122"
 			(at 65.532 149.606 0)
 			(effects
 				(font
@@ -4919,7 +4822,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/176899ad-7f8e-466c-8e7f-508815393795"
-					(reference "R111")
+					(reference "R122")
 					(unit 1)
 				)
 			)
@@ -5000,7 +4903,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "71c5fd84-e79c-4cc2-9b2a-645d539ff75c")
-		(property "Reference" "R8"
+		(property "Reference" "R3"
 			(at 225.806 76.708 0)
 			(effects
 				(font
@@ -5054,7 +4957,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/176899ad-7f8e-466c-8e7f-508815393795"
-					(reference "R8")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -5070,7 +4973,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "75081357-e9af-4602-b105-0e48b3870487")
-		(property "Reference" "C147"
+		(property "Reference" "C155"
 			(at 116.84 82.55 0)
 			(effects
 				(font
@@ -5124,7 +5027,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/176899ad-7f8e-466c-8e7f-508815393795"
-					(reference "C147")
+					(reference "C155")
 					(unit 1)
 				)
 			)
@@ -5273,7 +5176,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "80187fce-0f80-4025-90b3-6cce96b8c8bf")
-		(property "Reference" "U3"
+		(property "Reference" "U1"
 			(at 217.17 55.88 0)
 			(effects
 				(font
@@ -5334,7 +5237,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/176899ad-7f8e-466c-8e7f-508815393795"
-					(reference "U3")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -5350,8 +5253,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "83f0de7b-80d5-44f0-9194-5b592378d659")
-		(property "Reference" "J1"
-			(at 234.315 96.52 0)
+		(property "Reference" "J2"
+			(at 234.315 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5359,7 +5262,7 @@
 			)
 		)
 		(property "Value" "SD_SIM_SLOT"
-			(at 234.315 99.06 0)
+			(at 234.315 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5453,9 +5356,6 @@
 		(pin "22"
 			(uuid "d0535b6a-9852-4a3a-af9e-13845d46ae0f")
 		)
-		(pin "11"
-			(uuid "f03c8ed6-1ef5-46e9-8299-87f470d00d01")
-		)
 		(pin "15"
 			(uuid "9e227b88-0df1-48e3-8b1f-69db0a592de2")
 		)
@@ -5471,7 +5371,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/176899ad-7f8e-466c-8e7f-508815393795"
-					(reference "J1")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -5618,7 +5518,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "8a40ccec-7755-4211-9e81-bee7748f036a")
-		(property "Reference" "C180"
+		(property "Reference" "C184"
 			(at 99.06 82.55 0)
 			(effects
 				(font
@@ -5672,7 +5572,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/176899ad-7f8e-466c-8e7f-508815393795"
-					(reference "C180")
+					(reference "C184")
 					(unit 1)
 				)
 			)
@@ -5687,7 +5587,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "94935464-6daf-407c-9395-bb53525f585c")
-		(property "Reference" "R104"
+		(property "Reference" "R114"
 			(at 46.482 149.606 0)
 			(effects
 				(font
@@ -5741,7 +5641,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/176899ad-7f8e-466c-8e7f-508815393795"
-					(reference "R104")
+					(reference "R114")
 					(unit 1)
 				)
 			)
@@ -5956,7 +5856,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a6f80c32-9859-45a0-b6c3-e51c88e296a5")
-		(property "Reference" "R18"
+		(property "Reference" "R11"
 			(at 204.216 75.438 0)
 			(effects
 				(font
@@ -6010,7 +5910,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/176899ad-7f8e-466c-8e7f-508815393795"
-					(reference "R18")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -6026,7 +5926,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a8650318-00ed-45b9-8056-5be6b42f3c9e")
-		(property "Reference" "C10"
+		(property "Reference" "C4"
 			(at 239.776 66.04 0)
 			(effects
 				(font
@@ -6080,7 +5980,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/176899ad-7f8e-466c-8e7f-508815393795"
-					(reference "C10")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -6146,6 +6046,72 @@
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/176899ad-7f8e-466c-8e7f-508815393795"
 					(reference "#PWR01618")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 252.73 129.54 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b8df403e-63c5-4d81-9e05-47dbee65c4a5")
+		(property "Reference" "#PWR0214"
+			(at 252.73 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 252.73 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 252.73 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 252.73 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 252.73 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8300e598-db77-4890-a9eb-d8d0dc1b0e06")
+		)
+		(instances
+			(project "RK3576"
+				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/176899ad-7f8e-466c-8e7f-508815393795"
+					(reference "#PWR0214")
 					(unit 1)
 				)
 			)
@@ -6358,7 +6324,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "cb6ab1ab-6723-4200-88c9-e06ba18ca179")
-		(property "Reference" "C151"
+		(property "Reference" "C158"
 			(at 116.84 69.85 0)
 			(effects
 				(font
@@ -6412,7 +6378,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/176899ad-7f8e-466c-8e7f-508815393795"
-					(reference "C151")
+					(reference "C158")
 					(unit 1)
 				)
 			)
@@ -6626,7 +6592,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d4eb5bf3-7d70-48a8-a7cc-3bd2807e4934")
-		(property "Reference" "C154"
+		(property "Reference" "C161"
 			(at 108.712 69.85 0)
 			(effects
 				(font
@@ -6680,7 +6646,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/176899ad-7f8e-466c-8e7f-508815393795"
-					(reference "C154")
+					(reference "C161")
 					(unit 1)
 				)
 			)
@@ -6696,7 +6662,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d7b13c40-e07f-44f9-93b6-720c4f14b750")
-		(property "Reference" "C148"
+		(property "Reference" "C156"
 			(at 48.26 124.46 0)
 			(effects
 				(font
@@ -6750,7 +6716,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/176899ad-7f8e-466c-8e7f-508815393795"
-					(reference "C148")
+					(reference "C156")
 					(unit 1)
 				)
 			)
@@ -7030,7 +6996,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f672bb83-0c30-462d-a8ee-5239ee52c6b4")
-		(property "Reference" "R12"
+		(property "Reference" "R6"
 			(at 198.882 64.77 90)
 			(effects
 				(font
@@ -7084,7 +7050,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/176899ad-7f8e-466c-8e7f-508815393795"
-					(reference "R12")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -7099,7 +7065,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f6d89d0d-575f-4dd1-8a64-2c46b372316b")
-		(property "Reference" "R26"
+		(property "Reference" "R100"
 			(at 196.85 129.286 90)
 			(effects
 				(font
@@ -7151,7 +7117,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8/176899ad-7f8e-466c-8e7f-508815393795"
-					(reference "R26")
+					(reference "R100")
 					(unit 1)
 				)
 			)

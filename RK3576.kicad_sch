@@ -684,7 +684,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "658ac947-adff-4060-b090-0b4c780dff2c")
-		(property "Reference" "H4"
+		(property "Reference" "H3"
 			(at 260.35 34.2899 0)
 			(effects
 				(font
@@ -732,7 +732,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8"
-					(reference "H4")
+					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -748,7 +748,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "66db4405-feca-431a-8126-ff33071bd300")
-		(property "Reference" "H3"
+		(property "Reference" "H4"
 			(at 260.35 25.3999 0)
 			(effects
 				(font
@@ -796,7 +796,7 @@
 		(instances
 			(project "RK3576"
 				(path "/54a96cc1-fab0-410a-bd43-a936c2d383c8"
-					(reference "H3")
+					(reference "H4")
 					(unit 1)
 				)
 			)
@@ -2244,26 +2244,6 @@
 		(pin "DSI{MIPI}" output
 			(at 118.11 152.4 270)
 			(uuid "f009050e-bc3b-42f1-991f-3219d7c46953")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "CSI4{MIPI}" output
-			(at 137.16 152.4 270)
-			(uuid "86a24c30-27e3-4552-9100-10d1c03d286a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "CSI3{MIPI}" output
-			(at 132.08 152.4 270)
-			(uuid "7ff0017f-7762-4382-a160-28a2803fdc7c")
 			(effects
 				(font
 					(size 1.27 1.27)
